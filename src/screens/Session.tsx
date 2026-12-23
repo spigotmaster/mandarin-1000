@@ -1,0 +1,286 @@
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import type { AppData } from '../App';
+import { cities, markTone, plainPinyin, questions, wordById, words, type PackId, type Word } from '../content';
+import { db, finishDay, introduce, saveAnswer } from '../db/db';
+import { packProgress, statuses } from '../progress/status';
+import { toRating } from '../schedule/schedule';
+import { choices, itemWord, requeue, shuffle, toneChoices, type Item } from '../session/queue';
+import { Icon, Pinyin, Play, Zh } from '../ui/parts';
+import { canHear, chime, hush, say } from '../ui/sound';
+
+interface Result { ok: boolean; hint: boolean }
+const MAX_TRIES = 4;
+const newId = () => crypto.randomUUID?.() ?? `${Date.now()}-${Math.random()}`;
+
+export function Session({ items, data, onDone }: { items: Item[]; data: AppData; onDone: () => void }) {
+  const [queue, setQueue] = useState(items);
+  const [done, setDone] = useState(0);
+  const [turn, setTurn] = useState(0);
+  const [over, setOver] = useState(false);
+  const [saveFailed, setSaveFailed] = useState(false);
+  const busy = useRef(false);
+  const item = queue[0];
+  const bar = useRef(0);
+  bar.current = Math.max(bar.current, done / Math.max(1, done + queue.length));
+
+  const step = useCallback((rest: Item[]) => {
+    setDone((d) => d + 1);
+    setTurn((t) => t + 1);
+    setQueue(rest);
+    if (!rest.length) {
+      void finishDay(new Date()).then(() => { chime.done(); setOver(true); }, () => setSaveFailed(true));
+    }
+  }, []);
+
+  /** Runs once per item, saving before moving on. */
+  const settle = async (r?: Result) => {
+    if (busy.current || !item) return;
+    busy.current = true;
+    hush();
+    const rest = queue.slice(1);
+    try {
+      if (item.kind === 'intro') { await introduce(item.word.id, new Date()); step(rest); }
+      else if (item.kind === 'ask') {
+        const id = itemWord(item);
+        // Asking only counts towards a word that has reached the "say it" stage.
+        if (await db.cards.get([id, 'recall'])) await saveAnswer(newId(), id, 'recall', toRating(r!.ok, r!.hint), new Date());
+        step(rest);
+      } else {
+        const row = await saveAnswer(newId(), item.word.id, item.skill, toRating(r!.ok, r!.hint), new Date());
+        const again = row && !row.settled && item.tries < MAX_TRIES;
+        step(again ? requeue(rest, { ...item, tries: item.tries + 1, form: item.form === 'type' ? 'type' : 'meaning' }, r!.ok ? 6 : 3) : rest);
+      }
+    } catch { setSaveFailed(true); }
+    busy.current = false;
+  };
+
+  if (saveFailed) return (
+    <main className="screen session finish"><h1>That answer wasn't saved</h1><p>Your phone may be low on space. Everything before it is safe.</p><button type="button" className="btn big" onClick={onDone}>Back to Today</button></main>
+  );
+  if (over) return <Finish data={data} onDone={onDone} />;
+  if (!item) return null;
+  const pack = item.kind === 'ask' ? item.question.pack : item.word.pack;
+  return (
+    <main className={`screen session line-${pack}`}>
+      <header className="session-top">
+        <button type="button" className="icon-btn" onClick={() => { hush(); onDone(); }} aria-label="Stop. Your answers are saved."><Icon name="close" /></button>
+        <div className="bar" role="progressbar" aria-label="Session" aria-valuenow={Math.round(bar.current * 100)}><i style={{ width: `${bar.current * 100}%` }} /></div>
+      </header>
+      {item.kind === 'intro' ? <Intro key={turn} word={item.word} onNext={() => void settle()} />
+        : item.kind === 'ask' ? <Ask key={turn} item={item} onNext={(r) => void settle(r)} />
+        : item.form === 'type' ? <TypeIt key={turn} word={item.word} onNext={(r) => void settle(r)} />
+        : <Choose key={turn} item={item} onNext={(r) => void settle(r)} />}
+    </main>
+  );
+}
+
+function Intro({ word, onNext }: { word: Word; onNext: () => void }) {
+  useEffect(() => { say(word.simplified); }, [word]);
+  return (
+    <>
+      <div className="stage">
+        <p className="ask-line">New word</p>
+        <Zh className="hero-zh">{word.simplified}</Zh>
+        <p className="hero-py"><Pinyin word={word} /> <Play text={word.simplified} /></p>
+        <p className="hero-en">{word.meaning}</p>
+        <Example word={word} />
+      </div>
+      <div className="actions"><button type="button" className="btn" onClick={onNext}>Continue</button></div>
+    </>
+  );
+}
+
+const Example = ({ word }: { word: Word }) => (
+  <div className="example">
+    <p><Zh>{word.sentence.zh}</Zh> <Play text={word.sentence.zh} label="Play sentence" /></p>
+    <p className="muted">{word.sentence.pinyin}</p>
+    <p>{word.sentence.en}</p>
+  </div>
+);
+
+function Feedback({ ok, title, children, onNext }: { ok: boolean; title?: string; children: ReactNode; onNext: () => void }) {
+  const ref = useRef<HTMLButtonElement>(null);
+  useEffect(() => { (ok ? chime.right : chime.wrong)(); ref.current?.focus({ preventScroll: true }); }, [ok]);
+  return (
+    <div className={`feedback ${ok ? 'ok' : 'no'}`} role="status">
+      <h2>{title ?? (ok ? 'Correct' : 'Not this time')}</h2>
+      {children}
+      <button ref={ref} type="button" className="btn" onClick={onNext}>Continue</button>
+    </div>
+  );
+}
+const Answer = ({ word }: { word: Word }) => (
+  <p className="answer"><Zh>{word.simplified}</Zh> <Pinyin word={word} /> <span>{word.meaning}</span></p>
+);
+
+type CardItem = Extract<Item, { kind: 'card' }>;
+
+function Choose({ item, onNext }: { item: CardItem; onNext: (r: Result) => void }) {
+  const { word, skill, form } = item;
+  const [hint, setHint] = useState(false);
+  const [picked, setPicked] = useState<number | null>(null);
+  const [heard] = useState(canHear);
+  const options = useMemo(() => {
+    if (form === 'tone') return toneChoices(word).map((s) => ({ node: s.map(markTone).join('') as ReactNode, ok: s.join() === word.syllables.join() }));
+    const by = (w: Word) => (form === 'gap' ? w.simplified : w.meaning);
+    // In a gap, the other choices come from the other pack so only one can make sense.
+    const list = form === 'gap'
+      ? shuffle([word, ...shuffle(words.filter((w) => w.pack !== word.pack && !word.sentence.zh.includes(w.simplified))).slice(0, 3)])
+      : choices(word, by);
+    return list.map((w) => ({ node: form === 'gap' ? <Zh>{w.simplified}</Zh> : w.meaning, ok: w.id === word.id }));
+  }, [word, form]);
+  useEffect(() => { if (skill === 'listen') say(word.simplified); }, [word, skill]);
+
+  const pick = (i: number) => { if (picked === null) { setPicked(i); if (skill === 'read') say(form === 'gap' ? word.sentence.zh : word.simplified); } };
+  const ok = picked !== null && options[picked]!.ok;
+  const prompt = form === 'tone' ? 'Which tones did you hear?' : form === 'gap' ? 'Fill the gap' : skill === 'listen' ? 'What did you hear?' : 'What does this mean?';
+  return (
+    <>
+      <div className="stage">
+        <p className="ask-line">{prompt}</p>
+        {skill === 'listen' ? (heard ? <Play text={word.simplified} big /> : <><p className="hero-py">{word.pinyin}</p><p className="muted">There's no Chinese voice on this phone, so here's the pinyin.</p></>)
+          : form === 'gap' ? <><p className="gap-line"><Zh>{word.sentence.zh.replace(word.simplified, '＿＿')}</Zh></p><p>{word.sentence.en}</p></>
+          : <Zh className="hero-zh">{word.simplified}</Zh>}
+        {skill === 'read' && form === 'meaning' && picked === null && (hint ? <p className="hero-py"><Pinyin word={word} /></p> : <button type="button" className="link" onClick={() => setHint(true)}>Show pinyin</button>)}
+      </div>
+      <div className={form === 'meaning' ? 'options' : 'options two'}>
+        {options.map((o, i) => (
+          <button key={i} type="button" disabled={picked !== null} onClick={() => pick(i)}
+            className={`option ${picked === null ? '' : o.ok ? 'right' : i === picked ? 'wrong' : 'faded'}`}>{o.node}</button>
+        ))}
+      </div>
+      {picked !== null && <Feedback ok={ok} onNext={() => onNext({ ok, hint })}><Answer word={word} /></Feedback>}
+    </>
+  );
+}
+
+const near = (a: string, b: string) => {
+  if (Math.abs(a.length - b.length) > 1 || b.length < 4) return false;
+  let i = 0;
+  while (i < a.length && a[i] === b[i]) i++;
+  return a.slice(i + 1) === b.slice(i + 1) || a.slice(i) === b.slice(i + 1) || a.slice(i + 1) === b.slice(i);
+};
+
+function TypeIt({ word, onNext }: { word: Word; onNext: (r: Result) => void }) {
+  const [text, setText] = useState('');
+  const [hint, setHint] = useState(false);
+  const [nudged, setNudged] = useState(false);
+  const [ok, setOk] = useState<boolean | null>(null);
+  const input = useRef<HTMLInputElement>(null);
+  useEffect(() => { input.current?.focus(); }, []);
+  const finish = (v: boolean) => { setOk(v); input.current?.blur(); say(word.simplified); };
+  const check = () => {
+    const t = text.trim();
+    if (!t || ok !== null) return;
+    if (t === word.simplified || t === word.traditional) return finish(true);
+    const a = plainPinyin(t), b = plainPinyin(word.pinyin);
+    if (a === b) return finish(true);
+    if (!nudged && a && near(a, b)) return setNudged(true);
+    finish(false);
+  };
+  return (
+    <>
+      <div className="stage">
+        <p className="ask-line">Say it, then type it</p>
+        <p className="hero-en huge">{word.meaning}</p>
+        <form onSubmit={(e) => { e.preventDefault(); check(); }}>
+          <input ref={input} className="type-in" value={text} onChange={(e) => { setText(e.target.value); setNudged(false); }} readOnly={ok !== null}
+            placeholder="Pinyin or characters" aria-label={`Mandarin for ${word.meaning}, in pinyin or characters`} autoCapitalize="none" autoCorrect="off" autoComplete="off" spellCheck={false} enterKeyHint="done" />
+        </form>
+        <div className="reveal" aria-live="polite">
+          {nudged ? <p>Very close. Check your spelling.</p>
+            : hint ? <p>It has {word.simplified.length} {word.simplified.length === 1 ? 'character' : 'characters'} and starts with <Zh>{word.simplified[0]}</Zh></p>
+            : ok === null && <button type="button" className="link" onClick={() => setHint(true)}>Give me a hint</button>}
+        </div>
+      </div>
+      {ok === null ? (
+        <div className="actions">
+          <button type="button" className="btn" disabled={!text.trim()} onClick={check}>Check</button>
+          <button type="button" className="btn quiet" onClick={() => finish(false)}>I don't know</button>
+        </div>
+      ) : <Feedback ok={ok} onNext={() => onNext({ ok, hint })}><Answer word={word} /></Feedback>}
+    </>
+  );
+}
+
+function Ask({ item, onNext }: { item: Extract<Item, { kind: 'ask' }>; onNext: (r: Result) => void }) {
+  const { question: q, fill } = item;
+  const f = q.fills[fill]!;
+  const word = wordById.get(f.wordId)!;
+  const zh = q.patternZh.replaceAll('{w}', word.simplified);
+  const pyRaw = q.patternPinyin.replaceAll('{p}', word.pinyin);
+  const py = pyRaw.charAt(0).toUpperCase() + pyRaw.slice(1);
+  const [stage, setStage] = useState<'say' | 'compare' | 'reply'>('say');
+  const [said, setSaid] = useState(false);
+  const [picked, setPicked] = useState<number | null>(null);
+  const [heard] = useState(canHear);
+  const options = useMemo(() => shuffle([q.reply.en, ...shuffle(questions.filter((x) => x.pack === q.pack && x.reply.en !== q.reply.en).map((x) => x.reply.en)).slice(0, 2)]), [q]);
+  const right = picked !== null && options[picked] === q.reply.en;
+
+  if (stage !== 'reply') return (
+    <>
+      <div className="stage">
+        <p className="ask-line">Say this out loud in Mandarin</p>
+        <p className="hero-en huge">{q.situation.replace('{e}', f.en)}</p>
+        {stage === 'compare' && <div className="example pop"><p className="ask-zh"><Zh>{zh}</Zh> <Play text={zh} /></p><p className="muted">{py}</p></div>}
+      </div>
+      <div className="actions">
+        {stage === 'say' ? <button type="button" className="btn" onClick={() => { setStage('compare'); say(zh); }}>Show answer</button> : (
+          <>
+            <button type="button" className="btn" onClick={() => { setSaid(true); setStage('reply'); say(q.reply.zh); }}>I said that</button>
+            <button type="button" className="btn quiet" onClick={() => { setSaid(false); setStage('reply'); say(q.reply.zh); }}>Not quite</button>
+          </>
+        )}
+      </div>
+    </>
+  );
+  return (
+    <>
+      <div className="stage">
+        <p className="ask-line">They answer. What did they say?</p>
+        {heard ? <Play text={q.reply.zh} big /> : <p className="ask-zh"><Zh>{q.reply.zh}</Zh></p>}
+      </div>
+      <div className="options">
+        {options.map((o, i) => (
+          <button key={i} type="button" disabled={picked !== null} onClick={() => setPicked(i)}
+            className={`option ${picked === null ? '' : o === q.reply.en ? 'right' : i === picked ? 'wrong' : 'faded'}`}>{o}</button>
+        ))}
+      </div>
+      {picked !== null && <Feedback ok={right} onNext={() => onNext({ ok: said, hint: false })}><p className="answer"><Zh>{q.reply.zh}</Zh> <span>{q.reply.en}</span></p></Feedback>}
+    </>
+  );
+}
+
+function Finish({ data, onDone }: { data: AppData; onDone: () => void }) {
+  const [after, setAfter] = useState<{ moved: Word[]; now: Record<string, number> } | null>(null);
+  const [grown, setGrown] = useState(false);
+  useEffect(() => {
+    void db.cards.toArray().then((cards) => {
+      const st = statuses(cards);
+      setAfter({
+        moved: words.filter((w) => st.get(w.id) !== data.status.get(w.id)),
+        now: Object.fromEntries(cities.filter((c) => c.pack).map((c) => [c.pack!, packProgress(c.pack!, st)])),
+      });
+      setTimeout(() => setGrown(true), 80);
+    });
+  }, [data.status]);
+  const touched = cities.filter((c) => c.pack && after && after.now[c.pack] !== data.progress[c.pack as PackId]);
+  return (
+    <main className="screen session finish">
+      <h1>Session finished</h1>
+      {after && after.moved.length > 0 ? (
+        <>
+          <p>{after.moved.length} {after.moved.length === 1 ? 'word' : 'words'} moved forward.</p>
+          <div className="wall">{after.moved.map((w, i) => <span key={w.id} className={`tile line-${w.pack} ${grown ? 'learning' : 'new'}`} style={{ transitionDelay: `${i * 70}ms` }}><Zh>{w.simplified.slice(0, 3)}</Zh></span>)}</div>
+        </>
+      ) : <p>Your words are a little stronger.</p>}
+      {touched.map((c) => (
+        <div key={c.id} className={`grow line-${c.pack}`}>
+          <p>{c.city} <Zh>{c.zh}</Zh><span>{Math.round(after!.now[c.pack!]! * 100)}%</span></p>
+          <div className="bar"><i style={{ width: `${(grown ? after!.now[c.pack!]! : data.progress[c.pack!]) * 100}%` }} /></div>
+        </div>
+      ))}
+      <button type="button" className="btn big" onClick={onDone}>Done</button>
+    </main>
+  );
+}

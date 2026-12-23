@@ -1,0 +1,2006 @@
+[
+ {
+  "id": 1001,
+  "simplified": "地铁",
+  "traditional": "地鐵",
+  "pinyin": "dìtiě",
+  "pinyinPlain": "ditie",
+  "syllables": [
+   "di4",
+   "tie3"
+  ],
+  "meaning": "subway, metro",
+  "measureWord": "条",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "我们坐地铁去吧。",
+   "pinyin": "Wǒmen zuò dìtiě qù ba.",
+   "en": "Let's take the subway."
+  }
+ },
+ {
+  "id": 1002,
+  "simplified": "地铁站",
+  "traditional": "地鐵站",
+  "pinyin": "dìtiězhàn",
+  "pinyinPlain": "ditiezhan",
+  "syllables": [
+   "di4",
+   "tie3",
+   "zhan4"
+  ],
+  "meaning": "subway station",
+  "measureWord": "个",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "最近的地铁站在哪儿？",
+   "pinyin": "Zuìjìn de dìtiězhàn zài nǎr?",
+   "en": "Where is the nearest subway station?"
+  }
+ },
+ {
+  "id": 1003,
+  "simplified": "火车",
+  "traditional": "火車",
+  "pinyin": "huǒchē",
+  "pinyinPlain": "huoche",
+  "syllables": [
+   "huo3",
+   "che1"
+  ],
+  "meaning": "train",
+  "measureWord": "列",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "火车几点开？",
+   "pinyin": "Huǒchē jǐ diǎn kāi?",
+   "en": "What time does the train leave?"
+  }
+ },
+ {
+  "id": 1004,
+  "simplified": "高铁",
+  "traditional": "高鐵",
+  "pinyin": "gāotiě",
+  "pinyinPlain": "gaotie",
+  "syllables": [
+   "gao1",
+   "tie3"
+  ],
+  "meaning": "high-speed train",
+  "measureWord": "列",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "坐高铁比较快。",
+   "pinyin": "Zuò gāotiě bǐjiào kuài.",
+   "en": "The high-speed train is faster."
+  }
+ },
+ {
+  "id": 1005,
+  "simplified": "火车站",
+  "traditional": "火車站",
+  "pinyin": "huǒchēzhàn",
+  "pinyinPlain": "huochezhan",
+  "syllables": [
+   "huo3",
+   "che1",
+   "zhan4"
+  ],
+  "meaning": "train station",
+  "measureWord": "个",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "请送我去火车站。",
+   "pinyin": "Qǐng sòng wǒ qù huǒchēzhàn.",
+   "en": "Please take me to the train station."
+  }
+ },
+ {
+  "id": 1006,
+  "simplified": "车票",
+  "traditional": "車票",
+  "pinyin": "chēpiào",
+  "pinyinPlain": "chepiao",
+  "syllables": [
+   "che1",
+   "piao4"
+  ],
+  "meaning": "train or bus ticket",
+  "measureWord": "张",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "我的车票丢了。",
+   "pinyin": "Wǒ de chēpiào diū le.",
+   "en": "I've lost my ticket."
+  }
+ },
+ {
+  "id": 1007,
+  "simplified": "站台",
+  "traditional": "站臺",
+  "pinyin": "zhàntái",
+  "pinyinPlain": "zhantai",
+  "syllables": [
+   "zhan4",
+   "tai2"
+  ],
+  "meaning": "platform",
+  "measureWord": "个",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "去上海是哪个站台？",
+   "pinyin": "Qù Shànghǎi shì nǎge zhàntái?",
+   "en": "Which platform is it for Shanghai?"
+  }
+ },
+ {
+  "id": 1008,
+  "simplified": "出口",
+  "traditional": "出口",
+  "pinyin": "chūkǒu",
+  "pinyinPlain": "chukou",
+  "syllables": [
+   "chu1",
+   "kou3"
+  ],
+  "meaning": "exit",
+  "measureWord": "个",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "我在三号出口等你。",
+   "pinyin": "Wǒ zài sān hào chūkǒu děng nǐ.",
+   "en": "I'll wait for you at exit 3."
+  }
+ },
+ {
+  "id": 1009,
+  "simplified": "入口",
+  "traditional": "入口",
+  "pinyin": "rùkǒu",
+  "pinyinPlain": "rukou",
+  "syllables": [
+   "ru4",
+   "kou3"
+  ],
+  "meaning": "entrance",
+  "measureWord": "个",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "入口在那边。",
+   "pinyin": "Rùkǒu zài nàbiān.",
+   "en": "The entrance is over there."
+  }
+ },
+ {
+  "id": 1010,
+  "simplified": "换乘",
+  "traditional": "換乘",
+  "pinyin": "huànchéng",
+  "pinyinPlain": "huancheng",
+  "syllables": [
+   "huan4",
+   "cheng2"
+  ],
+  "meaning": "to change lines",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "我需要在哪儿换乘？",
+   "pinyin": "Wǒ xūyào zài nǎr huànchéng?",
+   "en": "Where do I need to change lines?"
+  }
+ },
+ {
+  "id": 1011,
+  "simplified": "出租车",
+  "traditional": "出租車",
+  "pinyin": "chūzūchē",
+  "pinyinPlain": "chuzuche",
+  "syllables": [
+   "chu1",
+   "zu1",
+   "che1"
+  ],
+  "meaning": "taxi",
+  "measureWord": "辆",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "哪里可以坐出租车？",
+   "pinyin": "Nǎlǐ kěyǐ zuò chūzūchē?",
+   "en": "Where can I get a taxi?"
+  }
+ },
+ {
+  "id": 1012,
+  "simplified": "司机",
+  "traditional": "司機",
+  "pinyin": "sījī",
+  "pinyinPlain": "siji",
+  "syllables": [
+   "si1",
+   "ji1"
+  ],
+  "meaning": "driver",
+  "measureWord": "位",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "司机师傅，请开慢一点。",
+   "pinyin": "Sījī shīfu, qǐng kāi màn yìdiǎn.",
+   "en": "Driver, please go a bit slower."
+  }
+ },
+ {
+  "id": 1013,
+  "simplified": "公交车",
+  "traditional": "公交車",
+  "pinyin": "gōngjiāochē",
+  "pinyinPlain": "gongjiaoche",
+  "syllables": [
+   "gong1",
+   "jiao1",
+   "che1"
+  ],
+  "meaning": "city bus",
+  "measureWord": "辆",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "这辆公交车去博物馆吗？",
+   "pinyin": "Zhè liàng gōngjiāochē qù bówùguǎn ma?",
+   "en": "Does this bus go to the museum?"
+  }
+ },
+ {
+  "id": 1014,
+  "simplified": "车站",
+  "traditional": "車站",
+  "pinyin": "chēzhàn",
+  "pinyinPlain": "chezhan",
+  "syllables": [
+   "che1",
+   "zhan4"
+  ],
+  "meaning": "station or bus stop",
+  "measureWord": "个",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "车站离这里远吗？",
+   "pinyin": "Chēzhàn lí zhèlǐ yuǎn ma?",
+   "en": "Is the station far from here?"
+  }
+ },
+ {
+  "id": 1015,
+  "simplified": "机场",
+  "traditional": "機場",
+  "pinyin": "jīchǎng",
+  "pinyinPlain": "jichang",
+  "syllables": [
+   "ji1",
+   "chang3"
+  ],
+  "meaning": "airport",
+  "measureWord": "个",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "去机场要多长时间？",
+   "pinyin": "Qù jīchǎng yào duō cháng shíjiān?",
+   "en": "How long does it take to get to the airport?"
+  }
+ },
+ {
+  "id": 1016,
+  "simplified": "飞机",
+  "traditional": "飛機",
+  "pinyin": "fēijī",
+  "pinyinPlain": "feiji",
+  "syllables": [
+   "fei1",
+   "ji1"
+  ],
+  "meaning": "plane",
+  "measureWord": "架",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "我的飞机下午三点起飞。",
+   "pinyin": "Wǒ de fēijī xiàwǔ sān diǎn qǐfēi.",
+   "en": "My plane takes off at 3 pm."
+  }
+ },
+ {
+  "id": 1017,
+  "simplified": "航班",
+  "traditional": "航班",
+  "pinyin": "hángbān",
+  "pinyinPlain": "hangban",
+  "syllables": [
+   "hang2",
+   "ban1"
+  ],
+  "meaning": "flight",
+  "measureWord": "个",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "我的航班晚点了。",
+   "pinyin": "Wǒ de hángbān wǎndiǎn le.",
+   "en": "My flight is delayed."
+  }
+ },
+ {
+  "id": 1018,
+  "simplified": "登机牌",
+  "traditional": "登機牌",
+  "pinyin": "dēngjīpái",
+  "pinyinPlain": "dengjipai",
+  "syllables": [
+   "deng1",
+   "ji1",
+   "pai2"
+  ],
+  "meaning": "boarding pass",
+  "measureWord": "张",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "请出示登机牌。",
+   "pinyin": "Qǐng chūshì dēngjīpái.",
+   "en": "Please show your boarding pass."
+  }
+ },
+ {
+  "id": 1019,
+  "simplified": "护照",
+  "traditional": "護照",
+  "pinyin": "hùzhào",
+  "pinyinPlain": "huzhao",
+  "syllables": [
+   "hu4",
+   "zhao4"
+  ],
+  "meaning": "passport",
+  "measureWord": "本",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "这是我的护照。",
+   "pinyin": "Zhè shì wǒ de hùzhào.",
+   "en": "This is my passport."
+  }
+ },
+ {
+  "id": 1020,
+  "simplified": "行李",
+  "traditional": "行李",
+  "pinyin": "xíngli",
+  "pinyinPlain": "xingli",
+  "syllables": [
+   "xing2",
+   "li5"
+  ],
+  "meaning": "luggage",
+  "measureWord": "件",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "我有两件行李。",
+   "pinyin": "Wǒ yǒu liǎng jiàn xíngli.",
+   "en": "I have two pieces of luggage."
+  }
+ },
+ {
+  "id": 1021,
+  "simplified": "售票处",
+  "traditional": "售票處",
+  "pinyin": "shòupiàochù",
+  "pinyinPlain": "shoupiaochu",
+  "syllables": [
+   "shou4",
+   "piao4",
+   "chu4"
+  ],
+  "meaning": "ticket office",
+  "measureWord": "个",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "售票处几点开门？",
+   "pinyin": "Shòupiàochù jǐ diǎn kāimén?",
+   "en": "What time does the ticket office open?"
+  }
+ },
+ {
+  "id": 1022,
+  "simplified": "座位",
+  "traditional": "座位",
+  "pinyin": "zuòwèi",
+  "pinyinPlain": "zuowei",
+  "syllables": [
+   "zuo4",
+   "wei4"
+  ],
+  "meaning": "seat",
+  "measureWord": "个",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "这个座位有人吗？",
+   "pinyin": "Zhège zuòwèi yǒu rén ma?",
+   "en": "Is this seat taken?"
+  }
+ },
+ {
+  "id": 1023,
+  "simplified": "二等座",
+  "traditional": "二等座",
+  "pinyin": "èrděngzuò",
+  "pinyinPlain": "erdengzuo",
+  "syllables": [
+   "er4",
+   "deng3",
+   "zuo4"
+  ],
+  "meaning": "second-class seat",
+  "measureWord": "个",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "我想买一张二等座。",
+   "pinyin": "Wǒ xiǎng mǎi yì zhāng èrděngzuò.",
+   "en": "I'd like to buy a second-class ticket."
+  }
+ },
+ {
+  "id": 1024,
+  "simplified": "靠窗",
+  "traditional": "靠窗",
+  "pinyin": "kàochuāng",
+  "pinyinPlain": "kaochuang",
+  "syllables": [
+   "kao4",
+   "chuang1"
+  ],
+  "meaning": "by the window",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "我想要靠窗的座位。",
+   "pinyin": "Wǒ xiǎng yào kàochuāng de zuòwèi.",
+   "en": "I'd like a window seat."
+  }
+ },
+ {
+  "id": 1025,
+  "simplified": "安检",
+  "traditional": "安檢",
+  "pinyin": "ānjiǎn",
+  "pinyinPlain": "anjian",
+  "syllables": [
+   "an1",
+   "jian3"
+  ],
+  "meaning": "security check",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "请先过安检。",
+   "pinyin": "Qǐng xiān guò ānjiǎn.",
+   "en": "Please go through security first."
+  }
+ },
+ {
+  "id": 1026,
+  "simplified": "候车室",
+  "traditional": "候車室",
+  "pinyin": "hòuchēshì",
+  "pinyinPlain": "houcheshi",
+  "syllables": [
+   "hou4",
+   "che1",
+   "shi4"
+  ],
+  "meaning": "waiting room",
+  "measureWord": "个",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "我们在候车室等吧。",
+   "pinyin": "Wǒmen zài hòuchēshì děng ba.",
+   "en": "Let's wait in the waiting room."
+  }
+ },
+ {
+  "id": 1027,
+  "simplified": "检票口",
+  "traditional": "檢票口",
+  "pinyin": "jiǎnpiàokǒu",
+  "pinyinPlain": "jianpiaokou",
+  "syllables": [
+   "jian3",
+   "piao4",
+   "kou3"
+  ],
+  "meaning": "ticket gate",
+  "measureWord": "个",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "请到五号检票口。",
+   "pinyin": "Qǐng dào wǔ hào jiǎnpiàokǒu.",
+   "en": "Please go to ticket gate 5."
+  }
+ },
+ {
+  "id": 1028,
+  "simplified": "单程",
+  "traditional": "單程",
+  "pinyin": "dānchéng",
+  "pinyinPlain": "dancheng",
+  "syllables": [
+   "dan1",
+   "cheng2"
+  ],
+  "meaning": "one-way",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "我要一张单程票。",
+   "pinyin": "Wǒ yào yì zhāng dānchéng piào.",
+   "en": "I want a one-way ticket."
+  }
+ },
+ {
+  "id": 1029,
+  "simplified": "往返",
+  "traditional": "往返",
+  "pinyin": "wǎngfǎn",
+  "pinyinPlain": "wangfan",
+  "syllables": [
+   "wang3",
+   "fan3"
+  ],
+  "meaning": "return, round trip",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "往返票多少钱？",
+   "pinyin": "Wǎngfǎn piào duōshao qián?",
+   "en": "How much is a return ticket?"
+  }
+ },
+ {
+  "id": 1030,
+  "simplified": "箱子",
+  "traditional": "箱子",
+  "pinyin": "xiāngzi",
+  "pinyinPlain": "xiangzi",
+  "syllables": [
+   "xiang1",
+   "zi5"
+  ],
+  "meaning": "suitcase, box",
+  "measureWord": "个",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "我的箱子不见了。",
+   "pinyin": "Wǒ de xiāngzi bú jiàn le.",
+   "en": "My suitcase is missing."
+  }
+ },
+ {
+  "id": 1031,
+  "simplified": "晚点",
+  "traditional": "晚點",
+  "pinyin": "wǎndiǎn",
+  "pinyinPlain": "wandian",
+  "syllables": [
+   "wan3",
+   "dian3"
+  ],
+  "meaning": "to be delayed",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "火车晚点了二十分钟。",
+   "pinyin": "Huǒchē wǎndiǎn le èrshí fēnzhōng.",
+   "en": "The train is twenty minutes late."
+  }
+ },
+ {
+  "id": 1032,
+  "simplified": "取消",
+  "traditional": "取消",
+  "pinyin": "qǔxiāo",
+  "pinyinPlain": "quxiao",
+  "syllables": [
+   "qu3",
+   "xiao1"
+  ],
+  "meaning": "to cancel",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "我的航班取消了。",
+   "pinyin": "Wǒ de hángbān qǔxiāo le.",
+   "en": "My flight has been cancelled."
+  }
+ },
+ {
+  "id": 1033,
+  "simplified": "改签",
+  "traditional": "改簽",
+  "pinyin": "gǎiqiān",
+  "pinyinPlain": "gaiqian",
+  "syllables": [
+   "gai3",
+   "qian1"
+  ],
+  "meaning": "to change a ticket",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "我想改签到明天。",
+   "pinyin": "Wǒ xiǎng gǎiqiān dào míngtiān.",
+   "en": "I'd like to change my ticket to tomorrow."
+  }
+ },
+ {
+  "id": 1034,
+  "simplified": "退票",
+  "traditional": "退票",
+  "pinyin": "tuìpiào",
+  "pinyinPlain": "tuipiao",
+  "syllables": [
+   "tui4",
+   "piao4"
+  ],
+  "meaning": "to refund a ticket",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "我可以退票吗？",
+   "pinyin": "Wǒ kěyǐ tuìpiào ma?",
+   "en": "Can I get a refund on this ticket?"
+  }
+ },
+ {
+  "id": 1035,
+  "simplified": "末班车",
+  "traditional": "末班車",
+  "pinyin": "mòbānchē",
+  "pinyinPlain": "mobanche",
+  "syllables": [
+   "mo4",
+   "ban1",
+   "che1"
+  ],
+  "meaning": "last train or bus",
+  "measureWord": "趟",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "末班车是几点？",
+   "pinyin": "Mòbānchē shì jǐ diǎn?",
+   "en": "What time is the last train?"
+  }
+ },
+ {
+  "id": 1036,
+  "simplified": "出发",
+  "traditional": "出發",
+  "pinyin": "chūfā",
+  "pinyinPlain": "chufa",
+  "syllables": [
+   "chu1",
+   "fa1"
+  ],
+  "meaning": "to set off",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "我们明天早上七点出发。",
+   "pinyin": "Wǒmen míngtiān zǎoshang qī diǎn chūfā.",
+   "en": "We set off at 7 tomorrow morning."
+  }
+ },
+ {
+  "id": 1037,
+  "simplified": "到达",
+  "traditional": "到達",
+  "pinyin": "dàodá",
+  "pinyinPlain": "daoda",
+  "syllables": [
+   "dao4",
+   "da2"
+  ],
+  "meaning": "to arrive",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "火车几点到达北京？",
+   "pinyin": "Huǒchē jǐ diǎn dàodá Běijīng?",
+   "en": "What time does the train arrive in Beijing?"
+  }
+ },
+ {
+  "id": 1038,
+  "simplified": "上车",
+  "traditional": "上車",
+  "pinyin": "shàngchē",
+  "pinyinPlain": "shangche",
+  "syllables": [
+   "shang4",
+   "che1"
+  ],
+  "meaning": "to get on",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "请从前门上车。",
+   "pinyin": "Qǐng cóng qiánmén shàngchē.",
+   "en": "Please get on at the front door."
+  }
+ },
+ {
+  "id": 1039,
+  "simplified": "下车",
+  "traditional": "下車",
+  "pinyin": "xiàchē",
+  "pinyinPlain": "xiache",
+  "syllables": [
+   "xia4",
+   "che1"
+  ],
+  "meaning": "to get off",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "我在下一站下车。",
+   "pinyin": "Wǒ zài xià yí zhàn xiàchē.",
+   "en": "I'm getting off at the next stop."
+  }
+ },
+ {
+  "id": 1040,
+  "simplified": "下一站",
+  "traditional": "下一站",
+  "pinyin": "xià yí zhàn",
+  "pinyinPlain": "xiayizhan",
+  "syllables": [
+   "xia4",
+   "yi1",
+   "zhan4"
+  ],
+  "meaning": "next stop",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "下一站是哪里？",
+   "pinyin": "Xià yí zhàn shì nǎlǐ?",
+   "en": "What is the next stop?"
+  }
+ },
+ {
+  "id": 1041,
+  "simplified": "打车",
+  "traditional": "打車",
+  "pinyin": "dǎchē",
+  "pinyinPlain": "dache",
+  "syllables": [
+   "da3",
+   "che1"
+  ],
+  "meaning": "to take a taxi",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "太晚了，我们打车回去吧。",
+   "pinyin": "Tài wǎn le, wǒmen dǎchē huíqù ba.",
+   "en": "It's too late. Let's take a taxi back."
+  }
+ },
+ {
+  "id": 1042,
+  "simplified": "堵车",
+  "traditional": "堵車",
+  "pinyin": "dǔchē",
+  "pinyinPlain": "duche",
+  "syllables": [
+   "du3",
+   "che1"
+  ],
+  "meaning": "traffic jam",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "现在路上堵车吗？",
+   "pinyin": "Xiànzài lùshang dǔchē ma?",
+   "en": "Is there a traffic jam at the moment?"
+  }
+ },
+ {
+  "id": 1043,
+  "simplified": "路口",
+  "traditional": "路口",
+  "pinyin": "lùkǒu",
+  "pinyinPlain": "lukou",
+  "syllables": [
+   "lu4",
+   "kou3"
+  ],
+  "meaning": "intersection",
+  "measureWord": "个",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "在前面的路口停车。",
+   "pinyin": "Zài qiánmiàn de lùkǒu tíngchē.",
+   "en": "Stop at the intersection ahead."
+  }
+ },
+ {
+  "id": 1044,
+  "simplified": "停车",
+  "traditional": "停車",
+  "pinyin": "tíngchē",
+  "pinyinPlain": "tingche",
+  "syllables": [
+   "ting2",
+   "che1"
+  ],
+  "meaning": "to stop or park",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "这里可以停车吗？",
+   "pinyin": "Zhèlǐ kěyǐ tíngchē ma?",
+   "en": "Can you stop here?"
+  }
+ },
+ {
+  "id": 1045,
+  "simplified": "起飞",
+  "traditional": "起飛",
+  "pinyin": "qǐfēi",
+  "pinyinPlain": "qifei",
+  "syllables": [
+   "qi3",
+   "fei1"
+  ],
+  "meaning": "to take off",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "飞机什么时候起飞？",
+   "pinyin": "Fēijī shénme shíhou qǐfēi?",
+   "en": "When does the plane take off?"
+  }
+ },
+ {
+  "id": 1046,
+  "simplified": "登机口",
+  "traditional": "登機口",
+  "pinyin": "dēngjīkǒu",
+  "pinyinPlain": "dengjikou",
+  "syllables": [
+   "deng1",
+   "ji1",
+   "kou3"
+  ],
+  "meaning": "boarding gate",
+  "measureWord": "个",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "登机口改了吗？",
+   "pinyin": "Dēngjīkǒu gǎi le ma?",
+   "en": "Has the boarding gate changed?"
+  }
+ },
+ {
+  "id": 1047,
+  "simplified": "托运",
+  "traditional": "托運",
+  "pinyin": "tuōyùn",
+  "pinyinPlain": "tuoyun",
+  "syllables": [
+   "tuo1",
+   "yun4"
+  ],
+  "meaning": "to check in luggage",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "这个箱子需要托运。",
+   "pinyin": "Zhège xiāngzi xūyào tuōyùn.",
+   "en": "This suitcase needs to be checked in."
+  }
+ },
+ {
+  "id": 1048,
+  "simplified": "自行车",
+  "traditional": "自行車",
+  "pinyin": "zìxíngchē",
+  "pinyinPlain": "zixingche",
+  "syllables": [
+   "zi4",
+   "xing2",
+   "che1"
+  ],
+  "meaning": "bicycle",
+  "measureWord": "辆",
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "我想租一辆自行车。",
+   "pinyin": "Wǒ xiǎng zū yí liàng zìxíngchē.",
+   "en": "I'd like to rent a bicycle."
+  }
+ },
+ {
+  "id": 1049,
+  "simplified": "充值",
+  "traditional": "充值",
+  "pinyin": "chōngzhí",
+  "pinyinPlain": "chongzhi",
+  "syllables": [
+   "chong1",
+   "zhi2"
+  ],
+  "meaning": "to top up a card",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "我想给交通卡充值。",
+   "pinyin": "Wǒ xiǎng gěi jiāotōng kǎ chōngzhí.",
+   "en": "I'd like to top up my transport card."
+  }
+ },
+ {
+  "id": 1050,
+  "simplified": "赶",
+  "traditional": "趕",
+  "pinyin": "gǎn",
+  "pinyinPlain": "gan",
+  "syllables": [
+   "gan3"
+  ],
+  "meaning": "to rush to catch",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "transport",
+  "sentence": {
+   "zh": "我要赶八点的火车。",
+   "pinyin": "Wǒ yào gǎn bā diǎn de huǒchē.",
+   "en": "I have to catch the 8 o'clock train."
+  }
+ },
+ {
+  "id": 2001,
+  "simplified": "菜单",
+  "traditional": "菜單",
+  "pinyin": "càidān",
+  "pinyinPlain": "caidan",
+  "syllables": [
+   "cai4",
+   "dan1"
+  ],
+  "meaning": "menu",
+  "measureWord": "份",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "请给我看一下菜单。",
+   "pinyin": "Qǐng gěi wǒ kàn yíxià càidān.",
+   "en": "Please let me see the menu."
+  }
+ },
+ {
+  "id": 2002,
+  "simplified": "点菜",
+  "traditional": "點菜",
+  "pinyin": "diǎncài",
+  "pinyinPlain": "diancai",
+  "syllables": [
+   "dian3",
+   "cai4"
+  ],
+  "meaning": "to order food",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "我们可以点菜了。",
+   "pinyin": "Wǒmen kěyǐ diǎncài le.",
+   "en": "We're ready to order."
+  }
+ },
+ {
+  "id": 2003,
+  "simplified": "服务员",
+  "traditional": "服務員",
+  "pinyin": "fúwùyuán",
+  "pinyinPlain": "fuwuyuan",
+  "syllables": [
+   "fu2",
+   "wu4",
+   "yuan2"
+  ],
+  "meaning": "waiter, attendant",
+  "measureWord": "位",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "服务员，再来一双筷子。",
+   "pinyin": "Fúwùyuán, zài lái yì shuāng kuàizi.",
+   "en": "Excuse me, another pair of chopsticks, please."
+  }
+ },
+ {
+  "id": 2004,
+  "simplified": "买单",
+  "traditional": "買單",
+  "pinyin": "mǎidān",
+  "pinyinPlain": "maidan",
+  "syllables": [
+   "mai3",
+   "dan1"
+  ],
+  "meaning": "to pay the bill",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "你好，我们要买单。",
+   "pinyin": "Nǐ hǎo, wǒmen yào mǎidān.",
+   "en": "Hello, we'd like the bill."
+  }
+ },
+ {
+  "id": 2005,
+  "simplified": "餐厅",
+  "traditional": "餐廳",
+  "pinyin": "cāntīng",
+  "pinyinPlain": "canting",
+  "syllables": [
+   "can1",
+   "ting1"
+  ],
+  "meaning": "restaurant",
+  "measureWord": "家",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "附近有好的餐厅吗？",
+   "pinyin": "Fùjìn yǒu hǎo de cāntīng ma?",
+   "en": "Is there a good restaurant nearby?"
+  }
+ },
+ {
+  "id": 2006,
+  "simplified": "好吃",
+  "traditional": "好吃",
+  "pinyin": "hǎochī",
+  "pinyinPlain": "haochi",
+  "syllables": [
+   "hao3",
+   "chi1"
+  ],
+  "meaning": "tasty",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "这个菜真好吃！",
+   "pinyin": "Zhège cài zhēn hǎochī!",
+   "en": "This dish is really tasty!"
+  }
+ },
+ {
+  "id": 2007,
+  "simplified": "饿",
+  "traditional": "餓",
+  "pinyin": "è",
+  "pinyinPlain": "e",
+  "syllables": [
+   "e4"
+  ],
+  "meaning": "hungry",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "我饿了，去吃饭吧。",
+   "pinyin": "Wǒ è le, qù chīfàn ba.",
+   "en": "I'm hungry. Let's go and eat."
+  }
+ },
+ {
+  "id": 2008,
+  "simplified": "渴",
+  "traditional": "渴",
+  "pinyin": "kě",
+  "pinyinPlain": "ke",
+  "syllables": [
+   "ke3"
+  ],
+  "meaning": "thirsty",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "我很渴，想喝水。",
+   "pinyin": "Wǒ hěn kě, xiǎng hē shuǐ.",
+   "en": "I'm thirsty and want some water."
+  }
+ },
+ {
+  "id": 2009,
+  "simplified": "筷子",
+  "traditional": "筷子",
+  "pinyin": "kuàizi",
+  "pinyinPlain": "kuaizi",
+  "syllables": [
+   "kuai4",
+   "zi5"
+  ],
+  "meaning": "chopsticks",
+  "measureWord": "双",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "我不太会用筷子。",
+   "pinyin": "Wǒ bú tài huì yòng kuàizi.",
+   "en": "I'm not very good with chopsticks."
+  }
+ },
+ {
+  "id": 2010,
+  "simplified": "勺子",
+  "traditional": "勺子",
+  "pinyin": "sháozi",
+  "pinyinPlain": "shaozi",
+  "syllables": [
+   "shao2",
+   "zi5"
+  ],
+  "meaning": "spoon",
+  "measureWord": "把",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "可以给我一把勺子吗？",
+   "pinyin": "Kěyǐ gěi wǒ yì bǎ sháozi ma?",
+   "en": "Could you give me a spoon?"
+  }
+ },
+ {
+  "id": 2011,
+  "simplified": "米饭",
+  "traditional": "米飯",
+  "pinyin": "mǐfàn",
+  "pinyinPlain": "mifan",
+  "syllables": [
+   "mi3",
+   "fan4"
+  ],
+  "meaning": "cooked rice",
+  "measureWord": "碗",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "再来一碗米饭。",
+   "pinyin": "Zài lái yì wǎn mǐfàn.",
+   "en": "Another bowl of rice, please."
+  }
+ },
+ {
+  "id": 2012,
+  "simplified": "面条",
+  "traditional": "麵條",
+  "pinyin": "miàntiáo",
+  "pinyinPlain": "miantiao",
+  "syllables": [
+   "mian4",
+   "tiao2"
+  ],
+  "meaning": "noodles",
+  "measureWord": "碗",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "我早上想吃面条。",
+   "pinyin": "Wǒ zǎoshang xiǎng chī miàntiáo.",
+   "en": "I'd like noodles for breakfast."
+  }
+ },
+ {
+  "id": 2013,
+  "simplified": "饺子",
+  "traditional": "餃子",
+  "pinyin": "jiǎozi",
+  "pinyinPlain": "jiaozi",
+  "syllables": [
+   "jiao3",
+   "zi5"
+  ],
+  "meaning": "dumplings",
+  "measureWord": "个",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "饺子是什么馅儿的？",
+   "pinyin": "Jiǎozi shì shénme xiànr de?",
+   "en": "What filling do the dumplings have?"
+  }
+ },
+ {
+  "id": 2014,
+  "simplified": "包子",
+  "traditional": "包子",
+  "pinyin": "bāozi",
+  "pinyinPlain": "baozi",
+  "syllables": [
+   "bao1",
+   "zi5"
+  ],
+  "meaning": "steamed bun",
+  "measureWord": "个",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "我要两个包子。",
+   "pinyin": "Wǒ yào liǎng ge bāozi.",
+   "en": "I'd like two steamed buns."
+  }
+ },
+ {
+  "id": 2015,
+  "simplified": "炒饭",
+  "traditional": "炒飯",
+  "pinyin": "chǎofàn",
+  "pinyinPlain": "chaofan",
+  "syllables": [
+   "chao3",
+   "fan4"
+  ],
+  "meaning": "fried rice",
+  "measureWord": "份",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "来一份鸡蛋炒饭。",
+   "pinyin": "Lái yí fèn jīdàn chǎofàn.",
+   "en": "One egg fried rice, please."
+  }
+ },
+ {
+  "id": 2016,
+  "simplified": "鸡肉",
+  "traditional": "雞肉",
+  "pinyin": "jīròu",
+  "pinyinPlain": "jirou",
+  "syllables": [
+   "ji1",
+   "rou4"
+  ],
+  "meaning": "chicken meat",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "这里面有鸡肉吗？",
+   "pinyin": "Zhè lǐmiàn yǒu jīròu ma?",
+   "en": "Is there chicken in this?"
+  }
+ },
+ {
+  "id": 2017,
+  "simplified": "牛肉",
+  "traditional": "牛肉",
+  "pinyin": "niúròu",
+  "pinyinPlain": "niurou",
+  "syllables": [
+   "niu2",
+   "rou4"
+  ],
+  "meaning": "beef",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "我要一碗牛肉面。",
+   "pinyin": "Wǒ yào yì wǎn niúròu miàn.",
+   "en": "I'd like a bowl of beef noodles."
+  }
+ },
+ {
+  "id": 2018,
+  "simplified": "猪肉",
+  "traditional": "豬肉",
+  "pinyin": "zhūròu",
+  "pinyinPlain": "zhurou",
+  "syllables": [
+   "zhu1",
+   "rou4"
+  ],
+  "meaning": "pork",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "我不吃猪肉。",
+   "pinyin": "Wǒ bù chī zhūròu.",
+   "en": "I don't eat pork."
+  }
+ },
+ {
+  "id": 2019,
+  "simplified": "羊肉",
+  "traditional": "羊肉",
+  "pinyin": "yángròu",
+  "pinyinPlain": "yangrou",
+  "syllables": [
+   "yang2",
+   "rou4"
+  ],
+  "meaning": "lamb, mutton",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "西安的羊肉很有名。",
+   "pinyin": "Xī'ān de yángròu hěn yǒumíng.",
+   "en": "Xi'an is famous for its lamb."
+  }
+ },
+ {
+  "id": 2020,
+  "simplified": "鱼",
+  "traditional": "魚",
+  "pinyin": "yú",
+  "pinyinPlain": "yu",
+  "syllables": [
+   "yu2"
+  ],
+  "meaning": "fish",
+  "measureWord": "条",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "这条鱼怎么做？",
+   "pinyin": "Zhè tiáo yú zěnme zuò?",
+   "en": "How is this fish cooked?"
+  }
+ },
+ {
+  "id": 2021,
+  "simplified": "辣",
+  "traditional": "辢",
+  "pinyin": "là",
+  "pinyinPlain": "la",
+  "syllables": [
+   "la4"
+  ],
+  "meaning": "spicy",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "这个菜辣不辣？",
+   "pinyin": "Zhège cài là bu là?",
+   "en": "Is this dish spicy?"
+  }
+ },
+ {
+  "id": 2022,
+  "simplified": "甜",
+  "traditional": "甜",
+  "pinyin": "tián",
+  "pinyinPlain": "tian",
+  "syllables": [
+   "tian2"
+  ],
+  "meaning": "sweet",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "这个饮料太甜了。",
+   "pinyin": "Zhège yǐnliào tài tián le.",
+   "en": "This drink is too sweet."
+  }
+ },
+ {
+  "id": 2023,
+  "simplified": "酸",
+  "traditional": "酸",
+  "pinyin": "suān",
+  "pinyinPlain": "suan",
+  "syllables": [
+   "suan1"
+  ],
+  "meaning": "sour",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "这个汤有点儿酸。",
+   "pinyin": "Zhège tāng yǒudiǎnr suān.",
+   "en": "This soup is a little sour."
+  }
+ },
+ {
+  "id": 2024,
+  "simplified": "咸",
+  "traditional": "咸",
+  "pinyin": "xián",
+  "pinyinPlain": "xian",
+  "syllables": [
+   "xian2"
+  ],
+  "meaning": "salty",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "今天的菜有点儿咸。",
+   "pinyin": "Jīntiān de cài yǒudiǎnr xián.",
+   "en": "Today's food is a little salty."
+  }
+ },
+ {
+  "id": 2025,
+  "simplified": "吃素",
+  "traditional": "吃素",
+  "pinyin": "chīsù",
+  "pinyinPlain": "chisu",
+  "syllables": [
+   "chi1",
+   "su4"
+  ],
+  "meaning": "to be vegetarian",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "我吃素，不吃肉。",
+   "pinyin": "Wǒ chīsù, bù chī ròu.",
+   "en": "I'm vegetarian. I don't eat meat."
+  }
+ },
+ {
+  "id": 2026,
+  "simplified": "过敏",
+  "traditional": "過敏",
+  "pinyin": "guòmǐn",
+  "pinyinPlain": "guomin",
+  "syllables": [
+   "guo4",
+   "min3"
+  ],
+  "meaning": "to be allergic",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "我对花生过敏。",
+   "pinyin": "Wǒ duì huāshēng guòmǐn.",
+   "en": "I'm allergic to peanuts."
+  }
+ },
+ {
+  "id": 2027,
+  "simplified": "花生",
+  "traditional": "花生",
+  "pinyin": "huāshēng",
+  "pinyinPlain": "huasheng",
+  "syllables": [
+   "hua1",
+   "sheng1"
+  ],
+  "meaning": "peanut",
+  "measureWord": "颗",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "菜里有没有花生？",
+   "pinyin": "Cài lǐ yǒu méiyǒu huāshēng?",
+   "en": "Are there peanuts in the dish?"
+  }
+ },
+ {
+  "id": 2028,
+  "simplified": "海鲜",
+  "traditional": "海鮮",
+  "pinyin": "hǎixiān",
+  "pinyinPlain": "haixian",
+  "syllables": [
+   "hai3",
+   "xian1"
+  ],
+  "meaning": "seafood",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "我不能吃海鲜。",
+   "pinyin": "Wǒ bù néng chī hǎixiān.",
+   "en": "I can't eat seafood."
+  }
+ },
+ {
+  "id": 2029,
+  "simplified": "豆腐",
+  "traditional": "豆腐",
+  "pinyin": "dòufu",
+  "pinyinPlain": "doufu",
+  "syllables": [
+   "dou4",
+   "fu5"
+  ],
+  "meaning": "tofu",
+  "measureWord": "块",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "我想试试麻婆豆腐。",
+   "pinyin": "Wǒ xiǎng shìshi mápó dòufu.",
+   "en": "I'd like to try mapo tofu."
+  }
+ },
+ {
+  "id": 2030,
+  "simplified": "鸡蛋",
+  "traditional": "雞蛋",
+  "pinyin": "jīdàn",
+  "pinyinPlain": "jidan",
+  "syllables": [
+   "ji1",
+   "dan4"
+  ],
+  "meaning": "egg",
+  "measureWord": "个",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "早餐有鸡蛋吗？",
+   "pinyin": "Zǎocān yǒu jīdàn ma?",
+   "en": "Are there eggs for breakfast?"
+  }
+ },
+ {
+  "id": 2031,
+  "simplified": "蔬菜",
+  "traditional": "蔬菜",
+  "pinyin": "shūcài",
+  "pinyinPlain": "shucai",
+  "syllables": [
+   "shu1",
+   "cai4"
+  ],
+  "meaning": "vegetables",
+  "measureWord": "种",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "今天有什么新鲜蔬菜？",
+   "pinyin": "Jīntiān yǒu shénme xīnxiān shūcài?",
+   "en": "What fresh vegetables do you have today?"
+  }
+ },
+ {
+  "id": 2032,
+  "simplified": "水果",
+  "traditional": "水果",
+  "pinyin": "shuǐguǒ",
+  "pinyinPlain": "shuiguo",
+  "syllables": [
+   "shui3",
+   "guo3"
+  ],
+  "meaning": "fruit",
+  "measureWord": "种",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "哪里可以买水果？",
+   "pinyin": "Nǎlǐ kěyǐ mǎi shuǐguǒ?",
+   "en": "Where can I buy fruit?"
+  }
+ },
+ {
+  "id": 2033,
+  "simplified": "汤",
+  "traditional": "湯",
+  "pinyin": "tāng",
+  "pinyinPlain": "tang",
+  "syllables": [
+   "tang1"
+  ],
+  "meaning": "soup",
+  "measureWord": "碗",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "这碗汤很热，小心。",
+   "pinyin": "Zhè wǎn tāng hěn rè, xiǎoxīn.",
+   "en": "This soup is hot, be careful."
+  }
+ },
+ {
+  "id": 2034,
+  "simplified": "早餐",
+  "traditional": "早餐",
+  "pinyin": "zǎocān",
+  "pinyinPlain": "zaocan",
+  "syllables": [
+   "zao3",
+   "can1"
+  ],
+  "meaning": "breakfast",
+  "measureWord": "份",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "早餐几点开始？",
+   "pinyin": "Zǎocān jǐ diǎn kāishǐ?",
+   "en": "What time does breakfast start?"
+  }
+ },
+ {
+  "id": 2035,
+  "simplified": "午餐",
+  "traditional": "午餐",
+  "pinyin": "wǔcān",
+  "pinyinPlain": "wucan",
+  "syllables": [
+   "wu3",
+   "can1"
+  ],
+  "meaning": "lunch",
+  "measureWord": "份",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "午餐你想吃什么？",
+   "pinyin": "Wǔcān nǐ xiǎng chī shénme?",
+   "en": "What would you like for lunch?"
+  }
+ },
+ {
+  "id": 2036,
+  "simplified": "晚餐",
+  "traditional": "晚餐",
+  "pinyin": "wǎncān",
+  "pinyinPlain": "wancan",
+  "syllables": [
+   "wan3",
+   "can1"
+  ],
+  "meaning": "dinner",
+  "measureWord": "份",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "我们一起吃晚餐吧。",
+   "pinyin": "Wǒmen yìqǐ chī wǎncān ba.",
+   "en": "Let's have dinner together."
+  }
+ },
+ {
+  "id": 2037,
+  "simplified": "小吃",
+  "traditional": "小吃",
+  "pinyin": "xiǎochī",
+  "pinyinPlain": "xiaochi",
+  "syllables": [
+   "xiao3",
+   "chi1"
+  ],
+  "meaning": "street snack",
+  "measureWord": "种",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "成都的小吃很多。",
+   "pinyin": "Chéngdū de xiǎochī hěn duō.",
+   "en": "Chengdu has a lot of street snacks."
+  }
+ },
+ {
+  "id": 2038,
+  "simplified": "火锅",
+  "traditional": "火鍋",
+  "pinyin": "huǒguō",
+  "pinyinPlain": "huoguo",
+  "syllables": [
+   "huo3",
+   "guo1"
+  ],
+  "meaning": "hot pot",
+  "measureWord": "顿",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "今晚去吃火锅吧！",
+   "pinyin": "Jīnwǎn qù chī huǒguō ba!",
+   "en": "Let's go for hot pot tonight!"
+  }
+ },
+ {
+  "id": 2039,
+  "simplified": "烤鸭",
+  "traditional": "烤鴨",
+  "pinyin": "kǎoyā",
+  "pinyinPlain": "kaoya",
+  "syllables": [
+   "kao3",
+   "ya1"
+  ],
+  "meaning": "roast duck",
+  "measureWord": "只",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "我们要半只烤鸭。",
+   "pinyin": "Wǒmen yào bàn zhī kǎoyā.",
+   "en": "We'd like half a roast duck."
+  }
+ },
+ {
+  "id": 2040,
+  "simplified": "矿泉水",
+  "traditional": "礦泉水",
+  "pinyin": "kuàngquánshuǐ",
+  "pinyinPlain": "kuangquanshui",
+  "syllables": [
+   "kuang4",
+   "quan2",
+   "shui3"
+  ],
+  "meaning": "bottled water",
+  "measureWord": "瓶",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "请给我一瓶矿泉水。",
+   "pinyin": "Qǐng gěi wǒ yì píng kuàngquánshuǐ.",
+   "en": "Please give me a bottle of water."
+  }
+ },
+ {
+  "id": 2041,
+  "simplified": "热水",
+  "traditional": "熱水",
+  "pinyin": "rèshuǐ",
+  "pinyinPlain": "reshui",
+  "syllables": [
+   "re4",
+   "shui3"
+  ],
+  "meaning": "hot water",
+  "measureWord": "杯",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "可以给我一杯热水吗？",
+   "pinyin": "Kěyǐ gěi wǒ yì bēi rèshuǐ ma?",
+   "en": "Could I have a cup of hot water?"
+  }
+ },
+ {
+  "id": 2042,
+  "simplified": "冰",
+  "traditional": "冰",
+  "pinyin": "bīng",
+  "pinyinPlain": "bing",
+  "syllables": [
+   "bing1"
+  ],
+  "meaning": "ice",
+  "measureWord": "块",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "我的可乐不要加冰。",
+   "pinyin": "Wǒ de kělè búyào jiā bīng.",
+   "en": "No ice in my cola, please."
+  }
+ },
+ {
+  "id": 2043,
+  "simplified": "茶",
+  "traditional": "茶",
+  "pinyin": "chá",
+  "pinyinPlain": "cha",
+  "syllables": [
+   "cha2"
+  ],
+  "meaning": "tea",
+  "measureWord": "杯",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "你想喝什么茶？",
+   "pinyin": "Nǐ xiǎng hē shénme chá?",
+   "en": "What tea would you like?"
+  }
+ },
+ {
+  "id": 2044,
+  "simplified": "咖啡",
+  "traditional": "咖啡",
+  "pinyin": "kāfēi",
+  "pinyinPlain": "kafei",
+  "syllables": [
+   "ka1",
+   "fei1"
+  ],
+  "meaning": "coffee",
+  "measureWord": "杯",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "我要一杯热咖啡。",
+   "pinyin": "Wǒ yào yì bēi rè kāfēi.",
+   "en": "I'd like a hot coffee."
+  }
+ },
+ {
+  "id": 2045,
+  "simplified": "啤酒",
+  "traditional": "啤酒",
+  "pinyin": "píjiǔ",
+  "pinyinPlain": "pijiu",
+  "syllables": [
+   "pi2",
+   "jiu3"
+  ],
+  "meaning": "beer",
+  "measureWord": "瓶",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "来两瓶冰啤酒。",
+   "pinyin": "Lái liǎng píng bīng píjiǔ.",
+   "en": "Two cold beers, please."
+  }
+ },
+ {
+  "id": 2046,
+  "simplified": "果汁",
+  "traditional": "果汁",
+  "pinyin": "guǒzhī",
+  "pinyinPlain": "guozhi",
+  "syllables": [
+   "guo3",
+   "zhi1"
+  ],
+  "meaning": "fruit juice",
+  "measureWord": "杯",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "有没有新鲜的果汁？",
+   "pinyin": "Yǒu méiyǒu xīnxiān de guǒzhī?",
+   "en": "Do you have fresh juice?"
+  }
+ },
+ {
+  "id": 2047,
+  "simplified": "牛奶",
+  "traditional": "牛奶",
+  "pinyin": "niúnǎi",
+  "pinyinPlain": "niunai",
+  "syllables": [
+   "niu2",
+   "nai3"
+  ],
+  "meaning": "milk",
+  "measureWord": "杯",
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "咖啡里要加牛奶吗？",
+   "pinyin": "Kāfēi lǐ yào jiā niúnǎi ma?",
+   "en": "Would you like milk in your coffee?"
+  }
+ },
+ {
+  "id": 2048,
+  "simplified": "打包",
+  "traditional": "打包",
+  "pinyin": "dǎbāo",
+  "pinyinPlain": "dabao",
+  "syllables": [
+   "da3",
+   "bao1"
+  ],
+  "meaning": "to pack to take away",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "吃不完，可以打包吗？",
+   "pinyin": "Chī bu wán, kěyǐ dǎbāo ma?",
+   "en": "I can't finish it. Can I take it away?"
+  }
+ },
+ {
+  "id": 2049,
+  "simplified": "推荐",
+  "traditional": "推薦",
+  "pinyin": "tuījiàn",
+  "pinyinPlain": "tuijian",
+  "syllables": [
+   "tui1",
+   "jian4"
+  ],
+  "meaning": "to recommend",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "你推荐哪个菜？",
+   "pinyin": "Nǐ tuījiàn nǎge cài?",
+   "en": "Which dish do you recommend?"
+  }
+ },
+ {
+  "id": 2050,
+  "simplified": "排队",
+  "traditional": "排隊",
+  "pinyin": "páiduì",
+  "pinyinPlain": "paidui",
+  "syllables": [
+   "pai2",
+   "dui4"
+  ],
+  "meaning": "to queue",
+  "measureWord": null,
+  "source": "travel",
+  "pack": "food",
+  "sentence": {
+   "zh": "吃饭要排队吗？",
+   "pinyin": "Chīfàn yào páiduì ma?",
+   "en": "Do we have to queue to eat?"
+  }
+ }
+]

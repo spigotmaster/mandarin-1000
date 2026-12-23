@@ -1,0 +1,116 @@
+import 'fake-indexeddb/auto';
+import { beforeEach, describe, expect, it } from 'vitest';
+import { Rating } from 'ts-fsrs';
+import { markTone, plainPinyin, questions, searchWords, toneParts, wordById, words } from './content';
+import { db, exportBackup, importBackup, introduce, markKnown, saveAnswer } from './db/db';
+import { dayKey, streak, tripPlan } from './progress/days';
+import { statuses } from './progress/status';
+import { buildQueue, choices, itemWord, plan, requeue, toneChoices, type Item } from './session/queue';
+
+const now = new Date(2027, 0, 4, 9);
+beforeEach(async () => { await Promise.all([db.cards.clear(), db.reviews.clear(), db.days.clear(), db.settings.clear()]); });
+
+describe('content', () => {
+  it('has unique ids and every question can be filled', () => {
+    expect(new Set(words.map((w) => w.id)).size).toBe(100);
+    for (const q of questions) {
+      expect(q.patternZh).toContain('{w}'); expect(q.patternPinyin).toContain('{p}'); expect(q.situation).toContain('{e}');
+      for (const f of q.fills) expect(wordById.has(f.wordId)).toBe(true);
+    }
+  });
+  it('finds a word from English, pinyin and characters', () => {
+    for (const q of ['subway', 'ditie', 'di tie', 'dìtiě', '地铁', '地鐵']) expect(searchWords(q).map((w) => w.simplified)).toContain('地铁');
+  });
+  it('writes tone marks in the right place', () => {
+    expect(['tie3', 'zou3', 'gui4', 'jiu3', 'nv3', 'de5'].map(markTone)).toEqual(['tiě', 'zǒu', 'guì', 'jiǔ', 'nǚ', 'de']);
+    expect(words.filter((w) => !toneParts(w)).map((w) => w.simplified)).toEqual(['下一站']); // spoken yí, dictionary yī
+    expect(plainPinyin('Lǜ chá')).toBe(plainPinyin('lv cha'));
+  });
+});
+
+describe('saving', () => {
+  it('counts a double tap once and unlocks saying after hearing and reading', async () => {
+    const id = words[0]!.id;
+    await introduce(id, now);
+    await saveAnswer('a', id, 'read', Rating.Good, now);
+    await saveAnswer('a', id, 'read', Rating.Good, now);
+    expect(await db.reviews.count()).toBe(1);
+    await saveAnswer('b', id, 'read', Rating.Good, now);
+    expect(await db.cards.get([id, 'recall'])).toBeUndefined();
+    await saveAnswer('c', id, 'listen', Rating.Good, now);
+    await saveAnswer('d', id, 'listen', Rating.Good, now);
+    expect(await db.cards.get([id, 'recall'])).toBeDefined();
+  });
+  it('treats a known word as strong until it is missed', async () => {
+    const id = words[0]!.id;
+    await markKnown(id, 0, now);
+    expect(statuses(await db.cards.toArray()).get(id)).toBe('strong');
+    await saveAnswer('x', id, 'read', Rating.Again, now);
+    expect(statuses(await db.cards.toArray()).get(id)).toBe('learning');
+  });
+  it('restores a backup exactly and leaves progress alone if the file is bad', async () => {
+    await introduce(words[0]!.id, now);
+    await saveAnswer('a', words[0]!.id, 'read', Rating.Good, now);
+    const file = await exportBackup(), before = await db.cards.toArray();
+    await expect(importBackup('{"app":"other"}')).rejects.toThrow();
+    await expect(importBackup(file.replace('"skill":"listen"', '"skill":"nope"'))).rejects.toThrow('nothing was changed');
+    expect(await db.cards.toArray()).toEqual(before);
+    await db.cards.clear();
+    expect(await importBackup(file)).toBe(1);
+    expect(await db.cards.toArray()).toEqual(before);
+  });
+});
+
+describe('sessions', () => {
+  it('teaches a word before testing it, never twice in a row', () => {
+    const p = plan({ cards: [], now, today: dayKey(now), perDay: 10 });
+    expect(p.fresh).toHaveLength(5);
+    for (let n = 0; n < 200; n++) {
+      const q = buildQueue(p, new Set(), true);
+      const met = new Set<number>();
+      q.forEach((i, k) => {
+        if (i.kind === 'intro') met.add(i.word.id); else expect(met.has(itemWord(i))).toBe(true);
+        if (k && i.kind === 'card' && q[k - 1]!.kind === 'card') expect(itemWord(i)).not.toBe(itemWord(q[k - 1]!));
+      });
+    }
+  });
+  it('stops adding new words at the daily limit', async () => {
+    for (const w of words.slice(0, 10)) await introduce(w.id, now);
+    const cards = await db.cards.toArray();
+    expect(plan({ cards, now, today: dayKey(now), perDay: 10 }).fresh).toHaveLength(0);
+    expect(plan({ cards, now, today: dayKey(now), perDay: 12 }).fresh).toHaveLength(2);
+    expect(plan({ cards, now, today: '2027-01-05', perDay: 10 }).fresh).toHaveLength(5);
+  });
+  it('puts a missed card back later', () => {
+    const item = (i: number): Item => ({ kind: 'card', word: words[i]!, skill: 'read', form: 'meaning', tries: 0 });
+    const q = requeue([item(1), item(2), item(3), item(4)], item(0), 3);
+    expect(q.map(itemWord).indexOf(words[0]!.id)).toBe(3);
+  });
+  it('gives four different choices with one right answer', () => {
+    for (const w of words) {
+      const c = choices(w, (x) => x.meaning);
+      expect(new Set(c.map((x) => x.meaning)).size).toBe(4); expect(c).toContain(w);
+      const t = toneChoices(w).map((s) => s.join());
+      expect(new Set(t).size).toBe(4); expect(t).toContain(w.syllables.join());
+    }
+  });
+});
+
+describe('days', () => {
+  it('forgives two missed days a month, not three', () => {
+    expect(streak(['2027-01-04', '2027-01-05'], '2027-01-05')).toBe(2);
+    expect(streak(['2027-01-04', '2027-01-05'], '2027-01-06')).toBe(2);
+    expect(streak(['2027-01-02', '2027-01-05'], '2027-01-05')).toBe(2);
+    expect(streak(['2027-01-02', '2027-01-06'], '2027-01-06')).toBe(1);
+    expect(streak([], '2027-01-06')).toBe(0);
+  });
+  it('paces the trip and never flies the plane backwards', () => {
+    const t = (today: string, unknown: number, studied: string[]) => tripPlan({ today, tripDate: '2027-02-01', setOn: '2027-01-04', unknown, studied });
+    expect(t('2027-01-04', 240, []).pace).toBe(10);
+    expect(t('2027-01-20', 240, []).tooFast).toBe(true);
+    expect(t('2027-01-29', 50, []).pace).toBe(0);
+    const s = ['2027-01-04', '2027-01-05'];
+    expect(t('2027-01-06', 1, s).plane).toBe(t('2027-01-05', 1, s).plane);
+    expect(t('2027-02-01', 1, s).landed).toBe(true);
+  });
+});

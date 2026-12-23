@@ -1,0 +1,103 @@
+# characters | pinyin | meaning | measure word | sentence | sentence pinyin | sentence meaning
+@transport
+地铁|dìtiě|subway, metro|条|我们坐地铁去吧。|Wǒmen zuò dìtiě qù ba.|Let's take the subway.
+地铁站|dìtiězhàn|subway station|个|最近的地铁站在哪儿？|Zuìjìn de dìtiězhàn zài nǎr?|Where is the nearest subway station?
+火车|huǒchē|train|列|火车几点开？|Huǒchē jǐ diǎn kāi?|What time does the train leave?
+高铁|gāotiě|high-speed train|列|坐高铁比较快。|Zuò gāotiě bǐjiào kuài.|The high-speed train is faster.
+火车站|huǒchēzhàn|train station|个|请送我去火车站。|Qǐng sòng wǒ qù huǒchēzhàn.|Please take me to the train station.
+车票|chēpiào|train or bus ticket|张|我的车票丢了。|Wǒ de chēpiào diū le.|I've lost my ticket.
+站台|zhàntái|platform|个|去上海是哪个站台？|Qù Shànghǎi shì nǎge zhàntái?|Which platform is it for Shanghai?
+出口|chūkǒu|exit|个|我在三号出口等你。|Wǒ zài sān hào chūkǒu děng nǐ.|I'll wait for you at exit 3.
+入口|rùkǒu|entrance|个|入口在那边。|Rùkǒu zài nàbiān.|The entrance is over there.
+换乘|huànchéng|to change lines||我需要在哪儿换乘？|Wǒ xūyào zài nǎr huànchéng?|Where do I need to change lines?
+出租车|chūzūchē|taxi|辆|哪里可以坐出租车？|Nǎlǐ kěyǐ zuò chūzūchē?|Where can I get a taxi?
+司机|sījī|driver|位|司机师傅，请开慢一点。|Sījī shīfu, qǐng kāi màn yìdiǎn.|Driver, please go a bit slower.
+公交车|gōngjiāochē|city bus|辆|这辆公交车去博物馆吗？|Zhè liàng gōngjiāochē qù bówùguǎn ma?|Does this bus go to the museum?
+车站|chēzhàn|station or bus stop|个|车站离这里远吗？|Chēzhàn lí zhèlǐ yuǎn ma?|Is the station far from here?
+机场|jīchǎng|airport|个|去机场要多长时间？|Qù jīchǎng yào duō cháng shíjiān?|How long does it take to get to the airport?
+飞机|fēijī|plane|架|我的飞机下午三点起飞。|Wǒ de fēijī xiàwǔ sān diǎn qǐfēi.|My plane takes off at 3 pm.
+航班|hángbān|flight|个|我的航班晚点了。|Wǒ de hángbān wǎndiǎn le.|My flight is delayed.
+登机牌|dēngjīpái|boarding pass|张|请出示登机牌。|Qǐng chūshì dēngjīpái.|Please show your boarding pass.
+护照|hùzhào|passport|本|这是我的护照。|Zhè shì wǒ de hùzhào.|This is my passport.
+行李|xíngli|luggage|件|我有两件行李。|Wǒ yǒu liǎng jiàn xíngli.|I have two pieces of luggage.
+售票处|shòupiàochù|ticket office|个|售票处几点开门？|Shòupiàochù jǐ diǎn kāimén?|What time does the ticket office open?
+座位|zuòwèi|seat|个|这个座位有人吗？|Zhège zuòwèi yǒu rén ma?|Is this seat taken?
+二等座|èrděngzuò|second-class seat|个|我想买一张二等座。|Wǒ xiǎng mǎi yì zhāng èrděngzuò.|I'd like to buy a second-class ticket.
+靠窗|kàochuāng|by the window||我想要靠窗的座位。|Wǒ xiǎng yào kàochuāng de zuòwèi.|I'd like a window seat.
+安检|ānjiǎn|security check||请先过安检。|Qǐng xiān guò ānjiǎn.|Please go through security first.
+候车室|hòuchēshì|waiting room|个|我们在候车室等吧。|Wǒmen zài hòuchēshì děng ba.|Let's wait in the waiting room.
+检票口|jiǎnpiàokǒu|ticket gate|个|请到五号检票口。|Qǐng dào wǔ hào jiǎnpiàokǒu.|Please go to ticket gate 5.
+单程|dānchéng|one-way||我要一张单程票。|Wǒ yào yì zhāng dānchéng piào.|I want a one-way ticket.
+往返|wǎngfǎn|return, round trip||往返票多少钱？|Wǎngfǎn piào duōshao qián?|How much is a return ticket?
+箱子|xiāngzi|suitcase, box|个|我的箱子不见了。|Wǒ de xiāngzi bú jiàn le.|My suitcase is missing.
+晚点|wǎndiǎn|to be delayed||火车晚点了二十分钟。|Huǒchē wǎndiǎn le èrshí fēnzhōng.|The train is twenty minutes late.
+取消|qǔxiāo|to cancel||我的航班取消了。|Wǒ de hángbān qǔxiāo le.|My flight has been cancelled.
+改签|gǎiqiān|to change a ticket||我想改签到明天。|Wǒ xiǎng gǎiqiān dào míngtiān.|I'd like to change my ticket to tomorrow.
+退票|tuìpiào|to refund a ticket||我可以退票吗？|Wǒ kěyǐ tuìpiào ma?|Can I get a refund on this ticket?
+末班车|mòbānchē|last train or bus|趟|末班车是几点？|Mòbānchē shì jǐ diǎn?|What time is the last train?
+出发|chūfā|to set off||我们明天早上七点出发。|Wǒmen míngtiān zǎoshang qī diǎn chūfā.|We set off at 7 tomorrow morning.
+到达|dàodá|to arrive||火车几点到达北京？|Huǒchē jǐ diǎn dàodá Běijīng?|What time does the train arrive in Beijing?
+上车|shàngchē|to get on||请从前门上车。|Qǐng cóng qiánmén shàngchē.|Please get on at the front door.
+下车|xiàchē|to get off||我在下一站下车。|Wǒ zài xià yí zhàn xiàchē.|I'm getting off at the next stop.
+下一站|xià yí zhàn|next stop||下一站是哪里？|Xià yí zhàn shì nǎlǐ?|What is the next stop?
+打车|dǎchē|to take a taxi||太晚了，我们打车回去吧。|Tài wǎn le, wǒmen dǎchē huíqù ba.|It's too late. Let's take a taxi back.
+堵车|dǔchē|traffic jam||现在路上堵车吗？|Xiànzài lùshang dǔchē ma?|Is there a traffic jam at the moment?
+路口|lùkǒu|intersection|个|在前面的路口停车。|Zài qiánmiàn de lùkǒu tíngchē.|Stop at the intersection ahead.
+停车|tíngchē|to stop or park||这里可以停车吗？|Zhèlǐ kěyǐ tíngchē ma?|Can you stop here?
+起飞|qǐfēi|to take off||飞机什么时候起飞？|Fēijī shénme shíhou qǐfēi?|When does the plane take off?
+登机口|dēngjīkǒu|boarding gate|个|登机口改了吗？|Dēngjīkǒu gǎi le ma?|Has the boarding gate changed?
+托运|tuōyùn|to check in luggage||这个箱子需要托运。|Zhège xiāngzi xūyào tuōyùn.|This suitcase needs to be checked in.
+自行车|zìxíngchē|bicycle|辆|我想租一辆自行车。|Wǒ xiǎng zū yí liàng zìxíngchē.|I'd like to rent a bicycle.
+充值|chōngzhí|to top up a card||我想给交通卡充值。|Wǒ xiǎng gěi jiāotōng kǎ chōngzhí.|I'd like to top up my transport card.
+赶|gǎn|to rush to catch||我要赶八点的火车。|Wǒ yào gǎn bā diǎn de huǒchē.|I have to catch the 8 o'clock train.
+@food
+菜单|càidān|menu|份|请给我看一下菜单。|Qǐng gěi wǒ kàn yíxià càidān.|Please let me see the menu.
+点菜|diǎncài|to order food||我们可以点菜了。|Wǒmen kěyǐ diǎncài le.|We're ready to order.
+服务员|fúwùyuán|waiter, attendant|位|服务员，再来一双筷子。|Fúwùyuán, zài lái yì shuāng kuàizi.|Excuse me, another pair of chopsticks, please.
+买单|mǎidān|to pay the bill||你好，我们要买单。|Nǐ hǎo, wǒmen yào mǎidān.|Hello, we'd like the bill.
+餐厅|cāntīng|restaurant|家|附近有好的餐厅吗？|Fùjìn yǒu hǎo de cāntīng ma?|Is there a good restaurant nearby?
+好吃|hǎochī|tasty||这个菜真好吃！|Zhège cài zhēn hǎochī!|This dish is really tasty!
+饿|è|hungry||我饿了，去吃饭吧。|Wǒ è le, qù chīfàn ba.|I'm hungry. Let's go and eat.
+渴|kě|thirsty||我很渴，想喝水。|Wǒ hěn kě, xiǎng hē shuǐ.|I'm thirsty and want some water.
+筷子|kuàizi|chopsticks|双|我不太会用筷子。|Wǒ bú tài huì yòng kuàizi.|I'm not very good with chopsticks.
+勺子|sháozi|spoon|把|可以给我一把勺子吗？|Kěyǐ gěi wǒ yì bǎ sháozi ma?|Could you give me a spoon?
+米饭|mǐfàn|cooked rice|碗|再来一碗米饭。|Zài lái yì wǎn mǐfàn.|Another bowl of rice, please.
+面条|miàntiáo|noodles|碗|我早上想吃面条。|Wǒ zǎoshang xiǎng chī miàntiáo.|I'd like noodles for breakfast.
+饺子|jiǎozi|dumplings|个|饺子是什么馅儿的？|Jiǎozi shì shénme xiànr de?|What filling do the dumplings have?
+包子|bāozi|steamed bun|个|我要两个包子。|Wǒ yào liǎng ge bāozi.|I'd like two steamed buns.
+炒饭|chǎofàn|fried rice|份|来一份鸡蛋炒饭。|Lái yí fèn jīdàn chǎofàn.|One egg fried rice, please.
+鸡肉|jīròu|chicken meat||这里面有鸡肉吗？|Zhè lǐmiàn yǒu jīròu ma?|Is there chicken in this?
+牛肉|niúròu|beef||我要一碗牛肉面。|Wǒ yào yì wǎn niúròu miàn.|I'd like a bowl of beef noodles.
+猪肉|zhūròu|pork||我不吃猪肉。|Wǒ bù chī zhūròu.|I don't eat pork.
+羊肉|yángròu|lamb, mutton||西安的羊肉很有名。|Xī'ān de yángròu hěn yǒumíng.|Xi'an is famous for its lamb.
+鱼|yú|fish|条|这条鱼怎么做？|Zhè tiáo yú zěnme zuò?|How is this fish cooked?
+辣|là|spicy||这个菜辣不辣？|Zhège cài là bu là?|Is this dish spicy?
+甜|tián|sweet||这个饮料太甜了。|Zhège yǐnliào tài tián le.|This drink is too sweet.
+酸|suān|sour||这个汤有点儿酸。|Zhège tāng yǒudiǎnr suān.|This soup is a little sour.
+咸|xián|salty||今天的菜有点儿咸。|Jīntiān de cài yǒudiǎnr xián.|Today's food is a little salty.
+吃素|chīsù|to be vegetarian||我吃素，不吃肉。|Wǒ chīsù, bù chī ròu.|I'm vegetarian. I don't eat meat.
+过敏|guòmǐn|to be allergic||我对花生过敏。|Wǒ duì huāshēng guòmǐn.|I'm allergic to peanuts.
+花生|huāshēng|peanut|颗|菜里有没有花生？|Cài lǐ yǒu méiyǒu huāshēng?|Are there peanuts in the dish?
+海鲜|hǎixiān|seafood||我不能吃海鲜。|Wǒ bù néng chī hǎixiān.|I can't eat seafood.
+豆腐|dòufu|tofu|块|我想试试麻婆豆腐。|Wǒ xiǎng shìshi mápó dòufu.|I'd like to try mapo tofu.
+鸡蛋|jīdàn|egg|个|早餐有鸡蛋吗？|Zǎocān yǒu jīdàn ma?|Are there eggs for breakfast?
+蔬菜|shūcài|vegetables|种|今天有什么新鲜蔬菜？|Jīntiān yǒu shénme xīnxiān shūcài?|What fresh vegetables do you have today?
+水果|shuǐguǒ|fruit|种|哪里可以买水果？|Nǎlǐ kěyǐ mǎi shuǐguǒ?|Where can I buy fruit?
+汤|tāng|soup|碗|这碗汤很热，小心。|Zhè wǎn tāng hěn rè, xiǎoxīn.|This soup is hot, be careful.
+早餐|zǎocān|breakfast|份|早餐几点开始？|Zǎocān jǐ diǎn kāishǐ?|What time does breakfast start?
+午餐|wǔcān|lunch|份|午餐你想吃什么？|Wǔcān nǐ xiǎng chī shénme?|What would you like for lunch?
+晚餐|wǎncān|dinner|份|我们一起吃晚餐吧。|Wǒmen yìqǐ chī wǎncān ba.|Let's have dinner together.
+小吃|xiǎochī|street snack|种|成都的小吃很多。|Chéngdū de xiǎochī hěn duō.|Chengdu has a lot of street snacks.
+火锅|huǒguō|hot pot|顿|今晚去吃火锅吧！|Jīnwǎn qù chī huǒguō ba!|Let's go for hot pot tonight!
+烤鸭|kǎoyā|roast duck|只|我们要半只烤鸭。|Wǒmen yào bàn zhī kǎoyā.|We'd like half a roast duck.
+矿泉水|kuàngquánshuǐ|bottled water|瓶|请给我一瓶矿泉水。|Qǐng gěi wǒ yì píng kuàngquánshuǐ.|Please give me a bottle of water.
+热水|rèshuǐ|hot water|杯|可以给我一杯热水吗？|Kěyǐ gěi wǒ yì bēi rèshuǐ ma?|Could I have a cup of hot water?
+冰|bīng|ice|块|我的可乐不要加冰。|Wǒ de kělè búyào jiā bīng.|No ice in my cola, please.
+茶|chá|tea|杯|你想喝什么茶？|Nǐ xiǎng hē shénme chá?|What tea would you like?
+咖啡|kāfēi|coffee|杯|我要一杯热咖啡。|Wǒ yào yì bēi rè kāfēi.|I'd like a hot coffee.
+啤酒|píjiǔ|beer|瓶|来两瓶冰啤酒。|Lái liǎng píng bīng píjiǔ.|Two cold beers, please.
+果汁|guǒzhī|fruit juice|杯|有没有新鲜的果汁？|Yǒu méiyǒu xīnxiān de guǒzhī?|Do you have fresh juice?
+牛奶|niúnǎi|milk|杯|咖啡里要加牛奶吗？|Kāfēi lǐ yào jiā niúnǎi ma?|Would you like milk in your coffee?
+打包|dǎbāo|to pack to take away||吃不完，可以打包吗？|Chī bu wán, kěyǐ dǎbāo ma?|I can't finish it. Can I take it away?
+推荐|tuījiàn|to recommend||你推荐哪个菜？|Nǐ tuījiàn nǎge cài?|Which dish do you recommend?
+排队|páiduì|to queue||吃饭要排队吗？|Chīfàn yào páiduì ma?|Do we have to queue to eat?

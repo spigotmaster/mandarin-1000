@@ -1,0 +1,562 @@
+[
+ {
+  "id": 1001,
+  "pack": "transport",
+  "situation": "Ask someone how to get to {e}.",
+  "patternZh": "请问，{w}怎么走？",
+  "patternPinyin": "Qǐngwèn, {p} zěnme zǒu?",
+  "fills": [
+   {
+    "wordId": 1002,
+    "en": "the subway station"
+   },
+   {
+    "wordId": 1005,
+    "en": "the train station"
+   },
+   {
+    "wordId": 1021,
+    "en": "the ticket office"
+   },
+   {
+    "wordId": 1026,
+    "en": "the waiting room"
+   }
+  ],
+  "reply": {
+   "zh": "一直走，然后右转。",
+   "en": "Go straight, then turn right."
+  }
+ },
+ {
+  "id": 1002,
+  "pack": "transport",
+  "situation": "Ask where {e} is.",
+  "patternZh": "{w}在哪儿？",
+  "patternPinyin": "{p} zài nǎr?",
+  "fills": [
+   {
+    "wordId": 1008,
+    "en": "the exit"
+   },
+   {
+    "wordId": 1009,
+    "en": "the entrance"
+   },
+   {
+    "wordId": 1027,
+    "en": "the ticket gate"
+   },
+   {
+    "wordId": 1046,
+    "en": "the boarding gate"
+   }
+  ],
+  "reply": {
+   "zh": "在二楼，坐电梯上去。",
+   "en": "It's on the second floor. Take the lift up."
+  }
+ },
+ {
+  "id": 1003,
+  "pack": "transport",
+  "situation": "Ask if {e} is far from here.",
+  "patternZh": "{w}离这里远吗？",
+  "patternPinyin": "{p} lí zhèlǐ yuǎn ma?",
+  "fills": [
+   {
+    "wordId": 1015,
+    "en": "the airport"
+   },
+   {
+    "wordId": 1014,
+    "en": "the station"
+   },
+   {
+    "wordId": 1002,
+    "en": "the subway station"
+   },
+   {
+    "wordId": 1005,
+    "en": "the train station"
+   }
+  ],
+  "reply": {
+   "zh": "不远，走路十分钟。",
+   "en": "Not far, ten minutes on foot."
+  }
+ },
+ {
+  "id": 1004,
+  "pack": "transport",
+  "situation": "Say you'd like to buy {e} ticket.",
+  "patternZh": "我想买一张{w}票。",
+  "patternPinyin": "Wǒ xiǎng mǎi yì zhāng {p} piào.",
+  "fills": [
+   {
+    "wordId": 1028,
+    "en": "a one-way"
+   },
+   {
+    "wordId": 1029,
+    "en": "a return"
+   },
+   {
+    "wordId": 1003,
+    "en": "a train"
+   },
+   {
+    "wordId": 1004,
+    "en": "a high-speed train"
+   }
+  ],
+  "reply": {
+   "zh": "请给我看一下护照。",
+   "en": "Please show me your passport."
+  }
+ },
+ {
+  "id": 1005,
+  "pack": "transport",
+  "situation": "Ask what time {e} leaves.",
+  "patternZh": "{w}几点开？",
+  "patternPinyin": "{p} jǐ diǎn kāi?",
+  "fills": [
+   {
+    "wordId": 1003,
+    "en": "the train"
+   },
+   {
+    "wordId": 1004,
+    "en": "the high-speed train"
+   },
+   {
+    "wordId": 1035,
+    "en": "the last train"
+   }
+  ],
+  "reply": {
+   "zh": "还有五分钟就开了。",
+   "en": "It leaves in five minutes."
+  }
+ },
+ {
+  "id": 1006,
+  "pack": "transport",
+  "situation": "Tell staff your {e} is missing.",
+  "patternZh": "我的{w}不见了。",
+  "patternPinyin": "Wǒ de {p} bú jiàn le.",
+  "fills": [
+   {
+    "wordId": 1020,
+    "en": "luggage"
+   },
+   {
+    "wordId": 1019,
+    "en": "passport"
+   },
+   {
+    "wordId": 1030,
+    "en": "suitcase"
+   },
+   {
+    "wordId": 1018,
+    "en": "boarding pass"
+   }
+  ],
+  "reply": {
+   "zh": "别着急，你最后在哪儿看到的？",
+   "en": "Don't worry. Where did you last see it?"
+  }
+ },
+ {
+  "id": 1007,
+  "pack": "transport",
+  "situation": "Ask if you can {e}.",
+  "patternZh": "我可以{w}吗？",
+  "patternPinyin": "Wǒ kěyǐ {p} ma?",
+  "fills": [
+   {
+    "wordId": 1033,
+    "en": "change your ticket"
+   },
+   {
+    "wordId": 1034,
+    "en": "get a refund on your ticket"
+   },
+   {
+    "wordId": 1047,
+    "en": "check in your luggage"
+   },
+   {
+    "wordId": 1049,
+    "en": "top up your card"
+   }
+  ],
+  "reply": {
+   "zh": "可以，请到那边的窗口。",
+   "en": "Yes, please go to the window over there."
+  }
+ },
+ {
+  "id": 1008,
+  "pack": "transport",
+  "situation": "Ask if you can {e} here.",
+  "patternZh": "可以在这里{w}吗？",
+  "patternPinyin": "Kěyǐ zài zhèlǐ {p} ma?",
+  "fills": [
+   {
+    "wordId": 1010,
+    "en": "change lines"
+   },
+   {
+    "wordId": 1039,
+    "en": "get off"
+   },
+   {
+    "wordId": 1044,
+    "en": "stop the car"
+   }
+  ],
+  "reply": {
+   "zh": "不行，要到下一站。",
+   "en": "No, you have to go to the next stop."
+  }
+ },
+ {
+  "id": 1009,
+  "pack": "transport",
+  "situation": "Ask if they have a seat {e}.",
+  "patternZh": "有没有{w}的座位？",
+  "patternPinyin": "Yǒu méiyǒu {p} de zuòwèi?",
+  "fills": [
+   {
+    "wordId": 1024,
+    "en": "by the window"
+   }
+  ],
+  "reply": {
+   "zh": "没有了，只有靠过道的。",
+   "en": "None left, only aisle seats."
+  }
+ },
+ {
+  "id": 1010,
+  "pack": "transport",
+  "situation": "Ask how long it takes by {e}.",
+  "patternZh": "坐{w}要多长时间？",
+  "patternPinyin": "Zuò {p} yào duō cháng shíjiān?",
+  "fills": [
+   {
+    "wordId": 1001,
+    "en": "subway"
+   },
+   {
+    "wordId": 1011,
+    "en": "taxi"
+   },
+   {
+    "wordId": 1013,
+    "en": "bus"
+   },
+   {
+    "wordId": 1004,
+    "en": "high-speed train"
+   }
+  ],
+  "reply": {
+   "zh": "大概半个小时。",
+   "en": "About half an hour."
+  }
+ },
+ {
+  "id": 2001,
+  "pack": "food",
+  "situation": "Ask if they have {e}.",
+  "patternZh": "有没有{w}？",
+  "patternPinyin": "Yǒu méiyǒu {p}?",
+  "fills": [
+   {
+    "wordId": 2001,
+    "en": "a menu"
+   },
+   {
+    "wordId": 2010,
+    "en": "a spoon"
+   },
+   {
+    "wordId": 2041,
+    "en": "hot water"
+   },
+   {
+    "wordId": 2046,
+    "en": "juice"
+   },
+   {
+    "wordId": 2029,
+    "en": "tofu"
+   }
+  ],
+  "reply": {
+   "zh": "有，请等一下。",
+   "en": "Yes, one moment please."
+  }
+ },
+ {
+  "id": 2002,
+  "pack": "food",
+  "situation": "Order one serving of {e}.",
+  "patternZh": "请给我一份{w}。",
+  "patternPinyin": "Qǐng gěi wǒ yí fèn {p}.",
+  "fills": [
+   {
+    "wordId": 2015,
+    "en": "fried rice"
+   },
+   {
+    "wordId": 2013,
+    "en": "dumplings"
+   },
+   {
+    "wordId": 2034,
+    "en": "breakfast"
+   },
+   {
+    "wordId": 2039,
+    "en": "roast duck"
+   }
+  ],
+  "reply": {
+   "zh": "好的，还要别的吗？",
+   "en": "OK. Anything else?"
+  }
+ },
+ {
+  "id": 2003,
+  "pack": "food",
+  "situation": "Order a cup or glass of {e}.",
+  "patternZh": "请给我一杯{w}。",
+  "patternPinyin": "Qǐng gěi wǒ yì bēi {p}.",
+  "fills": [
+   {
+    "wordId": 2043,
+    "en": "tea"
+   },
+   {
+    "wordId": 2044,
+    "en": "coffee"
+   },
+   {
+    "wordId": 2047,
+    "en": "milk"
+   }
+  ],
+  "reply": {
+   "zh": "要冰的还是热的？",
+   "en": "Cold or hot?"
+  }
+ },
+ {
+  "id": 2004,
+  "pack": "food",
+  "situation": "Order a bowl of {e}.",
+  "patternZh": "请给我一碗{w}。",
+  "patternPinyin": "Qǐng gěi wǒ yì wǎn {p}.",
+  "fills": [
+   {
+    "wordId": 2011,
+    "en": "rice"
+   },
+   {
+    "wordId": 2012,
+    "en": "noodles"
+   },
+   {
+    "wordId": 2033,
+    "en": "soup"
+   }
+  ],
+  "reply": {
+   "zh": "要大碗还是小碗？",
+   "en": "A large bowl or a small one?"
+  }
+ },
+ {
+  "id": 2005,
+  "pack": "food",
+  "situation": "Ask if there is {e} in this.",
+  "patternZh": "这里面有{w}吗？",
+  "patternPinyin": "Zhè lǐmiàn yǒu {p} ma?",
+  "fills": [
+   {
+    "wordId": 2027,
+    "en": "peanut"
+   },
+   {
+    "wordId": 2018,
+    "en": "pork"
+   },
+   {
+    "wordId": 2028,
+    "en": "seafood"
+   },
+   {
+    "wordId": 2030,
+    "en": "egg"
+   },
+   {
+    "wordId": 2017,
+    "en": "beef"
+   }
+  ],
+  "reply": {
+   "zh": "没有，你可以放心吃。",
+   "en": "No, you can eat it without worrying."
+  }
+ },
+ {
+  "id": 2006,
+  "pack": "food",
+  "situation": "Say you are allergic to {e}.",
+  "patternZh": "我对{w}过敏。",
+  "patternPinyin": "Wǒ duì {p} guòmǐn.",
+  "fills": [
+   {
+    "wordId": 2027,
+    "en": "peanuts"
+   },
+   {
+    "wordId": 2028,
+    "en": "seafood"
+   },
+   {
+    "wordId": 2030,
+    "en": "egg"
+   },
+   {
+    "wordId": 2047,
+    "en": "milk"
+   }
+  ],
+  "reply": {
+   "zh": "我去问一下厨师。",
+   "en": "I'll go and ask the chef."
+  }
+ },
+ {
+  "id": 2007,
+  "pack": "food",
+  "situation": "Say you don't eat {e}.",
+  "patternZh": "我不吃{w}。",
+  "patternPinyin": "Wǒ bù chī {p}.",
+  "fills": [
+   {
+    "wordId": 2018,
+    "en": "pork"
+   },
+   {
+    "wordId": 2017,
+    "en": "beef"
+   },
+   {
+    "wordId": 2019,
+    "en": "lamb"
+   },
+   {
+    "wordId": 2016,
+    "en": "chicken"
+   },
+   {
+    "wordId": 2020,
+    "en": "fish"
+   }
+  ],
+  "reply": {
+   "zh": "那试试这个素菜吧。",
+   "en": "Then try this vegetable dish."
+  }
+ },
+ {
+  "id": 2008,
+  "pack": "food",
+  "situation": "Ask if you can {e}.",
+  "patternZh": "可以{w}吗？",
+  "patternPinyin": "Kěyǐ {p} ma?",
+  "fills": [
+   {
+    "wordId": 2002,
+    "en": "order now"
+   },
+   {
+    "wordId": 2048,
+    "en": "take the food away"
+   },
+   {
+    "wordId": 2004,
+    "en": "pay the bill"
+   }
+  ],
+  "reply": {
+   "zh": "可以，我马上过来。",
+   "en": "Sure, I'll be right over."
+  }
+ },
+ {
+  "id": 2009,
+  "pack": "food",
+  "situation": "Ask where to find good {e}.",
+  "patternZh": "哪里有好吃的{w}？",
+  "patternPinyin": "Nǎlǐ yǒu hǎochī de {p}?",
+  "fills": [
+   {
+    "wordId": 2038,
+    "en": "hot pot"
+   },
+   {
+    "wordId": 2037,
+    "en": "street snacks"
+   },
+   {
+    "wordId": 2014,
+    "en": "steamed buns"
+   },
+   {
+    "wordId": 2039,
+    "en": "roast duck"
+   }
+  ],
+  "reply": {
+   "zh": "前面那家很有名。",
+   "en": "The place up ahead is famous."
+  }
+ },
+ {
+  "id": 2010,
+  "pack": "food",
+  "situation": "Ask if this dish is {e}.",
+  "patternZh": "这个菜{w}不{w}？",
+  "patternPinyin": "Zhège cài {p} bu {p}?",
+  "fills": [
+   {
+    "wordId": 2021,
+    "en": "spicy"
+   },
+   {
+    "wordId": 2022,
+    "en": "sweet"
+   },
+   {
+    "wordId": 2023,
+    "en": "sour"
+   },
+   {
+    "wordId": 2024,
+    "en": "salty"
+   }
+  ],
+  "reply": {
+   "zh": "有一点儿，可以少放一些。",
+   "en": "A little. We can put in less."
+  }
+ }
+]

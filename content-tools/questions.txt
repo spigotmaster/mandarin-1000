@@ -1,0 +1,23 @@
+# pattern ({w} is the gap) | pinyin | situation ({e} is the English for the gap) | fills: characters=English;... | reply | reply meaning
+@transport
+请问，{w}怎么走？|Qǐngwèn, {p} zěnme zǒu?|Ask someone how to get to {e}.|地铁站=the subway station;火车站=the train station;售票处=the ticket office;候车室=the waiting room|一直走，然后右转。|Go straight, then turn right.
+{w}在哪儿？|{p} zài nǎr?|Ask where {e} is.|出口=the exit;入口=the entrance;检票口=the ticket gate;登机口=the boarding gate|在二楼，坐电梯上去。|It's on the second floor. Take the lift up.
+{w}离这里远吗？|{p} lí zhèlǐ yuǎn ma?|Ask if {e} is far from here.|机场=the airport;车站=the station;地铁站=the subway station;火车站=the train station|不远，走路十分钟。|Not far, ten minutes on foot.
+我想买一张{w}票。|Wǒ xiǎng mǎi yì zhāng {p} piào.|Say you'd like to buy {e} ticket.|单程=a one-way;往返=a return;火车=a train;高铁=a high-speed train|请给我看一下护照。|Please show me your passport.
+{w}几点开？|{p} jǐ diǎn kāi?|Ask what time {e} leaves.|火车=the train;高铁=the high-speed train;末班车=the last train|还有五分钟就开了。|It leaves in five minutes.
+我的{w}不见了。|Wǒ de {p} bú jiàn le.|Tell staff your {e} is missing.|行李=luggage;护照=passport;箱子=suitcase;登机牌=boarding pass|别着急，你最后在哪儿看到的？|Don't worry. Where did you last see it?
+我可以{w}吗？|Wǒ kěyǐ {p} ma?|Ask if you can {e}.|改签=change your ticket;退票=get a refund on your ticket;托运=check in your luggage;充值=top up your card|可以，请到那边的窗口。|Yes, please go to the window over there.
+可以在这里{w}吗？|Kěyǐ zài zhèlǐ {p} ma?|Ask if you can {e} here.|换乘=change lines;下车=get off;停车=stop the car|不行，要到下一站。|No, you have to go to the next stop.
+有没有{w}的座位？|Yǒu méiyǒu {p} de zuòwèi?|Ask if they have a seat {e}.|靠窗=by the window|没有了，只有靠过道的。|None left, only aisle seats.
+坐{w}要多长时间？|Zuò {p} yào duō cháng shíjiān?|Ask how long it takes by {e}.|地铁=subway;出租车=taxi;公交车=bus;高铁=high-speed train|大概半个小时。|About half an hour.
+@food
+有没有{w}？|Yǒu méiyǒu {p}?|Ask if they have {e}.|菜单=a menu;勺子=a spoon;热水=hot water;果汁=juice;豆腐=tofu|有，请等一下。|Yes, one moment please.
+请给我一份{w}。|Qǐng gěi wǒ yí fèn {p}.|Order one serving of {e}.|炒饭=fried rice;饺子=dumplings;早餐=breakfast;烤鸭=roast duck|好的，还要别的吗？|OK. Anything else?
+请给我一杯{w}。|Qǐng gěi wǒ yì bēi {p}.|Order a cup or glass of {e}.|茶=tea;咖啡=coffee;牛奶=milk|要冰的还是热的？|Cold or hot?
+请给我一碗{w}。|Qǐng gěi wǒ yì wǎn {p}.|Order a bowl of {e}.|米饭=rice;面条=noodles;汤=soup|要大碗还是小碗？|A large bowl or a small one?
+这里面有{w}吗？|Zhè lǐmiàn yǒu {p} ma?|Ask if there is {e} in this.|花生=peanut;猪肉=pork;海鲜=seafood;鸡蛋=egg;牛肉=beef|没有，你可以放心吃。|No, you can eat it without worrying.
+我对{w}过敏。|Wǒ duì {p} guòmǐn.|Say you are allergic to {e}.|花生=peanuts;海鲜=seafood;鸡蛋=egg;牛奶=milk|我去问一下厨师。|I'll go and ask the chef.
+我不吃{w}。|Wǒ bù chī {p}.|Say you don't eat {e}.|猪肉=pork;牛肉=beef;羊肉=lamb;鸡肉=chicken;鱼=fish|那试试这个素菜吧。|Then try this vegetable dish.
+可以{w}吗？|Kěyǐ {p} ma?|Ask if you can {e}.|点菜=order now;打包=take the food away;买单=pay the bill|可以，我马上过来。|Sure, I'll be right over.
+哪里有好吃的{w}？|Nǎlǐ yǒu hǎochī de {p}?|Ask where to find good {e}.|火锅=hot pot;小吃=street snacks;包子=steamed buns;烤鸭=roast duck|前面那家很有名。|The place up ahead is famous.
+这个菜{w}不{w}？|Zhège cài {p} bu {p}?|Ask if this dish is {e}.|辣=spicy;甜=sweet;酸=sour;咸=salty|有一点儿，可以少放一些。|A little. We can put in less.
