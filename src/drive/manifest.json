@@ -1,0 +1,186 @@
+{
+ "zh": [
+  {
+   "name": "core1.bin",
+   "size": 2293445,
+   "hash": "0ef9056feb"
+  },
+  {
+   "name": "core2.bin",
+   "size": 2380344,
+   "hash": "f5bdd50f06"
+  },
+  {
+   "name": "core3.bin",
+   "size": 2479825,
+   "hash": "acc0796c93"
+  },
+  {
+   "name": "core4.bin",
+   "size": 2541647,
+   "hash": "a44d11d3a2"
+  },
+  {
+   "name": "core5.bin",
+   "size": 2612824,
+   "hash": "b2aaf7eee3"
+  },
+  {
+   "name": "core6.bin",
+   "size": 2516553,
+   "hash": "b0a51271bc"
+  },
+  {
+   "name": "core7.bin",
+   "size": 2681343,
+   "hash": "59b1536a6a"
+  },
+  {
+   "name": "directions.bin",
+   "size": 1822031,
+   "hash": "ddb8150831"
+  },
+  {
+   "name": "food.bin",
+   "size": 1968887,
+   "hash": "ec14def7f3"
+  },
+  {
+   "name": "health.bin",
+   "size": 1857422,
+   "hash": "011d028a00"
+  },
+  {
+   "name": "hotel.bin",
+   "size": 1915707,
+   "hash": "49016c56ec"
+  },
+  {
+   "name": "listen.json",
+   "size": 112298,
+   "hash": "748afa733b"
+  },
+  {
+   "name": "model-1.bin",
+   "size": 26342340,
+   "hash": "68c9c94384"
+  },
+  {
+   "name": "shopping.bin",
+   "size": 1870585,
+   "hash": "0e30706c3d"
+  },
+  {
+   "name": "speech.bin",
+   "size": 257212,
+   "hash": "fc832693ff"
+  },
+  {
+   "name": "transport.bin",
+   "size": 2073564,
+   "hash": "6211cb0e50"
+  }
+ ],
+ "it": [
+  {
+   "name": "core1.bin",
+   "size": 2675812,
+   "hash": "47a64f0df7"
+  },
+  {
+   "name": "core2.bin",
+   "size": 2732113,
+   "hash": "b2516d7add"
+  },
+  {
+   "name": "core3.bin",
+   "size": 2740747,
+   "hash": "440293f737"
+  },
+  {
+   "name": "core4.bin",
+   "size": 2548489,
+   "hash": "f9ff0fb61c"
+  },
+  {
+   "name": "core5.bin",
+   "size": 2647370,
+   "hash": "3d4464cc7b"
+  },
+  {
+   "name": "core6.bin",
+   "size": 2761521,
+   "hash": "edd164aef8"
+  },
+  {
+   "name": "core7.bin",
+   "size": 2448749,
+   "hash": "fee87cd3dd"
+  },
+  {
+   "name": "decoder-1.bin",
+   "size": 40000000,
+   "hash": "fb4d5926c1"
+  },
+  {
+   "name": "decoder-2.bin",
+   "size": 40000000,
+   "hash": "8616916237"
+  },
+  {
+   "name": "decoder-3.bin",
+   "size": 40000000,
+   "hash": "04cb72419c"
+  },
+  {
+   "name": "decoder-4.bin",
+   "size": 10672026,
+   "hash": "c5093bb8eb"
+  },
+  {
+   "name": "directions.bin",
+   "size": 1962018,
+   "hash": "93027e5e96"
+  },
+  {
+   "name": "encoder-1.bin",
+   "size": 29120534,
+   "hash": "0b8fb1304b"
+  },
+  {
+   "name": "food.bin",
+   "size": 2078066,
+   "hash": "60c37b1640"
+  },
+  {
+   "name": "health.bin",
+   "size": 2003758,
+   "hash": "d6e8f9b842"
+  },
+  {
+   "name": "hotel.bin",
+   "size": 2094469,
+   "hash": "970b53e9c3"
+  },
+  {
+   "name": "listen.json",
+   "size": 626982,
+   "hash": "cac24ba3de"
+  },
+  {
+   "name": "shopping.bin",
+   "size": 2092806,
+   "hash": "697f87199b"
+  },
+  {
+   "name": "speech.bin",
+   "size": 257332,
+   "hash": "c113edb413"
+  },
+  {
+   "name": "transport.bin",
+   "size": 2177381,
+   "hash": "9f6a16046a"
+  }
+ ]
+}

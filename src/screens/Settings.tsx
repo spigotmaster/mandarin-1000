@@ -88,9 +88,9 @@ export function SettingsScreen({ data, justSaved }: { data: AppData; justSaved: 
       <section>
         <h2>About the words</h2>
         {course.id === 'zh' ? <><p>The Chinese was drafted with AI and checked against a dictionary by script. A fluent speaker hasn't reviewed it yet. If something looks wrong, open the word and tap Report a mistake.</p>
-        <p className="muted">Everyday words chosen using <a href="https://github.com/rspeer/wordfreq">wordfreq</a>, which includes SUBTLEX-CH by Cai and Brysbaert. Dictionary data from <a href="https://cc-cedict.org/">CC-CEDICT</a>, used under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Review timing by ts-fsrs.</p></> : <>
+        <p className="muted">Everyday words chosen using <a href="https://github.com/rspeer/wordfreq">wordfreq</a>, which includes SUBTLEX-CH by Cai and Brysbaert. Dictionary data from <a href="https://cc-cedict.org/">CC-CEDICT</a>, used under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Review timing by ts-fsrs. Drive mode uses <a href="https://github.com/k2-fsa/sherpa-onnx">Zipformer</a> to listen and <a href="https://huggingface.co/hexgrad/Kokoro-82M">Kokoro</a> to speak, both Apache 2.0.</p></> : <>
         <p>The Italian was drafted with AI, and a fluent speaker hasn't reviewed it yet. Words you say about yourself use the masculine form, such as "stanco". If something looks wrong, open the word and tap Report a mistake.</p>
-        <p className="muted">Everyday words follow the word list from Parole. Accents and articles are optional when you type.</p></>}
+        <p className="muted">Everyday words follow the word list from Parole. Accents and articles are optional when you type. Drive mode uses <a href="https://github.com/openai/whisper">Whisper</a> (MIT) to listen and <a href="https://huggingface.co/hexgrad/Kokoro-82M">Kokoro</a> (Apache 2.0) to speak.</p></>}
       </section>
     </>
   );

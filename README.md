@@ -16,6 +16,7 @@ For each language:
 - 700 everyday words in seven sets
 - Hearing, reading and saying each word, scheduled with FSRS
 - A check that skips words you already know
+- Drive mode: hands-free practice that listens and marks what you say, offline
 - Trip countdown, city route, word wall, streak, postcards to share
 - Backup and restore from Settings
 
@@ -43,7 +44,21 @@ python3 content-tools/it/build.py path/to/ItalianLearn/data/deck.json
 
 Add new words at the end of a pack. Word ids come from their position and saved progress points to them, so inserting or reordering would mix up progress.
 
+## Drive mode
+
+It plays a phrase in English, listens, and marks what you said. Everything runs on the phone, with no server.
+
+- `src/drive/lesson.ts` picks the phrases, `drive.ts` runs the conversation, `recogniser.ts` listens (in `worker.ts`), `match.ts` compares.
+- It asks for whole phrases because single words are too short to recognise over road noise.
+- Mandarin is scored directly against the expected phrase, ignoring tones. Italian is written down by Whisper, then compared by letters.
+- A right answer without a hint counts as a review. Misses never count against a word, since they may only be noise.
+- The files in `public/drive` are downloaded only when someone sets up Drive mode. `src/drive/manifest.json` lists them.
+
+After changing any words or questions, delete the changed clips and run `voices.py`, `listen.py` and `bundle.py` in `content-tools/drive`. Each file explains how. The tests fail if a recording is missing.
+
 ## Credits
+
+Drive mode listens with a [Zipformer model](https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-small-ctc-zh-int8-2025-04-01) (Apache 2.0) for Mandarin and [Whisper base](https://github.com/openai/whisper) (MIT) for Italian, run with [ONNX Runtime](https://onnxruntime.ai/) (MIT). Its voices were made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0).
 
 Mandarin everyday words were chosen with the help of [wordfreq](https://github.com/rspeer/wordfreq) (CC BY-SA 4.0), which includes [SUBTLEX-CH](https://doi.org/10.1371/journal.pone.0010729) by Cai and Brysbaert.
 

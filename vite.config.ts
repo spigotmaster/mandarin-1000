@@ -6,6 +6,7 @@ const base = '/mandarin-1000/'; // must match the repo name, or GitHub Pages sho
 
 export default defineConfig({
   base,
+  worker: { format: 'es' },
   plugins: [
     react(),
     VitePWA({
@@ -29,6 +30,7 @@ export default defineConfig({
       workbox: {
         cacheId: 'mandarin-1000', // other apps on the same github.io address keep their own caches
         globPatterns: ['**/*.{js,css,html,json,woff2,png,svg}'],
+        globIgnores: ['drive/**'], // Drive mode's recordings are big, so they are only saved when asked for
         cleanupOutdatedCaches: true,
       },
     }),

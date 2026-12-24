@@ -183,3 +183,20 @@ button { cursor: pointer; touch-action: manipulation; }
 .course-it .tile { font-size: .82rem; line-height: 1.15; padding: .2rem; overflow-wrap: anywhere; }
 .course-it .check-grid .zh { font-size: 1.1rem; font-weight: 700; }
 .course-it .answer .zh { font-weight: 750; }
+
+/* Drive mode: a glance should be enough, so one state, one colour and very large type. */
+.drive { background: var(--bg); transition: background .25s; min-height: 100dvh; }
+.drive.listen { background: color-mix(in srgb, var(--go) 22%, var(--bg)); }
+.drive.right { background: var(--ok-bg); }
+.drive.answer, .drive.missed { background: var(--no-bg); }
+.drive .stage { gap: 1.2rem; }
+.drive h1 { font-size: clamp(2.6rem, 14vw, 4rem); }
+.drive-tally { margin-left: auto; font-weight: 700; font-variant-numeric: tabular-nums; }
+.drive-say { font-size: 1.7rem; line-height: 1.35; font-weight: 700; text-wrap: balance; }
+.drive-pause { min-height: 112px; font-size: 1.6rem; }
+.meter { width: 70%; flex: none; }
+.meter i { background: var(--go); transition: width .08s linear; }
+.drive-notes { display: grid; gap: .55rem; padding-left: 1.15rem; list-style: disc; }
+.drive-list li { display: grid; padding: .55rem 0; border-bottom: 2px solid var(--shade); }
+.drive-list .zh { font-size: 1.15rem; font-weight: 650; }
+.drive-list span:last-child { color: var(--muted); }

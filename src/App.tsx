@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from 'react';
 import { useRegisterSW } from 'virtual:pwa-register/react';
 import { allPacks, travelWords, words, type PackId, type Word } from './content';
 import { db, defaults, loadSettings, saveSettings, type CardRow, type Settings } from './db/db';
@@ -17,6 +17,8 @@ import { Placement } from './screens/Placement';
 import { QuickCheck } from './screens/QuickCheck';
 import { Welcome } from './screens/Welcome';
 
+const DriveScreen = lazy(() => import('./screens/Drive').then((m) => ({ default: m.DriveScreen })));
+
 export interface AppData {
   settings: Settings;
   set: (s: Partial<Settings>) => Promise<void>;
@@ -31,6 +33,7 @@ export interface AppData {
   refresh: () => Promise<void>;
   study: (pack?: PackId, extra?: boolean) => void;
   ask: (pack: PackId) => void;
+  drive: () => void;
   place: (pack: PackId) => void;
   openWord: (w: Word) => void;
 }
@@ -57,6 +60,7 @@ export function App() {
   const [session, setSession] = useState<{ items: Item[]; key: number } | null>(null);
   const [placing, setPlacing] = useState<PackId | null>(null);
   const [word, setWord] = useState<Word | null>(null);
+  const [driving, setDriving] = useState(false);
   const { offlineReady: [offlineReady], needRefresh: [needRefresh], updateServiceWorker } = useRegisterSW();
 
   const refresh = useCallback(async () => {
@@ -74,7 +78,7 @@ export function App() {
     document.addEventListener('visibilitychange', onShow);
     return () => { removeEventListener('hashchange', onHash); document.removeEventListener('visibilitychange', onShow); };
   }, [refresh]);
-  useEffect(() => { scrollTo(0, 0); }, [tab, settings.welcomed, session, placing]);
+  useEffect(() => { scrollTo(0, 0); }, [tab, settings.welcomed, session, placing, driving]);
 
   const set = useCallback(async (s: Partial<Settings>) => { await saveSettings(s); await refresh(); }, [refresh]);
 
@@ -96,6 +100,7 @@ export function App() {
       plan: plan({ cards, now, today, perDay }),
       study: (pack, extra) => begin(buildQueue(plan({ cards, now: new Date(), today, perDay, pack, extra }), started, canHear(), pack)),
       ask: (pack) => begin(askItems(new Set(words.map((w) => w.id)), pack)),
+      drive: () => setDriving(true),
       place: (pack) => { unlock(); setPlacing(pack); },
       openWord: setWord,
     };
@@ -106,6 +111,7 @@ export function App() {
   if (!settings.welcomed) return <Welcome data={data} />;
   const placed = () => { setPlacing(null); void refresh(); };
   if (placing) return placing.startsWith('core') ? <QuickCheck pack={placing} data={data} onDone={placed} /> : <Placement pack={placing} data={data} onDone={placed} />;
+  if (driving) return <Suspense fallback={null}><DriveScreen data={data} onDone={() => { setDriving(false); void refresh(); }} /></Suspense>;
   if (session) return <Session key={session.key} items={session.items} data={data} onDone={() => { setSession(null); void refresh(); }} />;
 
   return (

@@ -4,6 +4,8 @@ import { answer, newCard, parseCard } from '../schedule/schedule';
 import { isTravel, wordById, words } from '../content';
 import { course } from '../course';
 import { dayKey } from '../progress/days';
+import type { DriveLog } from '../drive/lesson';
+import type { Strictness } from '../drive/recogniser';
 
 export type Skill = 'listen' | 'read' | 'recall';
 export interface CardRow {
@@ -31,9 +33,11 @@ export interface Settings {
   sound: boolean;
   speed: number;
   lastBackup: number | null;
+  drive: DriveLog | null; // results from Drive mode
+  strictness: Strictness; // how closely Drive mode marks
 }
 export const defaults: Settings = {
-  welcomed: false, goal: 10, tripDate: null, tripSetOn: null, sound: true, speed: 0.9, lastBackup: null,
+  welcomed: false, goal: 10, tripDate: null, tripSetOn: null, sound: true, speed: 0.9, lastBackup: null, drive: null, strictness: 'normal',
 };
 
 class AppDb extends Dexie {
