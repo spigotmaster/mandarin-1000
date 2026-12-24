@@ -1,7 +1,7 @@
 import { Dexie, type Table } from 'dexie';
 import { Rating, type Grade } from 'ts-fsrs';
 import { answer, newCard, parseCard } from '../schedule/schedule';
-import { wordById } from '../content';
+import { isTravel, wordById, words } from '../content';
 import { dayKey } from '../progress/days';
 
 export type Skill = 'listen' | 'read' | 'recall';
@@ -94,17 +94,32 @@ export function introduce(wordId: number, now: Date) {
   });
 }
 
-/** Placement check: skip teaching, come back to confirm in a week or so, and spread out the recall practice. */
-export function markKnown(wordId: number, order: number, now: Date) {
+const place = new Map(words.map((w, i) => [w.id, i]));
+
+/**
+ * Placement check: skip teaching and come back later to confirm.
+ * Travel words get speaking practice over the next two weeks. Everyday words wait until `coreFrom` days
+ * from now and are spread thinly, so marking hundreds as known never buries the travel words.
+ */
+export function markKnown(ids: number[], now: Date, coreFrom = 21) {
+  const day = 24 * HOUR, t = now.getTime();
   return db.transaction('rw', db.cards, async () => {
-    if (await db.cards.get([wordId, 'read'])) return;
-    const base = { wordId, addedOn: dayKey(now), known: true };
-    const easy = answer(newCard(now), Rating.Easy, now);
-    await db.cards.bulkAdd([
-      { ...base, skill: 'listen', ...easy },
-      { ...base, skill: 'read', ...easy },
-      { ...base, skill: 'recall', due: now.getTime() + (1 + (order % 7)) * 24 * HOUR, stability: 0, settled: false, json: JSON.stringify(newCard(now)) },
-    ]);
+    for (const wordId of ids) {
+      if (await db.cards.get([wordId, 'read'])) continue;
+      const i = place.get(wordId)!;
+      const base = { wordId, addedOn: dayKey(now), known: true };
+      const easy = answer(newCard(now), Rating.Easy, now);
+      if (isTravel(wordById.get(wordId)!)) {
+        await db.cards.bulkAdd([
+          { ...base, skill: 'listen', ...easy },
+          { ...base, skill: 'read', ...easy },
+          { ...base, skill: 'recall', due: t + (1 + (i % 14)) * day, stability: 0, settled: false, json: JSON.stringify(newCard(now)) },
+        ]);
+      } else {
+        const due = t + (coreFrom + (i % 70)) * day;
+        await db.cards.bulkAdd([{ ...base, skill: 'listen', ...easy, due }, { ...base, skill: 'read', ...easy, due: due + day }]);
+      }
+    }
   });
 }
 

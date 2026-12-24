@@ -1,5 +1,5 @@
 import type { AppData } from '../App';
-import { cities, packs, words } from '../content';
+import { cities, coreSets, lineOf, words, wordsIn, type PackId } from '../content';
 import { Icon } from '../ui/parts';
 import { RouteMap } from '../ui/RouteMap';
 
@@ -8,10 +8,14 @@ const plural = (n: number, w: string) => `${n} ${w}${n === 1 ? '' : 's'}`;
 export function Today({ data }: { data: AppData }) {
   const { plan, trip, cards } = data;
   const reviews = plan.reviews.length, fresh = plan.fresh.length;
-  const minutes = Math.max(1, Math.round((reviews * 8 + fresh * 45) / 60));
+  const minutes = Math.max(1, Math.round((plan.reviews.reduce((n, c) => n + (c.settled ? 8 : 16), 0) + fresh * 45) / 60));
   const started = new Set(cards.map((c) => c.wordId)).size;
   const left = words.length - started;
   const parts = [reviews && plural(reviews, 'review'), fresh && plural(fresh, 'new word')].filter(Boolean).join(' and ');
+  const untouched = (p: PackId) => wordsIn(p).every((w) => data.status.get(w.id) === 'new');
+  const nextSet = coreSets.find((s) => untouched(s.pack));
+  const toCheck = [...cities.filter((c) => untouched(c.pack)), ...(nextSet ? [nextSet] : [])];
+  const backupDue = started >= 20 && data.days.length >= 3 && Date.now() - (data.settings.lastBackup ?? 0) > 7 * 86_400_000;
   const nextDue = Math.min(...cards.map((c) => c.due));
   return (
     <>
@@ -39,16 +43,17 @@ export function Today({ data }: { data: AppData }) {
       <dl className="facts">
         <div><dt>Streak</dt><dd>{plural(data.streak, 'day')}</dd></div>
         <div><dt>Words started</dt><dd>{started} of {words.length}</dd></div>
-        {trip && !trip.landed && <div><dt>Daily pace</dt><dd>{trip.pace ? plural(trip.pace, 'new word') : 'Review only'}</dd></div>}
+        {!trip?.landed && <div><dt>Daily pace</dt><dd>{data.perDay ? plural(data.perDay, 'new word') : 'Review only'}</dd></div>}
       </dl>
       {trip?.tooFast && <p className="tip">Learning every travel word before you fly would take more than 20 a day. Pick the pack that matters most in <a href="#/packs">Packs</a> and start there.</p>}
 
-      {packs.some((p) => !cards.some((c) => words.find((w) => w.id === c.wordId)?.pack === p.pack)) && (
+      {backupDue && <p className="tip">Your progress is only on this phone. <a href="#/settings">Save a backup</a> so you can't lose it.</p>}
+      {toCheck.length > 0 && (
         <section>
           <h2>Skip what you know</h2>
           <p>Flick through a pack and mark the words you already know, so you only study the gaps.</p>
           <div className="row">
-            {packs.map((p) => <button key={p.pack} type="button" className={`btn quiet line-${p.pack}`} onClick={() => data.place(p.pack)}>{cities.find((c) => c.pack === p.pack)!.topic}</button>)}
+            {toCheck.map((p) => <button key={p.pack} type="button" className={`btn quiet ${lineOf(p.pack)}`} onClick={() => data.place(p.pack)}>{p.topic}</button>)}
           </div>
         </section>
       )}

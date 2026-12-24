@@ -24,21 +24,21 @@ function along(t: number): [number, number, number] {
 
 /** A metro-style route. Each city's ring fills as its pack is learned; the plane marks days studied before a trip. */
 export function RouteMap({ progress, plane }: { progress: Record<PackId, number>; plane?: number }) {
-  const label = cities.map((c) => `${c.city}: ${c.pack ? `${Math.round(progress[c.pack] * 100)}%` : 'coming soon'}`).join(', ');
+  const label = cities.map((c) => `${c.city}: ${`${Math.round(progress[c.pack] * 100)}%`}`).join(', ');
   const p = plane === undefined ? undefined : along(plane);
   return (
     <svg viewBox="20 8 330 246" className="route" role="img" aria-label={`Your route. ${label}`}>
       <polyline points={pts.map((q) => `${q[0]},${q[1]}`).join(' ')} className="route-line" />
       {cities.map((c) => {
         const [x, y, side] = at[c.id]!;
-        const v = c.pack ? progress[c.pack] : 0;
+        const v = progress[c.pack];
         const tx = side === 'right' ? x + 25 : side === 'left' ? x - 25 : x, ty = side === 'below' ? y + 33 : side === 'above' ? y - 39 : y - 1;
         const anchor = side === 'right' ? 'start' : side === 'left' ? 'end' : 'middle';
         return (
-          <g key={c.id} className={c.pack ? `stop line-${c.pack}` : 'stop later'}>
+          <g key={c.id} className={`stop line-${c.pack}`}>
             <circle cx={x} cy={y} r={R} className="stop-base" />
-            {c.pack && <circle cx={x} cy={y} r={R} className="stop-ring" strokeDasharray={`${v * C} ${C}`} transform={`rotate(-90 ${x} ${y})`} />}
-            {c.pack && <circle cx={x} cy={y} r={v >= 1 ? 9 : 4} className="stop-dot" />}
+            <circle cx={x} cy={y} r={R} className="stop-ring" strokeDasharray={`${v * C} ${C}`} transform={`rotate(-90 ${x} ${y})`} />
+            <circle cx={x} cy={y} r={v >= 1 ? 9 : 4} className="stop-dot" />
             <text textAnchor={anchor}><tspan x={tx} y={ty} className="stop-name">{c.city}</tspan><tspan x={tx} y={ty + 15} className="stop-zh" lang="zh-Hans">{c.zh}</tspan></text>
           </g>
         );

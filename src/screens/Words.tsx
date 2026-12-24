@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { AppData } from '../App';
-import { searchWords, type Word } from '../content';
+import { lineOf, searchWords, type Word } from '../content';
 import { Pinyin, Zh } from '../ui/parts';
 import { WordSheet } from './WordSheet';
 
@@ -17,7 +17,7 @@ export function Words({ data, word, setWord }: P) {
       <ul className="word-list">
         {found.map((w) => (
           <li key={w.id}>
-            <button type="button" className={`line-${w.pack}`} onClick={() => setWord(w)}>
+            <button type="button" className={lineOf(w.pack)} onClick={() => setWord(w)}>
               <Zh>{w.simplified}</Zh>
               <span><Pinyin word={w} /><span className="muted">{w.meaning}</span></span>
               <i className={`dot ${data.status.get(w.id)}`} role="img" aria-label={data.status.get(w.id)} />

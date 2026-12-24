@@ -101,3 +101,908 @@
 打包|dǎbāo|to pack to take away||吃不完，可以打包吗？|Chī bu wán, kěyǐ dǎbāo ma?|I can't finish it. Can I take it away?
 推荐|tuījiàn|to recommend||你推荐哪个菜？|Nǐ tuījiàn nǎge cài?|Which dish do you recommend?
 排队|páiduì|to queue||吃饭要排队吗？|Chīfàn yào páiduì ma?|Do we have to queue to eat?
+@directions
+左边|zuǒbian|left side||洗手间在左边。|Xǐshǒujiān zài zuǒbian.|The toilet is on the left.
+右边|yòubian|right side||出口在你的右边。|Chūkǒu zài nǐ de yòubian.|The exit is on your right.
+前面|qiánmiàn|in front, ahead||前面有一个公园。|Qiánmiàn yǒu yí ge gōngyuán.|There's a park up ahead.
+后面|hòumiàn|behind||停车场在酒店后面。|Tíngchēchǎng zài jiǔdiàn hòumiàn.|The car park is behind the hotel.
+旁边|pángbiān|beside, next to||银行在超市旁边。|Yínháng zài chāoshì pángbiān.|The bank is next to the supermarket.
+对面|duìmiàn|opposite, across from||地铁站在马路对面。|Dìtiězhàn zài mǎlù duìmiàn.|The subway station is across the road.
+附近|fùjìn|nearby||附近有药店吗？|Fùjìn yǒu yàodiàn ma?|Is there a pharmacy nearby?
+里面|lǐmiàn|inside||里面可以拍照吗？|Lǐmiàn kěyǐ pāizhào ma?|Can I take photos inside?
+外面|wàimiàn|outside||我在外面等你。|Wǒ zài wàimiàn děng nǐ.|I'll wait for you outside.
+中间|zhōngjiān|middle, between||书店在两家餐厅中间。|Shūdiàn zài liǎng jiā cāntīng zhōngjiān.|The bookshop is between two restaurants.
+直走|zhízǒu|to go straight||一直往前直走就到了。|Yìzhí wǎng qián zhízǒu jiù dào le.|Go straight ahead and you'll be there.
+左转|zuǒzhuǎn|to turn left||到路口左转。|Dào lùkǒu zuǒzhuǎn.|Turn left at the intersection.
+右转|yòuzhuǎn|to turn right||过了桥以后右转。|Guò le qiáo yǐhòu yòuzhuǎn.|Turn right after the bridge.
+马路|mǎlù|road, street|条|过马路要小心。|Guò mǎlù yào xiǎoxīn.|Be careful crossing the road.
+红绿灯|hónglǜdēng|traffic lights|个|在第二个红绿灯停一下。|Zài dì-èr ge hónglǜdēng tíng yíxià.|Stop at the second set of traffic lights.
+桥|qiáo|bridge|座|这座桥有六百年的历史。|Zhè zuò qiáo yǒu liùbǎi nián de lìshǐ.|This bridge is six hundred years old.
+地图|dìtú|map|张|你能在地图上指给我看吗？|Nǐ néng zài dìtú shang zhǐ gěi wǒ kàn ma?|Can you show me on the map?
+地址|dìzhǐ|address|个|请去这个地址。|Qǐng qù zhège dìzhǐ.|Please go to this address.
+方向|fāngxiàng|direction|个|我们走错方向了。|Wǒmen zǒu cuò fāngxiàng le.|We went the wrong way.
+迷路|mílù|to get lost||我好像迷路了。|Wǒ hǎoxiàng mílù le.|I think I'm lost.
+导航|dǎoháng|satnav, navigation||我跟着导航走。|Wǒ gēnzhe dǎoháng zǒu.|I'm following the navigation.
+东边|dōngbian|east side||太阳从东边出来。|Tàiyáng cóng dōngbian chūlai.|The sun comes up in the east.
+西边|xībian|west side||景点在城市的西边。|Jǐngdiǎn zài chéngshì de xībian.|The sight is on the west side of the city.
+南边|nánbian|south side||火车站在南边。|Huǒchēzhàn zài nánbian.|The train station is on the south side.
+北边|běibian|north side||我们从北边的门进去。|Wǒmen cóng běibian de mén jìnqu.|We go in through the north gate.
+楼梯|lóutī|stairs|个|走楼梯上去吧。|Zǒu lóutī shàngqu ba.|Let's take the stairs up.
+电梯|diàntī|lift, elevator|部|电梯坏了吗？|Diàntī huài le ma?|Is the lift broken?
+楼上|lóushàng|upstairs||餐厅在楼上。|Cāntīng zài lóushàng.|The restaurant is upstairs.
+楼下|lóuxià|downstairs||我们在楼下见。|Wǒmen zài lóuxià jiàn.|Let's meet downstairs.
+博物馆|bówùguǎn|museum|家|博物馆星期一不开门。|Bówùguǎn xīngqīyī bù kāimén.|The museum is closed on Mondays.
+公园|gōngyuán|park|个|早上公园里人很多。|Zǎoshang gōngyuán lǐ rén hěn duō.|The park is busy in the morning.
+广场|guǎngchǎng|public square|个|晚上很多人在广场跳舞。|Wǎnshang hěn duō rén zài guǎngchǎng tiàowǔ.|Lots of people dance in the square at night.
+寺庙|sìmiào|temple|座|这座寺庙很安静。|Zhè zuò sìmiào hěn ānjìng.|This temple is very quiet.
+城墙|chéngqiáng|city wall|座|我们可以在城墙上骑车。|Wǒmen kěyǐ zài chéngqiáng shang qíchē.|We can cycle on the city wall.
+塔|tǎ|tower, pagoda|座|从塔上能看到全城。|Cóng tǎ shang néng kàndào quán chéng.|You can see the whole city from the tower.
+景点|jǐngdiǎn|tourist sight|个|这里最有名的景点是什么？|Zhèlǐ zuì yǒumíng de jǐngdiǎn shì shénme?|What is the most famous sight here?
+门票|ménpiào|entry ticket|张|门票一张多少钱？|Ménpiào yì zhāng duōshao qián?|How much is an entry ticket?
+学生票|xuéshēngpiào|student ticket|张|有没有学生票？|Yǒu méiyǒu xuéshēngpiào?|Do you have student tickets?
+导游|dǎoyóu|tour guide|位|我们的导游会说英语。|Wǒmen de dǎoyóu huì shuō Yīngyǔ.|Our tour guide speaks English.
+游客|yóukè|tourist|位|这里的游客太多了。|Zhèlǐ de yóukè tài duō le.|There are too many tourists here.
+参观|cānguān|to visit a place||我们想参观兵马俑。|Wǒmen xiǎng cānguān Bīngmǎyǒng.|We'd like to visit the Terracotta Army.
+拍照|pāizhào|to take photos||可以帮我们拍照吗？|Kěyǐ bāng wǒmen pāizhào ma?|Could you take a photo for us?
+风景|fēngjǐng|scenery||山上的风景真漂亮。|Shān shang de fēngjǐng zhēn piàoliang.|The view from the mountain is beautiful.
+历史|lìshǐ|history|段|我对中国历史很感兴趣。|Wǒ duì Zhōngguó lìshǐ hěn gǎn xìngqù.|I'm very interested in Chinese history.
+长城|Chángchéng|the Great Wall||明天我们去爬长城。|Míngtiān wǒmen qù pá Chángchéng.|Tomorrow we're climbing the Great Wall.
+爬山|páshān|to hike up a mountain||这个周末我们去爬山。|Zhège zhōumò wǒmen qù páshān.|We're going hiking this weekend.
+河|hé|river|条|这条河叫什么名字？|Zhè tiáo hé jiào shénme míngzi?|What is this river called?
+湖|hú|lake|个|我们可以在湖上坐船。|Wǒmen kěyǐ zài hú shang zuò chuán.|We can take a boat on the lake.
+关门|guānmén|to close for the day||景点几点关门？|Jǐngdiǎn jǐ diǎn guānmén?|What time does the sight close?
+走路|zǒulù|to walk||走路去要多久？|Zǒulù qù yào duōjiǔ?|How long does it take to walk there?
+@health
+医院|yīyuàn|hospital|家|最近的医院在哪儿？|Zuìjìn de yīyuàn zài nǎr?|Where is the nearest hospital?
+医生|yīshēng|doctor|位|我要看医生。|Wǒ yào kàn yīshēng.|I need to see a doctor.
+护士|hùshi|nurse|位|护士，请过来一下。|Hùshi, qǐng guòlai yíxià.|Nurse, please come here for a moment.
+药店|yàodiàn|pharmacy|家|药店还开着吗？|Yàodiàn hái kāi zhe ma?|Is the pharmacy still open?
+药|yào|medicine|种|这种药一天吃几次？|Zhè zhǒng yào yì tiān chī jǐ cì?|How many times a day do I take this medicine?
+生病|shēngbìng|to be ill||我的朋友生病了。|Wǒ de péngyou shēngbìng le.|My friend is ill.
+不舒服|bù shūfu|to feel unwell||我觉得不舒服。|Wǒ juéde bù shūfu.|I feel unwell.
+疼|téng|to hurt||你哪里疼？|Nǐ nǎlǐ téng?|Where does it hurt?
+头疼|tóuténg|headache||我从昨天开始头疼。|Wǒ cóng zuótiān kāishǐ tóuténg.|I've had a headache since yesterday.
+肚子疼|dùzi téng|stomach ache||我肚子疼得很厉害。|Wǒ dùzi téng de hěn lìhai.|I have a very bad stomach ache.
+拉肚子|lā dùzi|to have diarrhoea||我昨晚拉肚子了。|Wǒ zuówǎn lā dùzi le.|I had diarrhoea last night.
+感冒|gǎnmào|to have a cold||我感冒了，想买点儿药。|Wǒ gǎnmào le, xiǎng mǎi diǎnr yào.|I have a cold and want to buy some medicine.
+发烧|fāshāo|to have a fever||孩子发烧了。|Háizi fāshāo le.|The child has a fever.
+咳嗽|késou|to cough||我咳嗽了三天。|Wǒ késou le sān tiān.|I've been coughing for three days.
+嗓子|sǎngzi|throat||我嗓子疼。|Wǒ sǎngzi téng.|My throat hurts.
+牙|yá|tooth|颗|我这颗牙很疼。|Wǒ zhè kē yá hěn téng.|This tooth of mine really hurts.
+眼睛|yǎnjing|eye|只|我的眼睛有点儿红。|Wǒ de yǎnjing yǒudiǎnr hóng.|My eyes are a bit red.
+脚|jiǎo|foot|只|我的脚走疼了。|Wǒ de jiǎo zǒu téng le.|My feet hurt from walking.
+头晕|tóuyūn|to feel dizzy||天气太热，我有点儿头晕。|Tiānqì tài rè, wǒ yǒudiǎnr tóuyūn.|It's too hot and I feel a bit dizzy.
+恶心|ěxin|to feel sick, nauseous||坐车的时候我会恶心。|Zuòchē de shíhou wǒ huì ěxin.|I get nauseous when I travel by car.
+受伤|shòushāng|to be injured||有人受伤了！|Yǒu rén shòushāng le!|Someone is hurt!
+流血|liúxuè|to bleed||他的手在流血。|Tā de shǒu zài liúxuè.|His hand is bleeding.
+检查|jiǎnchá|to check, to examine||医生要给你检查一下。|Yīshēng yào gěi nǐ jiǎnchá yíxià.|The doctor needs to examine you.
+看病|kànbìng|to see a doctor||看病需要带护照吗？|Kànbìng xūyào dài hùzhào ma?|Do I need my passport to see a doctor?
+挂号|guàhào|to register at a hospital||请先去那边挂号。|Qǐng xiān qù nàbiān guàhào.|Please register over there first.
+打针|dǎzhēn|to have an injection||我需要打针吗？|Wǒ xūyào dǎzhēn ma?|Do I need an injection?
+急诊|jízhěn|emergency department||急诊在一楼。|Jízhěn zài yī lóu.|The emergency department is on level 1.
+救护车|jiùhùchē|ambulance|辆|快叫救护车！|Kuài jiào jiùhùchē!|Call an ambulance, quick!
+止痛药|zhǐtòngyào|painkiller|片|你们有止痛药吗？|Nǐmen yǒu zhǐtòngyào ma?|Do you have painkillers?
+创可贴|chuāngkětiē|plaster, band-aid|个|请给我几个创可贴。|Qǐng gěi wǒ jǐ ge chuāngkětiē.|Please give me a few plasters.
+口罩|kǒuzhào|face mask|个|在医院要戴口罩。|Zài yīyuàn yào dài kǒuzhào.|You need to wear a mask in hospital.
+保险|bǎoxiǎn|insurance|份|我有旅游保险。|Wǒ yǒu lǚyóu bǎoxiǎn.|I have travel insurance.
+警察|jǐngchá|police|位|我要找警察。|Wǒ yào zhǎo jǐngchá.|I need to find a police officer.
+报警|bàojǐng|to call the police||我们应该马上报警。|Wǒmen yīnggāi mǎshàng bàojǐng.|We should call the police right away.
+派出所|pàichūsuǒ|police station|个|派出所离这儿多远？|Pàichūsuǒ lí zhèr duō yuǎn?|How far is the police station from here?
+救命|jiùmìng|help! (in danger)||救命！有人掉到水里了！|Jiùmìng! Yǒu rén diào dào shuǐ lǐ le!|Help! Someone has fallen into the water!
+帮忙|bāngmáng|to help out||你可以帮忙打个电话吗？|Nǐ kěyǐ bāngmáng dǎ ge diànhuà ma?|Could you help by making a call?
+小心|xiǎoxīn|to be careful||路很滑，小心一点。|Lù hěn huá, xiǎoxīn yìdiǎn.|The road is slippery, be careful.
+危险|wēixiǎn|dangerous||这里游泳很危险。|Zhèlǐ yóuyǒng hěn wēixiǎn.|It's dangerous to swim here.
+安全|ānquán|safe||晚上一个人走安全吗？|Wǎnshang yí ge rén zǒu ānquán ma?|Is it safe to walk alone at night?
+丢|diū|to lose something||我的手机丢了。|Wǒ de shǒujī diū le.|I've lost my phone.
+钱包|qiánbāo|wallet|个|有没有人看到我的钱包？|Yǒu méiyǒu rén kàndào wǒ de qiánbāo?|Has anyone seen my wallet?
+小偷|xiǎotōu|thief|个|小心小偷。|Xiǎoxīn xiǎotōu.|Watch out for thieves.
+偷|tōu|to steal||我的包被偷了。|Wǒ de bāo bèi tōu le.|My bag was stolen.
+大使馆|dàshǐguǎn|embassy|个|我要联系澳大利亚大使馆。|Wǒ yào liánxì Àodàlìyà dàshǐguǎn.|I need to contact the Australian embassy.
+联系|liánxì|to contact||请帮我联系我的家人。|Qǐng bāng wǒ liánxì wǒ de jiārén.|Please help me contact my family.
+翻译|fānyì|to translate, translator||这里有没有英语翻译？|Zhèlǐ yǒu méiyǒu Yīngyǔ fānyì?|Is there an English translator here?
+听不懂|tīng bu dǒng|to not understand (by ear)||对不起，我听不懂。|Duìbuqǐ, wǒ tīng bu dǒng.|Sorry, I don't understand.
+再说一遍|zài shuō yí biàn|to say again||请你再说一遍。|Qǐng nǐ zài shuō yí biàn.|Please say that again.
+慢一点|màn yìdiǎn|a bit slower||你可以说慢一点吗？|Nǐ kěyǐ shuō màn yìdiǎn ma?|Can you speak a bit slower?
+@shopping
+多少钱|duōshao qián|how much (money)||这个多少钱？|Zhège duōshao qián?|How much is this?
+便宜|piányi|cheap||可以便宜一点吗？|Kěyǐ piányi yìdiǎn ma?|Can you make it a bit cheaper?
+贵|guì|expensive||太贵了，我不买了。|Tài guì le, wǒ bù mǎi le.|It's too expensive. I won't buy it.
+打折|dǎzhé|to be on sale||这件衣服打折吗？|Zhè jiàn yīfu dǎzhé ma?|Is this item of clothing on sale?
+讲价|jiǎngjià|to bargain||在市场可以讲价。|Zài shìchǎng kěyǐ jiǎngjià.|You can bargain at the market.
+现金|xiànjīn|cash||可以付现金吗？|Kěyǐ fù xiànjīn ma?|Can I pay in cash?
+零钱|língqián|small change||我没有零钱。|Wǒ méiyǒu língqián.|I don't have any change.
+信用卡|xìnyòngkǎ|credit card|张|你们收外国信用卡吗？|Nǐmen shōu wàiguó xìnyòngkǎ ma?|Do you take foreign credit cards?
+刷卡|shuākǎ|to pay by card||我想刷卡。|Wǒ xiǎng shuākǎ.|I'd like to pay by card.
+微信|Wēixìn|WeChat||我可以用微信付吗？|Wǒ kěyǐ yòng Wēixìn fù ma?|Can I pay with WeChat?
+支付宝|Zhīfùbǎo|Alipay||我的支付宝不能用。|Wǒ de Zhīfùbǎo bù néng yòng.|My Alipay isn't working.
+二维码|èrwéimǎ|QR code|个|请给我看你的二维码。|Qǐng gěi wǒ kàn nǐ de èrwéimǎ.|Please show me your QR code.
+扫码|sǎomǎ|to scan a code||在这里扫码就可以了。|Zài zhèlǐ sǎomǎ jiù kěyǐ le.|Just scan the code here.
+付款|fùkuǎn|to make a payment||请到前面付款。|Qǐng dào qiánmiàn fùkuǎn.|Please pay at the front.
+发票|fāpiào|official receipt|张|请给我开一张发票。|Qǐng gěi wǒ kāi yì zhāng fāpiào.|Please give me an official receipt.
+收银台|shōuyíntái|checkout, till|个|收银台在哪儿？|Shōuyíntái zài nǎr?|Where is the checkout?
+超市|chāoshì|supermarket|家|超市晚上十点关门。|Chāoshì wǎnshang shí diǎn guānmén.|The supermarket closes at 10 pm.
+商店|shāngdiàn|shop|家|这家商店卖什么？|Zhè jiā shāngdiàn mài shénme?|What does this shop sell?
+商场|shāngchǎng|shopping centre|个|商场里有很多餐厅。|Shāngchǎng lǐ yǒu hěn duō cāntīng.|There are many restaurants in the shopping centre.
+便利店|biànlìdiàn|convenience store|家|便利店二十四小时营业。|Biànlìdiàn èrshísì xiǎoshí yíngyè.|The convenience store is open 24 hours.
+夜市|yèshì|night market|个|晚上我们去逛夜市吧。|Wǎnshang wǒmen qù guàng yèshì ba.|Let's go round the night market tonight.
+袋子|dàizi|bag (carrier)|个|我不需要袋子。|Wǒ bù xūyào dàizi.|I don't need a bag.
+衣服|yīfu|clothes|件|我想买几件衣服。|Wǒ xiǎng mǎi jǐ jiàn yīfu.|I'd like to buy some clothes.
+裤子|kùzi|trousers|条|这条裤子太长了。|Zhè tiáo kùzi tài cháng le.|These trousers are too long.
+鞋|xié|shoes|双|这双鞋很舒服。|Zhè shuāng xié hěn shūfu.|These shoes are comfortable.
+外套|wàitào|jacket, coat|件|晚上冷，带一件外套。|Wǎnshang lěng, dài yí jiàn wàitào.|It's cold at night, take a jacket.
+帽子|màozi|hat|顶|那顶帽子很好看。|Nà dǐng màozi hěn hǎokàn.|That hat looks nice.
+试|shì|to try on||我可以试一下吗？|Wǒ kěyǐ shì yíxià ma?|Can I try it on?
+试衣间|shìyījiān|fitting room|个|试衣间在后面。|Shìyījiān zài hòumiàn.|The fitting room is at the back.
+大号|dàhào|large size||有没有大号的？|Yǒu méiyǒu dàhào de?|Do you have a large?
+小号|xiǎohào|small size||小号的卖完了。|Xiǎohào de mài wán le.|The small ones have sold out.
+合适|héshì|to fit, suitable||这个大小很合适。|Zhège dàxiǎo hěn héshì.|This size fits well.
+颜色|yánsè|colour|种|还有别的颜色吗？|Hái yǒu bié de yánsè ma?|Are there any other colours?
+红色|hóngsè|red||我要红色的。|Wǒ yào hóngsè de.|I want the red one.
+黑色|hēisè|black||黑色的更好看。|Hēisè de gèng hǎokàn.|The black one looks better.
+白色|báisè|white||白色的还有吗？|Báisè de hái yǒu ma?|Do you have any white ones left?
+蓝色|lánsè|blue||她喜欢蓝色。|Tā xǐhuan lánsè.|She likes blue.
+质量|zhìliàng|quality||这个质量怎么样？|Zhège zhìliàng zěnmeyàng?|How is the quality of this?
+礼物|lǐwù|gift|份|我想给妈妈买礼物。|Wǒ xiǎng gěi māma mǎi lǐwù.|I want to buy a gift for my mum.
+特产|tèchǎn|local speciality|种|杭州有什么特产？|Hángzhōu yǒu shénme tèchǎn?|What are Hangzhou's local specialities?
+茶叶|cháyè|tea leaves|盒|这盒茶叶是送人的。|Zhè hé cháyè shì sòng rén de.|This box of tea is a gift.
+退货|tuìhuò|to return goods||可以退货吗？|Kěyǐ tuìhuò ma?|Can I return this?
+手机|shǒujī|mobile phone|部|我的手机没电了。|Wǒ de shǒujī méi diàn le.|My phone is out of battery.
+充电|chōngdiàn|to charge a device||哪里可以充电？|Nǎlǐ kěyǐ chōngdiàn?|Where can I charge my phone?
+充电器|chōngdiànqì|charger|个|我忘了带充电器。|Wǒ wàng le dài chōngdiànqì.|I forgot to bring my charger.
+充电宝|chōngdiànbǎo|power bank|个|充电宝怎么借？|Chōngdiànbǎo zěnme jiè?|How do I borrow a power bank?
+手机卡|shǒujīkǎ|SIM card|张|我想买一张手机卡。|Wǒ xiǎng mǎi yì zhāng shǒujīkǎ.|I'd like to buy a SIM card.
+流量|liúliàng|mobile data||我的流量用完了。|Wǒ de liúliàng yòng wán le.|I've used up my mobile data.
+换钱|huànqián|to change money||在银行可以换钱。|Zài yínháng kěyǐ huànqián.|You can change money at the bank.
+取款机|qǔkuǎnjī|cash machine, ATM|台|附近有取款机吗？|Fùjìn yǒu qǔkuǎnjī ma?|Is there an ATM nearby?
+@hotel
+酒店|jiǔdiàn|hotel|家|我住在这家酒店。|Wǒ zhù zài zhè jiā jiǔdiàn.|I'm staying at this hotel.
+民宿|mínsù|guest house, homestay|家|这家民宿很有特色。|Zhè jiā mínsù hěn yǒu tèsè.|This guest house has a lot of character.
+房间|fángjiān|room|个|我的房间在几楼？|Wǒ de fángjiān zài jǐ lóu?|Which floor is my room on?
+预订|yùdìng|to book||我预订了一个房间。|Wǒ yùdìng le yí ge fángjiān.|I've booked a room.
+入住|rùzhù|to check in (hotel)||几点可以入住？|Jǐ diǎn kěyǐ rùzhù?|What time can I check in?
+退房|tuìfáng|to check out (hotel)||明天中午以前退房。|Míngtiān zhōngwǔ yǐqián tuìfáng.|Check out before noon tomorrow.
+前台|qiántái|front desk|个|有问题请打电话给前台。|Yǒu wèntí qǐng dǎ diànhuà gěi qiántái.|If there's a problem, please call the front desk.
+押金|yājīn|deposit|笔|需要付押金吗？|Xūyào fù yājīn ma?|Do I need to pay a deposit?
+房卡|fángkǎ|room key card|张|我把房卡忘在房间里了。|Wǒ bǎ fángkǎ wàng zài fángjiān lǐ le.|I left my key card in the room.
+钥匙|yàoshi|key|把|这是你的钥匙。|Zhè shì nǐ de yàoshi.|Here is your key.
+单人间|dānrénjiān|single room|个|单人间一晚多少钱？|Dānrénjiān yì wǎn duōshao qián?|How much is a single room per night?
+双人间|shuāngrénjiān|twin or double room|个|我们要一个双人间。|Wǒmen yào yí ge shuāngrénjiān.|We'd like a double room.
+大床房|dàchuángfáng|room with a double bed|个|还有大床房吗？|Hái yǒu dàchuángfáng ma?|Do you still have a room with a double bed?
+空房|kōngfáng|vacancy|间|今天晚上有空房吗？|Jīntiān wǎnshang yǒu kōngfáng ma?|Do you have any vacancies tonight?
+寄存|jìcún|to leave luggage in storage||行李可以寄存在这里吗？|Xíngli kěyǐ jìcún zài zhèlǐ ma?|Can I leave my luggage here?
+续住|xùzhù|to extend a stay||我想续住一晚。|Wǒ xiǎng xùzhù yì wǎn.|I'd like to stay one more night.
+空调|kōngtiáo|air conditioning|台|空调怎么开？|Kōngtiáo zěnme kāi?|How do I turn on the air conditioning?
+暖气|nuǎnqì|heating||房间里有暖气吗？|Fángjiān lǐ yǒu nuǎnqì ma?|Is there heating in the room?
+无线网|wúxiànwǎng|wifi||这里有无线网吗？|Zhèlǐ yǒu wúxiànwǎng ma?|Is there wifi here?
+密码|mìmǎ|password|个|无线网的密码是多少？|Wúxiànwǎng de mìmǎ shì duōshao?|What's the wifi password?
+洗手间|xǐshǒujiān|toilet, bathroom|个|请问，洗手间在哪儿？|Qǐngwèn, xǐshǒujiān zài nǎr?|Excuse me, where is the toilet?
+洗澡|xǐzǎo|to have a shower or bath||洗澡的水不热。|Xǐzǎo de shuǐ bú rè.|The shower water isn't hot.
+毛巾|máojīn|towel|条|请再给我一条毛巾。|Qǐng zài gěi wǒ yì tiáo máojīn.|Please give me another towel.
+牙刷|yáshuā|toothbrush|把|房间里没有牙刷。|Fángjiān lǐ méiyǒu yáshuā.|There's no toothbrush in the room.
+牙膏|yágāo|toothpaste|支|我需要一支牙膏。|Wǒ xūyào yì zhī yágāo.|I need a tube of toothpaste.
+肥皂|féizào|soap|块|洗手间没有肥皂了。|Xǐshǒujiān méiyǒu féizào le.|The bathroom has run out of soap.
+洗发水|xǐfàshuǐ|shampoo|瓶|洗发水在哪里买？|Xǐfàshuǐ zài nǎlǐ mǎi?|Where can I buy shampoo?
+吹风机|chuīfēngjī|hairdryer|个|吹风机坏了。|Chuīfēngjī huài le.|The hairdryer is broken.
+卫生纸|wèishēngzhǐ|toilet paper|卷|卫生纸用完了。|Wèishēngzhǐ yòng wán le.|The toilet paper has run out.
+床|chuáng|bed|张|这张床太硬了。|Zhè zhāng chuáng tài yìng le.|This bed is too hard.
+枕头|zhěntou|pillow|个|可以多给我一个枕头吗？|Kěyǐ duō gěi wǒ yí ge zhěntou ma?|Could I have an extra pillow?
+被子|bèizi|quilt, duvet|床|我想要厚一点的被子。|Wǒ xiǎng yào hòu yìdiǎn de bèizi.|I'd like a thicker quilt.
+床单|chuángdān|bed sheet|条|请换一下床单。|Qǐng huàn yíxià chuángdān.|Please change the sheets.
+窗户|chuānghu|window|扇|这个房间没有窗户。|Zhège fángjiān méiyǒu chuānghu.|This room has no window.
+灯|dēng|light, lamp|盏|床边的灯不亮。|Chuáng biān de dēng bú liàng.|The bedside lamp doesn't work.
+插座|chāzuò|power socket|个|插座在床后面。|Chāzuò zài chuáng hòumiàn.|The socket is behind the bed.
+转换插头|zhuǎnhuàn chātóu|travel adapter|个|你们有转换插头吗？|Nǐmen yǒu zhuǎnhuàn chātóu ma?|Do you have a travel adapter?
+电视|diànshì|television|台|电视可以看英语节目吗？|Diànshì kěyǐ kàn Yīngyǔ jiémù ma?|Can you watch English programmes on the TV?
+冰箱|bīngxiāng|fridge|台|冰箱里的水要付钱吗？|Bīngxiāng lǐ de shuǐ yào fù qián ma?|Do I have to pay for the water in the fridge?
+拖鞋|tuōxié|slippers|双|拖鞋在门后面。|Tuōxié zài mén hòumiàn.|The slippers are behind the door.
+打扫|dǎsǎo|to clean a room||请打扫一下我的房间。|Qǐng dǎsǎo yíxià wǒ de fángjiān.|Please clean my room.
+干净|gānjìng|clean||这个杯子不干净。|Zhège bēizi bù gānjìng.|This cup isn't clean.
+脏|zāng|dirty||毛巾有点儿脏。|Máojīn yǒudiǎnr zāng.|The towel is a bit dirty.
+坏了|huài le|broken||门锁坏了。|Mén suǒ huài le.|The door lock is broken.
+修|xiū|to repair||什么时候能修好？|Shénme shíhou néng xiū hǎo?|When can it be fixed?
+吵|chǎo|noisy||隔壁太吵了，我睡不着。|Gébì tài chǎo le, wǒ shuì bu zháo.|Next door is too noisy and I can't sleep.
+安静|ānjìng|quiet||我想要安静的房间。|Wǒ xiǎng yào ānjìng de fángjiān.|I'd like a quiet room.
+洗衣服|xǐ yīfu|to do laundry||酒店可以洗衣服吗？|Jiǔdiàn kěyǐ xǐ yīfu ma?|Can the hotel do laundry?
+叫醒|jiàoxǐng|to wake someone up||请明早六点叫醒我。|Qǐng míngzǎo liù diǎn jiàoxǐng wǒ.|Please wake me at 6 tomorrow morning.
+保险箱|bǎoxiǎnxiāng|safe (for valuables)|个|保险箱打不开。|Bǎoxiǎnxiāng dǎ bu kāi.|The safe won't open.
+@core
+的|de|'s (possessive particle)||这是我的包。|Zhè shì wǒ de bāo.|This is my bag.
+是|shì|to be||她是我的老师。|Tā shì wǒ de lǎoshī.|She is my teacher.
+在|zài|to be at, in||他在家吗？|Tā zài jiā ma?|Is he at home?
+了|le|(marks a completed action or change)||下雨了。|Xià yǔ le.|It's started raining.
+我|wǒ|I, me||我是澳大利亚人。|Wǒ shì Àodàlìyà rén.|I'm Australian.
+你|nǐ|you||你叫什么名字？|Nǐ jiào shénme míngzi?|What is your name?
+您|nín|you (polite)||您先请。|Nín xiān qǐng.|After you.
+他|tā|he, him||他很高。|Tā hěn gāo.|He is tall.
+她|tā|she, her||她在北京工作。|Tā zài Běijīng gōngzuò.|She works in Beijing.
+它|tā|it||它是一只小猫。|Tā shì yì zhī xiǎo māo.|It's a little cat.
+我们|wǒmen|we, us||我们走吧。|Wǒmen zǒu ba.|Let's go.
+你们|nǐmen|you (plural)||你们从哪儿来？|Nǐmen cóng nǎr lái?|Where are you all from?
+他们|tāmen|they, them||他们都来了。|Tāmen dōu lái le.|They have all come.
+这|zhè|this||这是什么？|Zhè shì shénme?|What is this?
+那|nà|that||那是我弟弟。|Nà shì wǒ dìdi.|That's my younger brother.
+这个|zhège|this one||我要这个。|Wǒ yào zhège.|I want this one.
+那个|nàge|that one||那个比较好。|Nàge bǐjiào hǎo.|That one is better.
+这些|zhèxiē|these||这些都是新的。|Zhèxiē dōu shì xīn de.|These are all new.
+那些|nàxiē|those||那些书是谁的？|Nàxiē shū shì shéi de?|Whose books are those?
+这里|zhèlǐ|here||我以前来过这里。|Wǒ yǐqián lái guo zhèlǐ.|I've been here before.
+那里|nàlǐ|there||那里冬天很冷。|Nàlǐ dōngtiān hěn lěng.|It's very cold there in winter.
+哪里|nǎlǐ|where||你要去哪里？|Nǐ yào qù nǎlǐ?|Where are you going?
+什么|shénme|what||你在做什么？|Nǐ zài zuò shénme?|What are you doing?
+谁|shéi|who||谁在敲门？|Shéi zài qiāo mén?|Who is knocking at the door?
+怎么|zěnme|how||这个字怎么写？|Zhège zì zěnme xiě?|How do you write this character?
+为什么|wèishénme|why||你为什么学中文？|Nǐ wèishénme xué Zhōngwén?|Why are you learning Chinese?
+怎么样|zěnmeyàng|how is it, what about||今天天气怎么样？|Jīntiān tiānqì zěnmeyàng?|How's the weather today?
+多少|duōshao|how much, how many||你们班有多少人？|Nǐmen bān yǒu duōshao rén?|How many people are in your class?
+几|jǐ|how many (small number)||你有几个孩子？|Nǐ yǒu jǐ ge háizi?|How many children do you have?
+哪个|nǎge|which one||你喜欢哪个？|Nǐ xǐhuan nǎge?|Which one do you like?
+吗|ma|(makes a yes or no question)||你会游泳吗？|Nǐ huì yóuyǒng ma?|Can you swim?
+呢|ne|and what about…? (particle)||我很好，你呢？|Wǒ hěn hǎo, nǐ ne?|I'm fine, and you?
+吧|ba|(suggests or softens)||我们休息一下吧。|Wǒmen xiūxi yíxià ba.|Let's have a rest.
+不|bù|not||我不知道。|Wǒ bù zhīdào.|I don't know.
+没有|méiyǒu|to not have||我没有时间。|Wǒ méiyǒu shíjiān.|I don't have time.
+有|yǒu|to have||我有一个问题。|Wǒ yǒu yí ge wèntí.|I have a question.
+很|hěn|very||今天很热。|Jīntiān hěn rè.|It's very hot today.
+太|tài|too, excessively||这件太大了。|Zhè jiàn tài dà le.|This one is too big.
+真|zhēn|really, truly||你的中文真好！|Nǐ de Zhōngwén zhēn hǎo!|Your Chinese is really good!
+非常|fēicháng|extremely||非常感谢你的帮助。|Fēicháng gǎnxiè nǐ de bāngzhù.|Thank you so much for your help.
+都|dōu|all, both||我们都是学生。|Wǒmen dōu shì xuéshēng.|We are all students.
+也|yě|also, too||我也想去。|Wǒ yě xiǎng qù.|I want to go too.
+还|hái|still, in addition||他还没到。|Tā hái méi dào.|He still hasn't arrived.
+就|jiù|then, right away||我马上就来。|Wǒ mǎshàng jiù lái.|I'll be right there.
+只|zhǐ|only||我只有十块钱。|Wǒ zhǐ yǒu shí kuài qián.|I only have ten yuan.
+和|hé|and||我和朋友一起来的。|Wǒ hé péngyou yìqǐ lái de.|I came with a friend.
+跟|gēn|with, to follow||请跟我来。|Qǐng gēn wǒ lái.|Please follow me.
+但是|dànshì|but||我想去，但是没时间。|Wǒ xiǎng qù, dànshì méi shíjiān.|I want to go, but I don't have time.
+因为|yīnwèi|because||因为下雨，我们没去。|Yīnwèi xià yǔ, wǒmen méi qù.|We didn't go because it was raining.
+所以|suǒyǐ|so, therefore||我累了，所以先回家。|Wǒ lèi le, suǒyǐ xiān huí jiā.|I'm tired, so I'm going home first.
+如果|rúguǒ|if||如果有问题，请告诉我。|Rúguǒ yǒu wèntí, qǐng gàosu wǒ.|If there's a problem, please tell me.
+或者|huòzhě|or (in statements)||你可以坐车或者走路。|Nǐ kěyǐ zuòchē huòzhě zǒulù.|You can go by car or walk.
+还是|háishi|or (in questions)||你喝茶还是喝咖啡？|Nǐ hē chá háishi hē kāfēi?|Do you want tea or coffee?
+要|yào|to want, will||我要两张票。|Wǒ yào liǎng zhāng piào.|I want two tickets.
+想|xiǎng|would like to, to miss||我想休息一会儿。|Wǒ xiǎng xiūxi yíhuìr.|I'd like to rest for a while.
+会|huì|can (have learned how), will||你会说英语吗？|Nǐ huì shuō Yīngyǔ ma?|Can you speak English?
+能|néng|can, to be able to||你能听见我吗？|Nǐ néng tīngjiàn wǒ ma?|Can you hear me?
+可以|kěyǐ|may, to be allowed||我可以进来吗？|Wǒ kěyǐ jìnlái ma?|May I come in?
+应该|yīnggāi|should||你应该多喝水。|Nǐ yīnggāi duō hē shuǐ.|You should drink more water.
+必须|bìxū|must||你必须带护照。|Nǐ bìxū dài hùzhào.|You must bring your passport.
+需要|xūyào|to need||你需要帮助吗？|Nǐ xūyào bāngzhù ma?|Do you need help?
+喜欢|xǐhuan|to like||我喜欢旅行。|Wǒ xǐhuan lǚxíng.|I like travelling.
+爱|ài|to love||我爱我的家人。|Wǒ ài wǒ de jiārén.|I love my family.
+知道|zhīdào|to know (a fact)||你知道他住哪儿吗？|Nǐ zhīdào tā zhù nǎr ma?|Do you know where he lives?
+认识|rènshi|to know (a person)||很高兴认识你。|Hěn gāoxìng rènshi nǐ.|Nice to meet you.
+觉得|juéde|to feel, to think||我觉得这里很漂亮。|Wǒ juéde zhèlǐ hěn piàoliang.|I think it's beautiful here.
+去|qù|to go||你想去哪儿？|Nǐ xiǎng qù nǎr?|Where do you want to go?
+来|lái|to come||你什么时候来？|Nǐ shénme shíhou lái?|When are you coming?
+到|dào|to arrive, to reach||我们到了！|Wǒmen dào le!|We're here!
+走|zǒu|to leave, to go on foot||我得走了。|Wǒ děi zǒu le.|I have to go.
+回|huí|to return||你几点回酒店？|Nǐ jǐ diǎn huí jiǔdiàn?|What time are you going back to the hotel?
+看|kàn|to look, to watch||我在看电影。|Wǒ zài kàn diànyǐng.|I'm watching a film.
+听|tīng|to listen||你喜欢听什么音乐？|Nǐ xǐhuan tīng shénme yīnyuè?|What music do you like listening to?
+说|shuō|to speak, to say||他说他很忙。|Tā shuō tā hěn máng.|He says he's busy.
+做|zuò|to do, to make||我不会做饭。|Wǒ bú huì zuòfàn.|I can't cook.
+吃|chī|to eat||你吃饭了吗？|Nǐ chīfàn le ma?|Have you eaten?
+喝|hē|to drink||你想喝什么？|Nǐ xiǎng hē shénme?|What would you like to drink?
+买|mǎi|to buy||我想买一本书。|Wǒ xiǎng mǎi yì běn shū.|I want to buy a book.
+给|gěi|to give, for||请给我一杯水。|Qǐng gěi wǒ yì bēi shuǐ.|Please give me a glass of water.
+用|yòng|to use||我可以用一下你的笔吗？|Wǒ kěyǐ yòng yíxià nǐ de bǐ ma?|Can I use your pen for a moment?
+坐|zuò|to sit, to take (transport)||请坐。|Qǐng zuò.|Please sit down.
+住|zhù|to live, to stay||你住在哪儿？|Nǐ zhù zài nǎr?|Where do you live?
+叫|jiào|to be called||我叫大卫。|Wǒ jiào Dàwèi.|My name is David.
+问|wèn|to ask||我可以问你一个问题吗？|Wǒ kěyǐ wèn nǐ yí ge wèntí ma?|Can I ask you a question?
+告诉|gàosu|to tell||请告诉我怎么走。|Qǐng gàosu wǒ zěnme zǒu.|Please tell me how to get there.
+请|qǐng|please, to invite||请等一下。|Qǐng děng yíxià.|Please wait a moment.
+谢谢|xièxie|thank you||谢谢你的帮助。|Xièxie nǐ de bāngzhù.|Thank you for your help.
+对不起|duìbuqǐ|sorry||对不起，我来晚了。|Duìbuqǐ, wǒ lái wǎn le.|Sorry I'm late.
+没关系|méi guānxi|it doesn't matter||没关系，别担心。|Méi guānxi, bié dānxīn.|It doesn't matter, don't worry.
+你好|nǐ hǎo|hello||你好，我想问一下。|Nǐ hǎo, wǒ xiǎng wèn yíxià.|Hello, I'd like to ask something.
+再见|zàijiàn|goodbye||再见，明天见！|Zàijiàn, míngtiān jiàn!|Goodbye, see you tomorrow!
+对|duì|correct, right||你说得对。|Nǐ shuō de duì.|You're right.
+好|hǎo|good, OK||这个主意很好。|Zhège zhǔyi hěn hǎo.|That's a good idea.
+大|dà|big||这个城市很大。|Zhège chéngshì hěn dà.|This city is big.
+小|xiǎo|small||房间有点儿小。|Fángjiān yǒudiǎnr xiǎo.|The room is a bit small.
+多|duō|many, a lot||今天人很多。|Jīntiān rén hěn duō.|There are a lot of people today.
+少|shǎo|few, little||请少放一点儿糖。|Qǐng shǎo fàng yìdiǎnr táng.|Please put in a little less sugar.
+人|rén|person|个|那个人是谁？|Nàge rén shì shéi?|Who is that person?
+个|gè|(general measure word)||我只要一个。|Wǒ zhǐ yào yí gè.|I only want one.
+一|yī|one||一加一等于二。|Yī jiā yī děngyú èr.|One plus one is two.
+二|èr|two (counting)||我住在二楼。|Wǒ zhù zài èr lóu.|I live on level 2.
+两|liǎng|two (of something)||我有两个哥哥。|Wǒ yǒu liǎng ge gēge.|I have two older brothers.
+三|sān|three||我来中国三次了。|Wǒ lái Zhōngguó sān cì le.|I've come to China three times.
+四|sì|four||一年有四个季节。|Yì nián yǒu sì ge jìjié.|There are four seasons in a year.
+五|wǔ|five||我每天五点下班。|Wǒ měi tiān wǔ diǎn xiàbān.|I finish work at five every day.
+六|liù|six||我们六点见吧。|Wǒmen liù diǎn jiàn ba.|Let's meet at six.
+七|qī|seven||一个星期有七天。|Yí ge xīngqī yǒu qī tiān.|There are seven days in a week.
+八|bā|eight||八在中国是好数字。|Bā zài Zhōngguó shì hǎo shùzì.|Eight is a lucky number in China.
+九|jiǔ|nine||商店九点开门。|Shāngdiàn jiǔ diǎn kāimén.|The shop opens at nine.
+十|shí|ten||这个十块钱。|Zhège shí kuài qián.|This is ten yuan.
+百|bǎi|hundred||这张票三百块。|Zhè zhāng piào sānbǎi kuài.|This ticket is three hundred yuan.
+千|qiān|thousand||这台电脑五千块。|Zhè tái diànnǎo wǔqiān kuài.|This computer is five thousand yuan.
+万|wàn|ten thousand||这里住着两万人。|Zhèlǐ zhù zhe liǎngwàn rén.|Twenty thousand people live here.
+半|bàn|half||现在两点半。|Xiànzài liǎng diǎn bàn.|It's half past two.
+块|kuài|yuan (spoken), piece||一共二十块。|Yígòng èrshí kuài.|That's twenty yuan in total.
+今天|jīntiān|today||今天是星期几？|Jīntiān shì xīngqī jǐ?|What day is it today?
+明天|míngtiān|tomorrow||明天会下雨吗？|Míngtiān huì xià yǔ ma?|Will it rain tomorrow?
+昨天|zuótiān|yesterday||昨天我去了故宫。|Zuótiān wǒ qù le Gùgōng.|I went to the Forbidden City yesterday.
+现在|xiànzài|now||现在几点了？|Xiànzài jǐ diǎn le?|What time is it now?
+早上|zǎoshang|early morning||早上好！|Zǎoshang hǎo!|Good morning!
+上午|shàngwǔ|morning (before noon)||我上午有课。|Wǒ shàngwǔ yǒu kè.|I have class in the morning.
+中午|zhōngwǔ|noon||我们中午一起吃饭吧。|Wǒmen zhōngwǔ yìqǐ chīfàn ba.|Let's have lunch together at noon.
+下午|xiàwǔ|afternoon||下午我想去公园。|Xiàwǔ wǒ xiǎng qù gōngyuán.|I'd like to go to the park this afternoon.
+晚上|wǎnshang|evening, night||晚上你有空吗？|Wǎnshang nǐ yǒu kòng ma?|Are you free this evening?
+年|nián|year||我学了六年中文。|Wǒ xué le liù nián Zhōngwén.|I've studied Chinese for six years.
+月|yuè|month||我二月去中国。|Wǒ èryuè qù Zhōngguó.|I'm going to China in February.
+天|tiān|day, sky||我要在这里住三天。|Wǒ yào zài zhèlǐ zhù sān tiān.|I'm staying here for three days.
+星期|xīngqī|week|个|我下个星期回国。|Wǒ xià ge xīngqī huíguó.|I'm going back to my country next week.
+点|diǎn|o'clock, dot||电影八点开始。|Diànyǐng bā diǎn kāishǐ.|The film starts at eight.
+分钟|fēnzhōng|minute||请等五分钟。|Qǐng děng wǔ fēnzhōng.|Please wait five minutes.
+小时|xiǎoshí|hour|个|坐飞机要十个小时。|Zuò fēijī yào shí ge xiǎoshí.|The flight takes ten hours.
+时间|shíjiān|time||你明天有时间吗？|Nǐ míngtiān yǒu shíjiān ma?|Do you have time tomorrow?
+时候|shíhou|moment, when||你什么时候回来？|Nǐ shénme shíhou huílai?|When are you coming back?
+中国|Zhōngguó|China||这是我第一次来中国。|Zhè shì wǒ dì-yī cì lái Zhōngguó.|This is my first time in China.
+中文|Zhōngwén|Chinese language||我的中文不太好。|Wǒ de Zhōngwén bú tài hǎo.|My Chinese isn't very good.
+英文|Yīngwén|English language||有英文的吗？|Yǒu Yīngwén de ma?|Is there one in English?
+家|jiā|home, family||我想回家。|Wǒ xiǎng huí jiā.|I want to go home.
+朋友|péngyou|friend|个|他是我的好朋友。|Tā shì wǒ de hǎo péngyou.|He's my good friend.
+爸爸|bàba|dad||我爸爸是医生。|Wǒ bàba shì yīshēng.|My dad is a doctor.
+妈妈|māma|mum||我妈妈喜欢画画。|Wǒ māma xǐhuan huàhuà.|My mum likes painting.
+孩子|háizi|child|个|孩子们在外面玩。|Háizimen zài wàimiàn wán.|The children are playing outside.
+先生|xiānsheng|Mr, sir|位|先生，这是您的吗？|Xiānsheng, zhè shì nín de ma?|Sir, is this yours?
+女人|nǚrén|woman|个|那个女人在等车。|Nàge nǚrén zài děng chē.|That woman is waiting for a bus.
+男人|nánrén|man|个|那个男人穿着黑衣服。|Nàge nánrén chuān zhe hēi yīfu.|That man is wearing black.
+名字|míngzi|name|个|请写你的名字。|Qǐng xiě nǐ de míngzi.|Please write your name.
+东西|dōngxi|thing|个|我要去买东西。|Wǒ yào qù mǎi dōngxi.|I'm going shopping for some things.
+水|shuǐ|water||这里的水可以喝吗？|Zhèlǐ de shuǐ kěyǐ hē ma?|Is the water here safe to drink?
+饭|fàn|meal, rice|顿|饭做好了。|Fàn zuò hǎo le.|The food is ready.
+菜|cài|dish, vegetables|个|这个菜叫什么？|Zhège cài jiào shénme?|What's this dish called?
+肉|ròu|meat|块|我不想吃肉。|Wǒ bù xiǎng chī ròu.|I don't want to eat meat.
+钱|qián|money||我没带钱。|Wǒ méi dài qián.|I didn't bring any money.
+票|piào|ticket|张|票在哪儿买？|Piào zài nǎr mǎi?|Where do I buy tickets?
+车|chē|vehicle, car|辆|车来了。|Chē lái le.|The bus is here.
+路|lù|road, way|条|这条路很长。|Zhè tiáo lù hěn cháng.|This road is long.
+门|mén|door|扇|请关门。|Qǐng guān mén.|Please close the door.
+书|shū|book|本|这本书很有意思。|Zhè běn shū hěn yǒu yìsi.|This book is interesting.
+工作|gōngzuò|work, job|份|你做什么工作？|Nǐ zuò shénme gōngzuò?|What work do you do?
+学习|xuéxí|to study||我每天学习中文。|Wǒ měi tiān xuéxí Zhōngwén.|I study Chinese every day.
+学生|xuéshēng|student|个|我不是学生。|Wǒ bú shì xuéshēng.|I'm not a student.
+老师|lǎoshī|teacher|位|老师，我有问题。|Lǎoshī, wǒ yǒu wèntí.|Teacher, I have a question.
+学校|xuéxiào|school|所|我们的学校很大。|Wǒmen de xuéxiào hěn dà.|Our school is big.
+问题|wèntí|question, problem|个|没问题！|Méi wèntí!|No problem!
+高兴|gāoxìng|happy, glad||见到你很高兴。|Jiàndào nǐ hěn gāoxìng.|I'm glad to see you.
+漂亮|piàoliang|beautiful, pretty||你的裙子很漂亮。|Nǐ de qúnzi hěn piàoliang.|Your skirt is pretty.
+忙|máng|busy||我这个星期很忙。|Wǒ zhège xīngqī hěn máng.|I'm busy this week.
+累|lèi|tired||走了一天，我很累。|Zǒu le yì tiān, wǒ hěn lèi.|I've walked all day and I'm tired.
+热|rè|hot||夏天这里很热。|Xiàtiān zhèlǐ hěn rè.|It's hot here in summer.
+冷|lěng|cold||北京的冬天很冷。|Běijīng de dōngtiān hěn lěng.|Winter in Beijing is cold.
+新|xīn|new||这是我的新手机。|Zhè shì wǒ de xīn shǒujī.|This is my new phone.
+旧|jiù|old, used||我喜欢旧书。|Wǒ xǐhuan jiù shū.|I like old books.
+老|lǎo|old (in age)||这棵树很老。|Zhè kē shù hěn lǎo.|This tree is very old.
+年轻|niánqīng|young||你看起来很年轻。|Nǐ kàn qǐlai hěn niánqīng.|You look young.
+高|gāo|tall, high||那座山很高。|Nà zuò shān hěn gāo.|That mountain is high.
+低|dī|low||今天的温度很低。|Jīntiān de wēndù hěn dī.|The temperature is low today.
+长|cháng|long||她的头发很长。|Tā de tóufa hěn cháng.|Her hair is long.
+短|duǎn|short (length)||冬天白天很短。|Dōngtiān báitiān hěn duǎn.|The days are short in winter.
+快|kuài|fast||你说得太快了。|Nǐ shuō de tài kuài le.|You're speaking too fast.
+慢|màn|slow||我的手机很慢。|Wǒ de shǒujī hěn màn.|My phone is slow.
+远|yuǎn|far||酒店离这儿不远。|Jiǔdiàn lí zhèr bù yuǎn.|The hotel isn't far from here.
+近|jìn|near, close||我家离海边很近。|Wǒ jiā lí hǎibiān hěn jìn.|My home is close to the beach.
+早|zǎo|early||明天要早起。|Míngtiān yào zǎo qǐ.|I have to get up early tomorrow.
+晚|wǎn|late||太晚了，睡觉吧。|Tài wǎn le, shuìjiào ba.|It's late, let's go to sleep.
+上|shàng|up, on, last||书在桌子上。|Shū zài zhuōzi shang.|The book is on the table.
+下|xià|down, under, next||下个月我有考试。|Xià ge yuè wǒ yǒu kǎoshì.|I have an exam next month.
+里|lǐ|in, inside (after a noun)||包里有什么？|Bāo lǐ yǒu shénme?|What's in the bag?
+前|qián|before, front, ago||三天前我还在家。|Sān tiān qián wǒ hái zài jiā.|Three days ago I was still at home.
+后|hòu|after, behind, later||下课后我们去吃饭。|Xiàkè hòu wǒmen qù chīfàn.|We'll go and eat after class.
+从|cóng|from||我从悉尼来。|Wǒ cóng Xīní lái.|I come from Sydney.
+比|bǐ|compared with, than||他比我高。|Tā bǐ wǒ gāo.|He's taller than me.
+最|zuì|most||我最喜欢秋天。|Wǒ zuì xǐhuan qiūtiān.|I like autumn the most.
+更|gèng|even more||这个更便宜。|Zhège gèng piányi.|This one is even cheaper.
+一起|yìqǐ|together||我们一起去吧。|Wǒmen yìqǐ qù ba.|Let's go together.
+再|zài|again (in future)||我想再试一次。|Wǒ xiǎng zài shì yí cì.|I want to try again.
+又|yòu|again (already happened)||他又迟到了。|Tā yòu chídào le.|He's late again.
+已经|yǐjīng|already||我已经吃过了。|Wǒ yǐjīng chī guo le.|I've already eaten.
+正在|zhèngzài|in the middle of doing||我正在打电话。|Wǒ zhèngzài dǎ diànhuà.|I'm on the phone right now.
+别|bié|don't||别忘了带伞。|Bié wàng le dài sǎn.|Don't forget to bring an umbrella.
+开始|kāishǐ|to start||比赛开始了。|Bǐsài kāishǐ le.|The match has started.
+结束|jiéshù|to end||会议几点结束？|Huìyì jǐ diǎn jiéshù?|What time does the meeting end?
+开|kāi|to open, to drive, to turn on||你会开车吗？|Nǐ huì kāichē ma?|Can you drive?
+关|guān|to close, to turn off||睡觉前请关灯。|Shuìjiào qián qǐng guān dēng.|Please turn off the light before bed.
+进|jìn|to enter||请进！|Qǐng jìn!|Come in!
+出去|chūqu|to go out||今晚你想出去吗？|Jīnwǎn nǐ xiǎng chūqu ma?|Do you want to go out tonight?
+进来|jìnlái|to come in||外面冷，快进来。|Wàimiàn lěng, kuài jìnlái.|It's cold outside, come in quickly.
+回来|huílai|to come back||他下午回来。|Tā xiàwǔ huílai.|He's coming back in the afternoon.
+回家|huí jiā|to go home||你怎么回家？|Nǐ zěnme huí jiā?|How are you getting home?
+起来|qǐlai|to get up, to rise||快起来，要迟到了！|Kuài qǐlai, yào chídào le!|Get up quickly, we'll be late!
+过来|guòlai|to come over||你可以过来一下吗？|Nǐ kěyǐ guòlai yíxià ma?|Can you come over for a second?
+离开|líkāi|to leave (a place)||我们明天离开上海。|Wǒmen míngtiān líkāi Shànghǎi.|We leave Shanghai tomorrow.
+带|dài|to bring, to take along||我可以带朋友来吗？|Wǒ kěyǐ dài péngyou lái ma?|Can I bring a friend?
+拿|ná|to take, to hold||请帮我拿一下。|Qǐng bāng wǒ ná yíxià.|Please hold this for me.
+放|fàng|to put||把包放在这里吧。|Bǎ bāo fàng zài zhèlǐ ba.|Put your bag here.
+送|sòng|to give as a gift, to see off||我送你去机场。|Wǒ sòng nǐ qù jīchǎng.|I'll take you to the airport.
+找|zhǎo|to look for||你在找什么？|Nǐ zài zhǎo shénme?|What are you looking for?
+找到|zhǎodào|to find||我找到钥匙了！|Wǒ zhǎodào yàoshi le!|I found the keys!
+等|děng|to wait||你等了很久吗？|Nǐ děng le hěn jiǔ ma?|Have you been waiting long?
+帮助|bāngzhù|to help (someone)||他帮助了很多人。|Tā bāngzhù le hěn duō rén.|He has helped many people.
+打|dǎ|to hit, to play (ball games)||你会打篮球吗？|Nǐ huì dǎ lánqiú ma?|Can you play basketball?
+电话|diànhuà|telephone, call|个|我给你打电话。|Wǒ gěi nǐ dǎ diànhuà.|I'll call you.
+写|xiě|to write||这个字很难写。|Zhège zì hěn nán xiě.|This character is hard to write.
+读|dú|to read aloud, to study||请读这个句子。|Qǐng dú zhège jùzi.|Please read this sentence.
+学|xué|to learn||我想学做中国菜。|Wǒ xiǎng xué zuò Zhōngguó cài.|I want to learn to cook Chinese food.
+教|jiāo|to teach||你能教我吗？|Nǐ néng jiāo wǒ ma?|Can you teach me?
+玩|wán|to play, to have fun||你们玩得开心吗？|Nǐmen wán de kāixīn ma?|Did you have fun?
+睡|shuì|to sleep||昨晚我睡得很好。|Zuówǎn wǒ shuì de hěn hǎo.|I slept well last night.
+休息|xiūxi|to rest||你累了就休息吧。|Nǐ lèi le jiù xiūxi ba.|If you're tired, have a rest.
+穿|chuān|to wear||今天穿什么好？|Jīntiān chuān shénme hǎo?|What should I wear today?
+洗|xǐ|to wash||先洗手再吃饭。|Xiān xǐ shǒu zài chīfàn.|Wash your hands before eating.
+卖|mài|to sell||这里卖水吗？|Zhèlǐ mài shuǐ ma?|Do you sell water here?
+付|fù|to pay||我来付钱。|Wǒ lái fù qián.|I'll pay.
+换|huàn|to change, to swap||我想换一个座位。|Wǒ xiǎng huàn yí ge zuòwèi.|I'd like to change seats.
+借|jiè|to borrow, to lend||我可以借你的伞吗？|Wǒ kěyǐ jiè nǐ de sǎn ma?|Can I borrow your umbrella?
+还给|huán gěi|to give back to||我明天还给你。|Wǒ míngtiān huán gěi nǐ.|I'll give it back to you tomorrow.
+见|jiàn|to see, to meet||我们几点见？|Wǒmen jǐ diǎn jiàn?|What time shall we meet?
+见面|jiànmiàn|to meet up||我们在哪儿见面？|Wǒmen zài nǎr jiànmiàn?|Where shall we meet up?
+看见|kànjiàn|to catch sight of||你看见我的朋友了吗？|Nǐ kànjiàn wǒ de péngyou le ma?|Have you seen my friend?
+听到|tīngdào|to hear||你听到了吗？|Nǐ tīngdào le ma?|Did you hear that?
+懂|dǒng|to understand||我懂了，谢谢。|Wǒ dǒng le, xièxie.|I understand, thanks.
+明白|míngbai|to be clear about, to get it||你明白我的意思吗？|Nǐ míngbai wǒ de yìsi ma?|Do you see what I mean?
+记得|jìde|to remember||你还记得我吗？|Nǐ hái jìde wǒ ma?|Do you still remember me?
+忘|wàng|to forget||我忘了他的名字。|Wǒ wàng le tā de míngzi.|I forgot his name.
+希望|xīwàng|to hope||希望明天天气好。|Xīwàng míngtiān tiānqì hǎo.|I hope the weather is good tomorrow.
+决定|juédìng|to decide||你决定了吗？|Nǐ juédìng le ma?|Have you decided?
+准备|zhǔnbèi|to prepare, to get ready||你准备好了吗？|Nǐ zhǔnbèi hǎo le ma?|Are you ready?
+打算|dǎsuàn|to plan to||你打算去哪儿玩？|Nǐ dǎsuàn qù nǎr wán?|Where are you planning to go?
+计划|jìhuà|plan|个|我们的计划变了。|Wǒmen de jìhuà biàn le.|Our plan has changed.
+试试|shìshi|to give it a try||你也试试吧。|Nǐ yě shìshi ba.|You give it a try too.
+介绍|jièshào|to introduce||我来介绍一下。|Wǒ lái jièshào yíxià.|Let me introduce everyone.
+欢迎|huānyíng|to welcome||欢迎来到中国！|Huānyíng lái dào Zhōngguó!|Welcome to China!
+祝|zhù|to wish (someone well)||祝你生日快乐！|Zhù nǐ shēngrì kuàilè!|Happy birthday to you!
+参加|cānjiā|to take part in||你想参加我们的活动吗？|Nǐ xiǎng cānjiā wǒmen de huódòng ma?|Do you want to join our event?
+使用|shǐyòng|to use (formal)||这个怎么使用？|Zhège zěnme shǐyòng?|How do you use this?
+选|xuǎn|to choose, to pick||你选一个吧。|Nǐ xuǎn yí ge ba.|You pick one.
+选择|xuǎnzé|choice, to select|个|这是一个好选择。|Zhè shì yí ge hǎo xuǎnzé.|This is a good choice.
+同意|tóngyì|to agree||我同意你的看法。|Wǒ tóngyì nǐ de kànfǎ.|I agree with your view.
+反对|fǎnduì|to oppose||没有人反对。|Méiyǒu rén fǎnduì.|No one is against it.
+相信|xiāngxìn|to believe||我相信你。|Wǒ xiāngxìn nǐ.|I believe you.
+以为|yǐwéi|to think (wrongly)||我以为今天是星期五。|Wǒ yǐwéi jīntiān shì xīngqīwǔ.|I thought today was Friday.
+认为|rènwéi|to believe, to be of the opinion||你认为哪个更好？|Nǐ rènwéi nǎge gèng hǎo?|Which do you believe is better?
+担心|dānxīn|to worry||不要担心。|Búyào dānxīn.|Don't worry.
+怕|pà|to be afraid of||我怕狗。|Wǒ pà gǒu.|I'm afraid of dogs.
+害怕|hàipà|scared||你害怕坐飞机吗？|Nǐ hàipà zuò fēijī ma?|Are you scared of flying?
+笑|xiào|to laugh, to smile||你笑什么？|Nǐ xiào shénme?|What are you laughing at?
+哭|kū|to cry||孩子为什么哭了？|Háizi wèishénme kū le?|Why is the child crying?
+生气|shēngqì|angry||他生气了吗？|Tā shēngqì le ma?|Is he angry?
+感谢|gǎnxiè|to be grateful||感谢大家！|Gǎnxiè dàjiā!|Thanks, everyone!
+聊天|liáotiān|to chat||我们聊天聊了很久。|Wǒmen liáotiān liáo le hěn jiǔ.|We chatted for a long time.
+说话|shuōhuà|to talk||请不要大声说话。|Qǐng búyào dàshēng shuōhuà.|Please don't talk loudly.
+回答|huídá|to answer||谁能回答这个问题？|Shéi néng huídá zhège wèntí?|Who can answer this question?
+解释|jiěshì|to explain||你可以解释一下吗？|Nǐ kěyǐ jiěshì yíxià ma?|Could you explain?
+讨论|tǎolùn|to discuss||我们需要讨论一下。|Wǒmen xūyào tǎolùn yíxià.|We need to discuss it.
+通知|tōngzhī|to notify, notice||有变化请通知我。|Yǒu biànhuà qǐng tōngzhī wǒ.|Please let me know of any changes.
+发|fā|to send (a message)||我发信息给你。|Wǒ fā xìnxī gěi nǐ.|I'll send you a message.
+收到|shōudào|to receive||你收到我的信息了吗？|Nǐ shōudào wǒ de xìnxī le ma?|Did you get my message?
+接|jiē|to pick up, to answer (phone)||我去车站接你。|Wǒ qù chēzhàn jiē nǐ.|I'll pick you up at the station.
+变|biàn|to become different||天气变冷了。|Tiānqì biàn lěng le.|The weather has turned cold.
+改|gǎi|to alter, to correct||时间改了吗？|Shíjiān gǎi le ma?|Has the time been changed?
+增加|zēngjiā|to increase||游客增加了很多。|Yóukè zēngjiā le hěn duō.|The number of tourists has increased a lot.
+减少|jiǎnshǎo|to reduce||我们要减少垃圾。|Wǒmen yào jiǎnshǎo lājī.|We should reduce rubbish.
+停止|tíngzhǐ|to cease||雨停止了。|Yǔ tíngzhǐ le.|The rain has stopped.
+继续|jìxù|to continue||休息一下再继续。|Xiūxi yíxià zài jìxù.|Take a break, then continue.
+完成|wánchéng|to complete||我完成了今天的工作。|Wǒ wánchéng le jīntiān de gōngzuò.|I've completed today's work.
+成功|chénggōng|to succeed, success||你一定会成功的。|Nǐ yídìng huì chénggōng de.|You will definitely succeed.
+失败|shībài|to fail, failure||不要怕失败。|Búyào pà shībài.|Don't be afraid of failure.
+努力|nǔlì|to work hard||她学习很努力。|Tā xuéxí hěn nǔlì.|She studies hard.
+坚持|jiānchí|to keep at it||坚持就是胜利。|Jiānchí jiù shì shènglì.|Persistence is victory.
+练习|liànxí|to practise||我每天练习说中文。|Wǒ měi tiān liànxí shuō Zhōngwén.|I practise speaking Chinese every day.
+考试|kǎoshì|exam|场|明天有考试。|Míngtiān yǒu kǎoshì.|There's an exam tomorrow.
+毕业|bìyè|to graduate||你什么时候毕业？|Nǐ shénme shíhou bìyè?|When do you graduate?
+结婚|jiéhūn|to get married||他们去年结婚了。|Tāmen qùnián jiéhūn le.|They got married last year.
+出生|chūshēng|to be born||我在阿德莱德出生。|Wǒ zài Ādéláidé chūshēng.|I was born in Adelaide.
+死|sǐ|to die||这棵树死了。|Zhè kē shù sǐ le.|This tree has died.
+活|huó|alive, to live||这条鱼还活着。|Zhè tiáo yú hái huó zhe.|This fish is still alive.
+跑|pǎo|to run||我早上喜欢跑步。|Wǒ zǎoshang xǐhuan pǎobù.|I like running in the morning.
+飞|fēi|to fly||鸟飞走了。|Niǎo fēi zǒu le.|The bird flew away.
+站|zhàn|to stand, station||请站在这里。|Qǐng zhàn zài zhèlǐ.|Please stand here.
+唱歌|chànggē|to sing||我们去唱歌吧！|Wǒmen qù chànggē ba!|Let's go and do karaoke!
+跳舞|tiàowǔ|to dance||她跳舞跳得很好。|Tā tiàowǔ tiào de hěn hǎo.|She dances very well.
+运动|yùndòng|sport, exercise||你喜欢什么运动？|Nǐ xǐhuan shénme yùndòng?|What sport do you like?
+旅游|lǚyóu|to travel for fun||我每年都去旅游。|Wǒ měi nián dōu qù lǚyóu.|I go travelling every year.
+生活|shēnghuó|life, daily living||我喜欢这里的生活。|Wǒ xǐhuan zhèlǐ de shēnghuó.|I like life here.
+习惯|xíguàn|habit, to be used to|个|我习惯早起。|Wǒ xíguàn zǎo qǐ.|I'm used to getting up early.
+感觉|gǎnjué|feeling, to sense||你感觉好点了吗？|Nǐ gǎnjué hǎo diǎn le ma?|Do you feel better now?
+发现|fāxiàn|to discover||我发现了一家好餐厅。|Wǒ fāxiàn le yì jiā hǎo cāntīng.|I discovered a good restaurant.
+发生|fāshēng|to happen||发生了什么事？|Fāshēng le shénme shì?|What happened?
+出现|chūxiàn|to appear||太阳终于出现了。|Tàiyáng zhōngyú chūxiàn le.|The sun has finally come out.
+解决|jiějué|to solve||这个问题解决了。|Zhège wèntí jiějué le.|This problem has been solved.
+提供|tígōng|to provide||酒店提供早餐吗？|Jiǔdiàn tígōng zǎocān ma?|Does the hotel provide breakfast?
+注意|zhùyì|to pay attention||请注意安全。|Qǐng zhùyì ānquán.|Please be careful and stay safe.
+允许|yǔnxǔ|to permit||这里不允许抽烟。|Zhèlǐ bù yǔnxǔ chōuyān.|Smoking isn't permitted here.
+拒绝|jùjué|to refuse||他拒绝了我的邀请。|Tā jùjué le wǒ de yāoqǐng.|He turned down my invitation.
+邀请|yāoqǐng|to invite, invitation||谢谢你的邀请。|Xièxie nǐ de yāoqǐng.|Thank you for the invitation.
+申请|shēnqǐng|to apply for||我申请了签证。|Wǒ shēnqǐng le qiānzhèng.|I applied for a visa.
+比较|bǐjiào|relatively, to compare||这家店比较便宜。|Zhè jiā diàn bǐjiào piányi.|This shop is relatively cheap.
+一点儿|yìdiǎnr|a little||我会说一点儿中文。|Wǒ huì shuō yìdiǎnr Zhōngwén.|I can speak a little Chinese.
+有点儿|yǒudiǎnr|a bit (too)||我有点儿紧张。|Wǒ yǒudiǎnr jǐnzhāng.|I'm a bit nervous.
+一些|yìxiē|some||我买了一些水果。|Wǒ mǎi le yìxiē shuǐguǒ.|I bought some fruit.
+许多|xǔduō|numerous||许多人喜欢这首歌。|Xǔduō rén xǐhuan zhè shǒu gē.|Many people like this song.
+所有|suǒyǒu|all of||所有的店都关门了。|Suǒyǒu de diàn dōu guānmén le.|All the shops are closed.
+每|měi|every||我每天喝咖啡。|Wǒ měi tiān hē kāfēi.|I drink coffee every day.
+每天|měi tiān|every day||他每天六点起床。|Tā měi tiān liù diǎn qǐchuáng.|He gets up at six every day.
+别的|bié de|other, something else||你还要别的吗？|Nǐ hái yào bié de ma?|Do you want anything else?
+其他|qítā|the others||其他人在哪儿？|Qítā rén zài nǎr?|Where are the others?
+自己|zìjǐ|oneself||我自己去就行。|Wǒ zìjǐ qù jiù xíng.|I can go by myself.
+大家|dàjiā|everyone||大家好！|Dàjiā hǎo!|Hello, everyone!
+别人|biérén|other people||别告诉别人。|Bié gàosu biérén.|Don't tell other people.
+有人|yǒu rén|someone||有人在里面吗？|Yǒu rén zài lǐmiàn ma?|Is someone inside?
+一定|yídìng|definitely||我一定会去。|Wǒ yídìng huì qù.|I'll definitely go.
+可能|kěnéng|maybe, possible||他可能不来了。|Tā kěnéng bù lái le.|Maybe he's not coming.
+也许|yěxǔ|perhaps||也许你是对的。|Yěxǔ nǐ shì duì de.|Perhaps you're right.
+当然|dāngrán|of course||当然可以！|Dāngrán kěyǐ!|Of course you can!
+其实|qíshí|actually||其实我不太喜欢甜的。|Qíshí wǒ bú tài xǐhuan tián de.|Actually, I don't really like sweet things.
+特别|tèbié|especially, special||我特别喜欢这个地方。|Wǒ tèbié xǐhuan zhège dìfang.|I especially like this place.
+一直|yìzhí|always, all along||我一直想来中国。|Wǒ yìzhí xiǎng lái Zhōngguó.|I've always wanted to come to China.
+经常|jīngcháng|often||你经常来这里吗？|Nǐ jīngcháng lái zhèlǐ ma?|Do you come here often?
+有时候|yǒu shíhou|sometimes||有时候我走路上班。|Yǒu shíhou wǒ zǒulù shàngbān.|Sometimes I walk to work.
+从来|cónglái|never (with 不 or 没)||我从来没吃过这个。|Wǒ cónglái méi chī guo zhège.|I've never eaten this before.
+刚|gāng|just (a moment ago)||我刚到。|Wǒ gāng dào.|I've just arrived.
+刚才|gāngcái|just now||刚才谁打电话？|Gāngcái shéi dǎ diànhuà?|Who called just now?
+马上|mǎshàng|immediately||菜马上就好。|Cài mǎshàng jiù hǎo.|The food will be ready immediately.
+先|xiān|first (before other things)||我先走了。|Wǒ xiān zǒu le.|I'll head off first.
+然后|ránhòu|and then||先坐地铁，然后走路。|Xiān zuò dìtiě, ránhòu zǒulù.|Take the subway first, then walk.
+最后|zuìhòu|finally, last||这是最后一天。|Zhè shì zuìhòu yì tiān.|This is the last day.
+以前|yǐqián|before, in the past||我以前住在墨尔本。|Wǒ yǐqián zhù zài Mò'ěrběn.|I used to live in Melbourne.
+以后|yǐhòu|afterwards, in future||以后我还会再来。|Yǐhòu wǒ hái huì zài lái.|I'll come again in future.
+突然|tūrán|suddenly||突然下雨了。|Tūrán xià yǔ le.|It suddenly started raining.
+终于|zhōngyú|at last||我们终于到了！|Wǒmen zhōngyú dào le!|We're here at last!
+差不多|chàbuduō|almost, about the same||差不多要一个小时。|Chàbuduō yào yí ge xiǎoshí.|It takes about an hour.
+大概|dàgài|roughly||大概多少钱？|Dàgài duōshao qián?|Roughly how much is it?
+几乎|jīhū|nearly||我几乎每天都来。|Wǒ jīhū měi tiān dōu lái.|I come nearly every day.
+完全|wánquán|completely||我完全忘了。|Wǒ wánquán wàng le.|I completely forgot.
+越来越|yuè lái yuè|more and more||天气越来越热。|Tiānqì yuè lái yuè rè.|The weather is getting hotter and hotter.
+虽然|suīrán|although||虽然很贵，但是很好吃。|Suīrán hěn guì, dànshì hěn hǎochī.|Although it's expensive, it's tasty.
+可是|kěshì|however, but (spoken)||我想买，可是没钱。|Wǒ xiǎng mǎi, kěshì méi qián.|I want to buy it, but I have no money.
+不过|búguò|but then, only||很远，不过很漂亮。|Hěn yuǎn, búguò hěn piàoliang.|It's far, but it's beautiful.
+而且|érqiě|and what's more||这里很好，而且不贵。|Zhèlǐ hěn hǎo, érqiě bú guì.|It's nice here, and what's more, it's not expensive.
+为了|wèile|in order to||为了学中文，我来到中国。|Wèile xué Zhōngwén, wǒ lái dào Zhōngguó.|I came to China in order to learn Chinese.
+除了|chúle|apart from||除了他，大家都来了。|Chúle tā, dàjiā dōu lái le.|Everyone came apart from him.
+关于|guānyú|about (a topic)||这是一本关于历史的书。|Zhè shì yì běn guānyú lìshǐ de shū.|This is a book about history.
+把|bǎ|(marks what is acted on)||请把门关上。|Qǐng bǎ mén guān shang.|Please close the door.
+被|bèi|by (passive)||我的伞被人拿走了。|Wǒ de sǎn bèi rén ná zǒu le.|My umbrella was taken by someone.
+让|ràng|to let, to make||让我想一想。|Ràng wǒ xiǎng yi xiǎng.|Let me think about it.
+得|děi|to have to||我得去上班了。|Wǒ děi qù shàngbān le.|I have to go to work.
+行|xíng|OK, that works||这样行吗？|Zhèyàng xíng ma?|Is it OK like this?
+这样|zhèyàng|like this||不要这样做。|Búyào zhèyàng zuò.|Don't do it like this.
+那么|nàme|so, in that case||没有那么贵。|Méiyǒu nàme guì.|It isn't that expensive.
+这么|zhème|so, this much||今天怎么这么冷？|Jīntiān zěnme zhème lěng?|Why is it so cold today?
+一样|yíyàng|the same||我们的包一样。|Wǒmen de bāo yíyàng.|Our bags are the same.
+不同|bù tóng|different||每个人都不同。|Měi ge rén dōu bù tóng.|Everyone is different.
+重要|zhòngyào|important||这件事很重要。|Zhè jiàn shì hěn zhòngyào.|This matter is important.
+主要|zhǔyào|main||主要的问题是时间。|Zhǔyào de wèntí shì shíjiān.|The main problem is time.
+容易|róngyì|easy||这个菜很容易做。|Zhège cài hěn róngyì zuò.|This dish is easy to make.
+难|nán|difficult||中文难不难？|Zhōngwén nán bu nán?|Is Chinese difficult?
+简单|jiǎndān|simple||方法很简单。|Fāngfǎ hěn jiǎndān.|The method is simple.
+复杂|fùzá|complicated||这个问题很复杂。|Zhège wèntí hěn fùzá.|This problem is complicated.
+方便|fāngbiàn|convenient||坐地铁很方便。|Zuò dìtiě hěn fāngbiàn.|Taking the subway is convenient.
+舒服|shūfu|comfortable||这张椅子很舒服。|Zhè zhāng yǐzi hěn shūfu.|This chair is comfortable.
+有意思|yǒu yìsi|interesting||这个故事真有意思。|Zhège gùshi zhēn yǒu yìsi.|This story is really interesting.
+有名|yǒumíng|famous||这家店很有名。|Zhè jiā diàn hěn yǒumíng.|This shop is famous.
+快乐|kuàilè|joyful||新年快乐！|Xīnnián kuàilè!|Happy New Year!
+开心|kāixīn|to be having a great time||今天我很开心。|Jīntiān wǒ hěn kāixīn.|I had a great time today.
+难过|nánguò|sad||听到这个消息我很难过。|Tīngdào zhège xiāoxi wǒ hěn nánguò.|I was sad to hear the news.
+紧张|jǐnzhāng|nervous||别紧张，慢慢说。|Bié jǐnzhāng, mànmàn shuō.|Don't be nervous, take your time.
+奇怪|qíguài|strange||这个味道很奇怪。|Zhège wèidao hěn qíguài.|This tastes strange.
+清楚|qīngchu|clear||你说得很清楚。|Nǐ shuō de hěn qīngchu.|You explained it clearly.
+正确|zhèngquè|accurate, correct (formal)||这是正确的答案。|Zhè shì zhèngquè de dá'àn.|This is the correct answer.
+错|cuò|wrong||对不起，我错了。|Duìbuqǐ, wǒ cuò le.|Sorry, I was wrong.
+坏|huài|bad, spoiled||牛奶坏了，不能喝。|Niúnǎi huài le, bù néng hē.|The milk has gone off, you can't drink it.
+重|zhòng|heavy||这个箱子很重。|Zhège xiāngzi hěn zhòng.|This suitcase is heavy.
+轻|qīng|light (weight)||这台电脑很轻。|Zhè tái diànnǎo hěn qīng.|This computer is light.
+满|mǎn|full||车上人满了。|Chē shang rén mǎn le.|The bus is full.
+空|kōng|empty||这个瓶子是空的。|Zhège píngzi shì kōng de.|This bottle is empty.
+强|qiáng|strong||他的身体很强。|Tā de shēntǐ hěn qiáng.|He is physically strong.
+胖|pàng|fat, chubby||这只猫太胖了。|Zhè zhī māo tài pàng le.|This cat is too fat.
+瘦|shòu|thin||你瘦了很多。|Nǐ shòu le hěn duō.|You've lost a lot of weight.
+聪明|cōngming|clever||你的孩子很聪明。|Nǐ de háizi hěn cōngming.|Your child is clever.
+可爱|kě'ài|cute||熊猫太可爱了！|Xióngmāo tài kě'ài le!|Pandas are so cute!
+健康|jiànkāng|healthy, health||走路对健康很好。|Zǒulù duì jiànkāng hěn hǎo.|Walking is good for your health.
+自由|zìyóu|free, freedom||下午是自由活动时间。|Xiàwǔ shì zìyóu huódòng shíjiān.|The afternoon is free time.
+免费|miǎnfèi|free of charge||博物馆是免费的。|Bówùguǎn shì miǎnfèi de.|The museum is free of charge.
+普通|pǔtōng|ordinary||我只是普通人。|Wǒ zhǐ shì pǔtōng rén.|I'm just an ordinary person.
+传统|chuántǒng|traditional||这是传统的中国菜。|Zhè shì chuántǒng de Zhōngguó cài.|This is traditional Chinese food.
+现代|xiàndài|modern||上海是很现代的城市。|Shànghǎi shì hěn xiàndài de chéngshì.|Shanghai is a modern city.
+绿色|lǜsè|green||绿色的那个是我的。|Lǜsè de nàge shì wǒ de.|The green one is mine.
+黄色|huángsè|yellow||秋天树叶变成黄色。|Qiūtiān shùyè biàn chéng huángsè.|The leaves turn yellow in autumn.
+家人|jiārén|family members||你的家人都好吗？|Nǐ de jiārén dōu hǎo ma?|Is your family well?
+父母|fùmǔ|parents||我和父母一起住。|Wǒ hé fùmǔ yìqǐ zhù.|I live with my parents.
+哥哥|gēge|older brother|个|我哥哥比我大两岁。|Wǒ gēge bǐ wǒ dà liǎng suì.|My older brother is two years older than me.
+姐姐|jiějie|older sister|个|姐姐在银行工作。|Jiějie zài yínháng gōngzuò.|My older sister works at a bank.
+弟弟|dìdi|younger brother|个|我弟弟还在上学。|Wǒ dìdi hái zài shàngxué.|My younger brother is still at school.
+妹妹|mèimei|younger sister|个|妹妹喜欢唱歌。|Mèimei xǐhuan chànggē.|My younger sister likes singing.
+儿子|érzi|son|个|他们有一个儿子。|Tāmen yǒu yí ge érzi.|They have a son.
+女儿|nǚ'ér|daughter|个|我女儿今年五岁。|Wǒ nǚ'ér jīnnián wǔ suì.|My daughter is five this year.
+丈夫|zhàngfu|husband|个|她丈夫是老师。|Tā zhàngfu shì lǎoshī.|Her husband is a teacher.
+妻子|qīzi|wife|个|他和妻子一起来了。|Tā hé qīzi yìqǐ lái le.|He came with his wife.
+男孩|nánhái|boy|个|那个男孩在踢球。|Nàge nánhái zài tī qiú.|That boy is playing football.
+女孩|nǚhái|girl|个|这个女孩会说三种语言。|Zhège nǚhái huì shuō sān zhǒng yǔyán.|This girl speaks three languages.
+同学|tóngxué|classmate|位|他是我的大学同学。|Tā shì wǒ de dàxué tóngxué.|He's my university classmate.
+同事|tóngshì|colleague|位|我和同事一起吃午饭。|Wǒ hé tóngshì yìqǐ chī wǔfàn.|I have lunch with my colleagues.
+老板|lǎobǎn|boss, shop owner|位|老板，来两个包子！|Lǎobǎn, lái liǎng ge bāozi!|Two steamed buns please, boss!
+客人|kèrén|guest|位|今天有很多客人。|Jīntiān yǒu hěn duō kèrén.|There are lots of guests today.
+外国人|wàiguórén|foreigner|个|这里的外国人不多。|Zhèlǐ de wàiguórén bù duō.|There aren't many foreigners here.
+国家|guójiā|country, nation|个|你去过几个国家？|Nǐ qù guo jǐ ge guójiā?|How many countries have you been to?
+城市|chéngshì|city|座|你最喜欢哪个城市？|Nǐ zuì xǐhuan nǎge chéngshì?|Which city do you like best?
+地方|dìfang|place|个|这个地方真美。|Zhège dìfang zhēn měi.|This place is really beautiful.
+世界|shìjiè|world|个|我想看看世界。|Wǒ xiǎng kànkan shìjiè.|I want to see the world.
+北京|Běijīng|Beijing||我在北京待了五天。|Wǒ zài Běijīng dāi le wǔ tiān.|I spent five days in Beijing.
+上海|Shànghǎi|Shanghai||上海的晚上很漂亮。|Shànghǎi de wǎnshang hěn piàoliang.|Shanghai is beautiful at night.
+美国|Měiguó|the United States||他是从美国来的。|Tā shì cóng Měiguó lái de.|He's from the United States.
+英国|Yīngguó|the UK, Britain||她在英国上大学。|Tā zài Yīngguó shàng dàxué.|She goes to university in the UK.
+澳大利亚|Àodàlìyà|Australia||澳大利亚现在是夏天。|Àodàlìyà xiànzài shì xiàtiān.|It's summer in Australia now.
+日本|Rìběn|Japan||我去年去了日本。|Wǒ qùnián qù le Rìběn.|I went to Japan last year.
+外国|wàiguó|foreign country, foreign||你去过外国吗？|Nǐ qù guo wàiguó ma?|Have you been abroad?
+国际|guójì|international||这是国际机场。|Zhè shì guójì jīchǎng.|This is the international airport.
+当地|dāngdì|local||我想吃当地的菜。|Wǒ xiǎng chī dāngdì de cài.|I'd like to eat local food.
+农村|nóngcūn|countryside||我爷爷住在农村。|Wǒ yéye zhù zài nóngcūn.|My grandfather lives in the countryside.
+公司|gōngsī|company|家|我在一家小公司上班。|Wǒ zài yì jiā xiǎo gōngsī shàngbān.|I work at a small company.
+办公室|bàngōngshì|office|间|他不在办公室。|Tā bú zài bàngōngshì.|He's not in the office.
+大学|dàxué|university|所|这所大学很有名。|Zhè suǒ dàxué hěn yǒumíng.|This university is famous.
+图书馆|túshūguǎn|library|个|图书馆里很安静。|Túshūguǎn lǐ hěn ānjìng.|It's quiet in the library.
+银行|yínháng|bank|家|银行几点开门？|Yínháng jǐ diǎn kāimén?|What time does the bank open?
+邮局|yóujú|post office|家|我要去邮局寄明信片。|Wǒ yào qù yóujú jì míngxìnpiàn.|I'm going to the post office to send a postcard.
+楼|lóu|building, floor|座|你住几楼？|Nǐ zhù jǐ lóu?|Which floor do you live on?
+厨房|chúfáng|kitchen|间|妈妈在厨房做饭。|Māma zài chúfáng zuòfàn.|Mum is cooking in the kitchen.
+桌子|zhuōzi|table, desk|张|手机在桌子上。|Shǒujī zài zhuōzi shang.|The phone is on the table.
+椅子|yǐzi|chair|把|这里还有一把椅子。|Zhèlǐ hái yǒu yì bǎ yǐzi.|There's another chair here.
+杯子|bēizi|cup, glass|个|请再给我一个杯子。|Qǐng zài gěi wǒ yí ge bēizi.|Please give me another cup.
+瓶子|píngzi|bottle|个|瓶子里没有水了。|Píngzi lǐ méiyǒu shuǐ le.|There's no water left in the bottle.
+包|bāo|bag, handbag|个|我的包在椅子下面。|Wǒ de bāo zài yǐzi xiàmiàn.|My bag is under the chair.
+伞|sǎn|umbrella|把|下雨了，你有伞吗？|Xià yǔ le, nǐ yǒu sǎn ma?|It's raining, do you have an umbrella?
+眼镜|yǎnjìng|glasses|副|我找不到我的眼镜。|Wǒ zhǎo bu dào wǒ de yǎnjìng.|I can't find my glasses.
+手表|shǒubiǎo|watch|块|你的手表慢了五分钟。|Nǐ de shǒubiǎo màn le wǔ fēnzhōng.|Your watch is five minutes slow.
+笔|bǐ|pen|支|你有笔吗？|Nǐ yǒu bǐ ma?|Do you have a pen?
+纸|zhǐ|paper|张|给我一张纸，好吗？|Gěi wǒ yì zhāng zhǐ, hǎo ma?|Could you give me a piece of paper?
+字|zì|written character|个|我不认识这个字。|Wǒ bú rènshi zhège zì.|I don't know this character.
+词|cí|word|个|这个词是什么意思？|Zhège cí shì shénme yìsi?|What does this word mean?
+句子|jùzi|sentence|个|这个句子对吗？|Zhège jùzi duì ma?|Is this sentence right?
+意思|yìsi|meaning||我不明白你的意思。|Wǒ bù míngbai nǐ de yìsi.|I don't understand what you mean.
+语言|yǔyán|language|种|学语言需要时间。|Xué yǔyán xūyào shíjiān.|Learning a language takes time.
+英语|Yīngyǔ|spoken English||你说英语吗？|Nǐ shuō Yīngyǔ ma?|Do you speak English?
+普通话|pǔtōnghuà|standard Mandarin||他的普通话很标准。|Tā de pǔtōnghuà hěn biāozhǔn.|His Mandarin is very standard.
+故事|gùshi|story|个|给我讲一个故事吧。|Gěi wǒ jiǎng yí ge gùshi ba.|Tell me a story.
+新闻|xīnwén|the news|条|你看今天的新闻了吗？|Nǐ kàn jīntiān de xīnwén le ma?|Did you see today's news?
+消息|xiāoxi|message, piece of news|条|有什么好消息？|Yǒu shénme hǎo xiāoxi?|Is there any good news?
+信息|xìnxī|information|条|网上有很多信息。|Wǎngshàng yǒu hěn duō xìnxī.|There's a lot of information online.
+电脑|diànnǎo|computer|台|我的电脑坏了。|Wǒ de diànnǎo huài le.|My computer is broken.
+网站|wǎngzhàn|website|个|这个网站打不开。|Zhège wǎngzhàn dǎ bu kāi.|This website won't open.
+上网|shàngwǎng|to go online||这里可以上网吗？|Zhèlǐ kěyǐ shàngwǎng ma?|Can I get online here?
+照片|zhàopiàn|photo|张|我可以看看照片吗？|Wǒ kěyǐ kànkan zhàopiàn ma?|Can I see the photos?
+视频|shìpín|video|个|这个视频很好笑。|Zhège shìpín hěn hǎoxiào.|This video is funny.
+电影|diànyǐng|film, movie|部|周末去看电影吧。|Zhōumò qù kàn diànyǐng ba.|Let's go and see a film at the weekend.
+音乐|yīnyuè|music||这是什么音乐？|Zhè shì shénme yīnyuè?|What music is this?
+歌|gē|song|首|我很喜欢这首歌。|Wǒ hěn xǐhuan zhè shǒu gē.|I really like this song.
+游戏|yóuxì|game|个|我弟弟在玩游戏。|Wǒ dìdi zài wán yóuxì.|My younger brother is playing a game.
+比赛|bǐsài|match, competition|场|谁赢了比赛？|Shéi yíng le bǐsài?|Who won the match?
+足球|zúqiú|football, soccer|个|他每个周末踢足球。|Tā měi ge zhōumò tī zúqiú.|He plays football every weekend.
+文化|wénhuà|culture||我对中国文化感兴趣。|Wǒ duì Zhōngguó wénhuà gǎn xìngqù.|I'm interested in Chinese culture.
+艺术|yìshù|art||她在大学学艺术。|Tā zài dàxué xué yìshù.|She studies art at university.
+节日|jiérì|festival, holiday|个|春节是最重要的节日。|Chūnjié shì zuì zhòngyào de jiérì.|Spring Festival is the most important holiday.
+春节|Chūnjié|Chinese New Year||春节的时候火车票很难买。|Chūnjié de shíhou huǒchē piào hěn nán mǎi.|Train tickets are hard to get at Chinese New Year.
+生日|shēngrì|birthday|个|我的生日在三月。|Wǒ de shēngrì zài sānyuè.|My birthday is in March.
+假期|jiàqī|time off, holidays|个|假期你做了什么？|Jiàqī nǐ zuò le shénme?|What did you do in the holidays?
+周末|zhōumò|weekend|个|周末景点人很多。|Zhōumò jǐngdiǎn rén hěn duō.|The sights are crowded at the weekend.
+今年|jīnnián|this year||今年冬天不太冷。|Jīnnián dōngtiān bú tài lěng.|This winter isn't very cold.
+去年|qùnián|last year||去年我没去旅游。|Qùnián wǒ méi qù lǚyóu.|I didn't travel last year.
+明年|míngnián|next year||明年我想再来。|Míngnián wǒ xiǎng zài lái.|I want to come again next year.
+后天|hòutiān|the day after tomorrow||后天我们坐高铁去西安。|Hòutiān wǒmen zuò gāotiě qù Xī'ān.|We're taking the high-speed train to Xi'an the day after tomorrow.
+号|hào|date, number||今天几号？|Jīntiān jǐ hào?|What's the date today?
+春天|chūntiān|spring||春天花开了。|Chūntiān huā kāi le.|The flowers bloom in spring.
+夏天|xiàtiān|summer||夏天我们去海边。|Xiàtiān wǒmen qù hǎibiān.|We go to the beach in summer.
+秋天|qiūtiān|autumn||秋天去北京最好。|Qiūtiān qù Běijīng zuì hǎo.|Autumn is the best time to go to Beijing.
+冬天|dōngtiān|winter||冬天要多穿衣服。|Dōngtiān yào duō chuān yīfu.|Wear plenty of clothes in winter.
+天气|tiānqì|weather||天气不错。|Tiānqì búcuò.|The weather is nice.
+雨|yǔ|rain|场|雨下得很大。|Yǔ xià de hěn dà.|It's raining hard.
+雪|xuě|snow|场|我第一次看到雪。|Wǒ dì-yī cì kàndào xuě.|This is my first time seeing snow.
+风|fēng|wind|阵|今天风很大。|Jīntiān fēng hěn dà.|It's windy today.
+太阳|tàiyáng|sun|个|太阳出来了。|Tàiyáng chūlai le.|The sun has come out.
+月亮|yuèliang|moon|个|今晚的月亮很圆。|Jīnwǎn de yuèliang hěn yuán.|The moon is full tonight.
+空气|kōngqì|air||山里的空气很好。|Shān lǐ de kōngqì hěn hǎo.|The air in the mountains is good.
+温度|wēndù|temperature||明天温度多少？|Míngtiān wēndù duōshao?|What will the temperature be tomorrow?
+环境|huánjìng|environment, surroundings||这里的环境很好。|Zhèlǐ de huánjìng hěn hǎo.|The surroundings here are nice.
+山|shān|mountain|座|从这里能看到山。|Cóng zhèlǐ néng kàndào shān.|You can see the mountains from here.
+海|hǎi|sea||我家在海边。|Wǒ jiā zài hǎi biān.|My home is by the sea.
+树|shù|tree|棵|公园里有很多树。|Gōngyuán lǐ yǒu hěn duō shù.|There are lots of trees in the park.
+花|huā|flower|朵|这些花真香。|Zhèxiē huā zhēn xiāng.|These flowers smell lovely.
+动物|dòngwù|animal|只|你最喜欢什么动物？|Nǐ zuì xǐhuan shénme dòngwù?|What's your favourite animal?
+狗|gǒu|dog|条|你家有狗吗？|Nǐ jiā yǒu gǒu ma?|Do you have a dog at home?
+猫|māo|cat|只|猫在睡觉。|Māo zài shuìjiào.|The cat is sleeping.
+熊猫|xióngmāo|panda|只|我想去成都看熊猫。|Wǒ xiǎng qù Chéngdū kàn xióngmāo.|I want to go to Chengdu to see the pandas.
+鸟|niǎo|bird|只|树上有一只鸟。|Shù shang yǒu yì zhī niǎo.|There's a bird in the tree.
+身体|shēntǐ|body, health||祝你身体健康！|Zhù nǐ shēntǐ jiànkāng!|Wishing you good health!
+头|tóu|head|个|小心你的头！|Xiǎoxīn nǐ de tóu!|Watch your head!
+脸|liǎn|face|张|你的脸红了。|Nǐ de liǎn hóng le.|Your face has gone red.
+手|shǒu|hand|只|把手给我。|Bǎ shǒu gěi wǒ.|Give me your hand.
+心|xīn|heart|颗|谢谢你的好心。|Xièxie nǐ de hǎo xīn.|Thank you for your kind heart.
+头发|tóufa|hair|根|我想剪头发。|Wǒ xiǎng jiǎn tóufa.|I want to get my hair cut.
+声音|shēngyīn|sound, voice|个|外面是什么声音？|Wàimiàn shì shénme shēngyīn?|What's that sound outside?
+味道|wèidao|taste, smell|种|味道怎么样？|Wèidao zěnmeyàng?|How does it taste?
+糖|táng|sugar, sweets|块|咖啡要加糖吗？|Kāfēi yào jiā táng ma?|Would you like sugar in your coffee?
+盐|yán|salt||这个菜盐放多了。|Zhège cài yán fàng duō le.|There's too much salt in this dish.
+苹果|píngguǒ|apple|个|苹果多少钱一斤？|Píngguǒ duōshao qián yì jīn?|How much are apples per half kilo?
+面包|miànbāo|bread|个|早上我吃面包。|Zǎoshang wǒ chī miànbāo.|I eat bread in the morning.
+酒|jiǔ|alcohol|瓶|我不喝酒。|Wǒ bù hē jiǔ.|I don't drink alcohol.
+饮料|yǐnliào|drink, beverage|瓶|你想喝什么饮料？|Nǐ xiǎng hē shénme yǐnliào?|What drink would you like?
+食物|shíwù|food||别浪费食物。|Bié làngfèi shíwù.|Don't waste food.
+事|shì|matter, thing to do|件|你有什么事吗？|Nǐ yǒu shénme shì ma?|Is there something you need?
+事情|shìqing|affair, business|件|我还有很多事情要做。|Wǒ hái yǒu hěn duō shìqing yào zuò.|I still have a lot to do.
+办法|bànfǎ|way (to solve something)|个|有别的办法吗？|Yǒu bié de bànfǎ ma?|Is there another way?
+方法|fāngfǎ|method|种|这是最好的方法。|Zhè shì zuì hǎo de fāngfǎ.|This is the best method.
+原因|yuányīn|reason, cause|个|你知道原因吗？|Nǐ zhīdào yuányīn ma?|Do you know the reason?
+结果|jiéguǒ|result|个|结果出来了吗？|Jiéguǒ chūlai le ma?|Is the result out?
+机会|jīhuì|opportunity|个|这是一个好机会。|Zhè shì yí ge hǎo jīhuì.|This is a good opportunity.
+情况|qíngkuàng|situation|种|现在情况怎么样？|Xiànzài qíngkuàng zěnmeyàng?|What's the situation now?
+关系|guānxi|relationship, connection||我们的关系很好。|Wǒmen de guānxi hěn hǎo.|We have a good relationship.
+条件|tiáojiàn|condition, requirement|个|这家酒店条件不错。|Zhè jiā jiǔdiàn tiáojiàn búcuò.|This hotel has good facilities.
+经验|jīngyàn|experience (skill)||他很有经验。|Tā hěn yǒu jīngyàn.|He has a lot of experience.
+经历|jīnglì|to go through, an experience|段|这是一次难忘的经历。|Zhè shì yí cì nánwàng de jīnglì.|It was an unforgettable experience.
+想法|xiǎngfǎ|idea, thought|个|你有什么想法？|Nǐ yǒu shénme xiǎngfǎ?|What are your thoughts?
+意见|yìjiàn|opinion|个|我想听听你的意见。|Wǒ xiǎng tīngting nǐ de yìjiàn.|I'd like to hear your opinion.
+建议|jiànyì|suggestion, to suggest|个|谢谢你的建议。|Xièxie nǐ de jiànyì.|Thanks for your suggestion.
+影响|yǐngxiǎng|to affect, influence||天气影响了我们的计划。|Tiānqì yǐngxiǎng le wǒmen de jìhuà.|The weather affected our plans.
+作用|zuòyòng|effect, function||这个药没有作用。|Zhège yào méiyǒu zuòyòng.|This medicine has no effect.
+目的|mùdì|purpose|个|你来中国的目的是什么？|Nǐ lái Zhōngguó de mùdì shì shénme?|What's the purpose of your visit to China?
+内容|nèiróng|content||这本书的内容很有趣。|Zhè běn shū de nèiróng hěn yǒuqù.|The content of this book is interesting.
+部分|bùfen|part|个|这部分最难。|Zhè bùfen zuì nán.|This part is the hardest.
+种|zhǒng|kind, type||这种水果叫什么？|Zhè zhǒng shuǐguǒ jiào shénme?|What's this kind of fruit called?
+次|cì|time (occasion)||我去过两次。|Wǒ qù guo liǎng cì.|I've been twice.
+件|jiàn|(measure word for clothes, matters)||这件多少钱？|Zhè jiàn duōshao qián?|How much is this one?
+张|zhāng|(measure word for flat things)||请给我两张。|Qǐng gěi wǒ liǎng zhāng.|Please give me two.
+位|wèi|(polite measure word for people)||请问几位？|Qǐngwèn jǐ wèi?|How many people, please?
+岁|suì|years old||你今年多少岁？|Nǐ jīnnián duōshao suì?|How old are you?
+公里|gōnglǐ|kilometre||还有五公里。|Hái yǒu wǔ gōnglǐ.|There are five kilometres to go.
+米|mǐ|metre||往前走一百米。|Wǎng qián zǒu yìbǎi mǐ.|Go forward a hundred metres.
+数字|shùzì|number, figure|个|你喜欢哪个数字？|Nǐ xǐhuan nǎge shùzì?|Which number do you like?
+第一|dì-yī|first (in order)||我是第一个到的。|Wǒ shì dì-yī ge dào de.|I was the first to arrive.
+价格|jiàgé|price||价格可以再低一点吗？|Jiàgé kěyǐ zài dī yìdiǎn ma?|Can the price be a little lower?
+市场|shìchǎng|market|个|市场早上最热闹。|Shìchǎng zǎoshang zuì rènao.|The market is liveliest in the morning.
+生意|shēngyi|trade, dealings||老板，生意好吗？|Lǎobǎn, shēngyi hǎo ma?|How's business, boss?
+产品|chǎnpǐn|product|种|这是他们的新产品。|Zhè shì tāmen de xīn chǎnpǐn.|This is their new product.
+客户|kèhù|client|个|我下午要见客户。|Wǒ xiàwǔ yào jiàn kèhù.|I'm meeting a client this afternoon.
+经理|jīnglǐ|manager|位|我想跟经理说话。|Wǒ xiǎng gēn jīnglǐ shuōhuà.|I'd like to speak to the manager.
+会议|huìyì|meeting|个|会议十点开始。|Huìyì shí diǎn kāishǐ.|The meeting starts at ten.
+活动|huódòng|activity, event|个|晚上有什么活动？|Wǎnshang yǒu shénme huódòng?|What activities are on tonight?
+服务|fúwù|service||这里的服务很好。|Zhèlǐ de fúwù hěn hǎo.|The service here is good.
+上班|shàngbān|to go to work||你几点上班？|Nǐ jǐ diǎn shàngbān?|What time do you start work?
+下班|xiàbān|to finish work||他还没下班。|Tā hái méi xiàbān.|He hasn't finished work yet.
+上课|shàngkè|to be in class||我们九点上课。|Wǒmen jiǔ diǎn shàngkè.|We have class at nine.
+作业|zuòyè|homework|份|作业做完了吗？|Zuòyè zuò wán le ma?|Have you finished your homework?
+睡觉|shuìjiào|to go to bed||我要去睡觉了。|Wǒ yào qù shuìjiào le.|I'm going to bed.
+起床|qǐchuáng|to get out of bed||你每天几点起床？|Nǐ měi tiān jǐ diǎn qǐchuáng?|What time do you get up each day?
+做饭|zuòfàn|to cook||今天谁做饭？|Jīntiān shéi zuòfàn?|Who's cooking today?
+购物|gòuwù|to go shopping||她喜欢在网上购物。|Tā xǐhuan zài wǎngshàng gòuwù.|She likes shopping online.
+开车|kāichē|to drive a car||喝酒以后不能开车。|Hē jiǔ yǐhòu bù néng kāichē.|You can't drive after drinking.
+骑|qí|to ride||你会骑自行车吗？|Nǐ huì qí zìxíngchē ma?|Can you ride a bicycle?
+游泳|yóuyǒng|to swim||酒店可以游泳吗？|Jiǔdiàn kěyǐ yóuyǒng ma?|Can you swim at the hotel?
+画|huà|to draw, painting|幅|这幅画是谁画的？|Zhè fú huà shì shéi huà de?|Who painted this picture?
+搬|bān|to move (house, furniture)||我下个月搬家。|Wǒ xià ge yuè bānjiā.|I'm moving house next month.
+推|tuī|to push||这个门要推。|Zhège mén yào tuī.|You need to push this door.
+拉|lā|to pull||请拉一下这个门。|Qǐng lā yíxià zhège mén.|Please pull this door.
+停|tíng|to stop, to park||雨停了。|Yǔ tíng le.|The rain has stopped.
+动|dòng|to move||别动！|Bié dòng!|Don't move!
+掉|diào|to fall, to drop||你的东西掉了。|Nǐ de dōngxi diào le.|You dropped something.
+过|guò|to pass, to spend (time)||周末过得怎么样？|Zhōumò guò de zěnmeyàng?|How was your weekend?
+加|jiā|to add||可以加你的微信吗？|Kěyǐ jiā nǐ de Wēixìn ma?|Can I add you on WeChat?
+差|chà|to be short of, poor||现在差五分八点。|Xiànzài chà wǔ fēn bā diǎn.|It's five to eight.
+花钱|huā qián|to spend money||旅游很花钱。|Lǚyóu hěn huā qián.|Travelling costs a lot of money.
+存|cún|to store, to deposit||包可以存在这里。|Bāo kěyǐ cún zài zhèlǐ.|You can store your bag here.
+寄|jì|to post, to mail||我想寄一个包裹。|Wǒ xiǎng jì yí ge bāoguǒ.|I'd like to post a parcel.
+检票|jiǎnpiào|to check tickets||开始检票了。|Kāishǐ jiǎnpiào le.|They've started checking tickets.
+抽烟|chōuyān|to smoke||这里可以抽烟吗？|Zhèlǐ kěyǐ chōuyān ma?|Can I smoke here?
+迟到|chídào|to be late||对不起，我迟到了。|Duìbuqǐ, wǒ chídào le.|Sorry, I'm late.
+打开|dǎkāi|to open up, to switch on||请打开窗户。|Qǐng dǎkāi chuānghu.|Please open the window.
+下载|xiàzài|to download||你下载这个应用了吗？|Nǐ xiàzài zhège yìngyòng le ma?|Have you downloaded this app?
+表示|biǎoshì|to express, to indicate||红灯表示停。|Hóngdēng biǎoshì tíng.|A red light means stop.
+支持|zhīchí|to support||谢谢你们的支持。|Xièxie nǐmen de zhīchí.|Thank you for your support.
+保护|bǎohù|to protect||我们要保护环境。|Wǒmen yào bǎohù huánjìng.|We must protect the environment.
+管理|guǎnlǐ|to manage||这家酒店管理得很好。|Zhè jiā jiǔdiàn guǎnlǐ de hěn hǎo.|This hotel is well managed.
+负责|fùzé|to be responsible for||谁负责这件事？|Shéi fùzé zhè jiàn shì?|Who is responsible for this?
+要求|yāoqiú|to demand, a requirement|个|你有什么特别要求吗？|Nǐ yǒu shénme tèbié yāoqiú ma?|Do you have any special requirements?
+表演|biǎoyǎn|performance, to perform|场|表演几点开始？|Biǎoyǎn jǐ diǎn kāishǐ?|What time does the performance start?
+交通|jiāotōng|traffic, transport||这里交通很方便。|Zhèlǐ jiāotōng hěn fāngbiàn.|Transport is convenient here.
+科技|kējì|technology||科技发展得很快。|Kējì fāzhǎn de hěn kuài.|Technology is developing quickly.
+发展|fāzhǎn|to develop||这个城市发展得真快。|Zhège chéngshì fāzhǎn de zhēn kuài.|This city is developing really fast.
+变化|biànhuà|change (noun)|个|这几年变化很大。|Zhè jǐ nián biànhuà hěn dà.|There's been a lot of change in recent years.
+社会|shèhuì|society||社会在不断变化。|Shèhuì zài búduàn biànhuà.|Society is constantly changing.
+经济|jīngjì|economy||这里的经济不错。|Zhèlǐ de jīngjì búcuò.|The economy here is good.
+教育|jiàoyù|education||教育对孩子很重要。|Jiàoyù duì háizi hěn zhòngyào.|Education is important for children.
+科学|kēxué|science||我儿子喜欢科学。|Wǒ érzi xǐhuan kēxué.|My son likes science.
+自然|zìrán|nature, natural||我喜欢大自然。|Wǒ xǐhuan dà zìrán.|I love nature.
+年级|niánjí|school year, grade|个|他上三年级。|Tā shàng sān niánjí.|He's in year three.
+专业|zhuānyè|university major, professional|个|你的专业是什么？|Nǐ de zhuānyè shì shénme?|What's your major?
+爱好|àihào|hobby|个|你有什么爱好？|Nǐ yǒu shénme àihào?|What hobbies do you have?
+兴趣|xìngqù|interest|个|我对历史有兴趣。|Wǒ duì lìshǐ yǒu xìngqù.|I have an interest in history.
+性格|xìnggé|personality|种|她的性格很好。|Tā de xìnggé hěn hǎo.|She has a lovely personality.
+年龄|niánlíng|age||请写上你的年龄。|Qǐng xiě shang nǐ de niánlíng.|Please write down your age.
+样子|yàngzi|appearance, look||他的样子没变。|Tā de yàngzi méi biàn.|He still looks the same.
+梦|mèng|dream|个|昨晚我做了一个梦。|Zuówǎn wǒ zuò le yí ge mèng.|I had a dream last night.
+礼貌|lǐmào|manners, polite||这个孩子很有礼貌。|Zhège háizi hěn yǒu lǐmào.|This child has good manners.
+特点|tèdiǎn|characteristic|个|这里的菜有什么特点？|Zhèlǐ de cài yǒu shénme tèdiǎn?|What is special about the food here?
+优秀|yōuxiù|outstanding||她是一个优秀的老师。|Tā shì yí ge yōuxiù de lǎoshī.|She is an outstanding teacher.
+丰富|fēngfù|rich, plentiful||早餐很丰富。|Zǎocān hěn fēngfù.|There's plenty of choice at breakfast.
+热闹|rènao|lively, bustling||夜市很热闹。|Yèshì hěn rènao.|The night market is lively.
+新鲜|xīnxiān|fresh||这条鱼很新鲜。|Zhè tiáo yú hěn xīnxiān.|This fish is fresh.
+美丽|měilì|beautiful (literary)||这是一个美丽的地方。|Zhè shì yí ge měilì de dìfang.|This is a beautiful place.
+好看|hǎokàn|good-looking||这件衣服真好看。|Zhè jiàn yīfu zhēn hǎokàn.|These clothes look really good.
+好听|hǎotīng|nice to listen to||你的名字很好听。|Nǐ de míngzi hěn hǎotīng.|Your name sounds nice.
+好玩|hǎowán|fun||这里有什么好玩的？|Zhèlǐ yǒu shénme hǎowán de?|What is there to do for fun here?
+无聊|wúliáo|boring, bored||这个电影很无聊。|Zhège diànyǐng hěn wúliáo.|This film is boring.
+着急|zháojí|anxious, in a hurry||别着急，还有时间。|Bié zháojí, hái yǒu shíjiān.|Don't rush, there's still time.
+认真|rènzhēn|conscientious, serious||他工作很认真。|Tā gōngzuò hěn rènzhēn.|He takes his work seriously.
+友好|yǒuhǎo|friendly||这里的人很友好。|Zhèlǐ de rén hěn yǒuhǎo.|The people here are friendly.
+热情|rèqíng|warm, enthusiastic||他们非常热情。|Tāmen fēicháng rèqíng.|They're very warm and welcoming.
+幸福|xìngfú|happiness, blessed||祝你们幸福！|Zhù nǐmen xìngfú!|Wishing you both happiness!
+困难|kùnnan|difficulty|个|有困难就告诉我。|Yǒu kùnnan jiù gàosu wǒ.|If you have any difficulty, tell me.
+严重|yánzhòng|serious, severe||问题不严重。|Wèntí bù yánzhòng.|The problem isn't serious.
+真正|zhēnzhèng|genuine||这才是真正的中国菜。|Zhè cái shì zhēnzhèng de Zhōngguó cài.|This is genuine Chinese food.
+直接|zhíjiē|direct, directly||你可以直接去前台。|Nǐ kěyǐ zhíjiē qù qiántái.|You can go directly to the front desk.
+共同|gòngtóng|shared, in common||我们有共同的朋友。|Wǒmen yǒu gòngtóng de péngyou.|We have a friend in common.
+一共|yígòng|altogether||一共多少钱？|Yígòng duōshao qián?|How much is it altogether?
+至少|zhìshǎo|at least||至少要两个小时。|Zhìshǎo yào liǎng ge xiǎoshí.|It takes at least two hours.
+最近|zuìjìn|recently||你最近好吗？|Nǐ zuìjìn hǎo ma?|How have you been recently?
+平时|píngshí|usually, normally||你平时做什么？|Nǐ píngshí zuò shénme?|What do you usually do?
+总是|zǒngshì|always||他总是很忙。|Tā zǒngshì hěn máng.|He's always busy.
+常常|chángcháng|frequently||我们常常一起吃饭。|Wǒmen chángcháng yìqǐ chīfàn.|We frequently eat together.
+同时|tóngshí|at the same time||他们同时到了。|Tāmen tóngshí dào le.|They arrived at the same time.
+当时|dāngshí|at that time||当时我不在。|Dāngshí wǒ bú zài.|I wasn't there at that time.
+将来|jiānglái|the future||将来你想做什么？|Jiānglái nǐ xiǎng zuò shénme?|What do you want to do in the future?
+过去|guòqù|the past||过去这里是一条河。|Guòqù zhèlǐ shì yì tiáo hé.|In the past there was a river here.
+永远|yǒngyuǎn|forever||我永远不会忘记。|Wǒ yǒngyuǎn bú huì wàngjì.|I will never forget it.
+才|cái|only then, not until||他十点才来。|Tā shí diǎn cái lái.|He didn't come until ten.
+却|què|yet, on the contrary||他很累，却睡不着。|Tā hěn lèi, què shuì bu zháo.|He's tired, yet he can't sleep.
+只有|zhǐyǒu|only if, there is only||店里只有我一个人。|Diàn lǐ zhǐyǒu wǒ yí ge rén.|I'm the only one in the shop.
+只要|zhǐyào|as long as||只要有票就可以进去。|Zhǐyào yǒu piào jiù kěyǐ jìnqu.|You can go in as long as you have a ticket.
+不但|búdàn|not only||他不但会说，而且会写。|Tā búdàn huì shuō, érqiě huì xiě.|He can not only speak it but also write it.
+不管|bùguǎn|no matter||不管多远，我都要去。|Bùguǎn duō yuǎn, wǒ dōu yào qù.|I'm going no matter how far it is.
+比如|bǐrú|for example||我喜欢运动，比如跑步。|Wǒ xǐhuan yùndòng, bǐrú pǎobù.|I like sport, for example running.
+另外|lìngwài|in addition, another||另外，我还要一瓶水。|Lìngwài, wǒ hái yào yì píng shuǐ.|I'd also like a bottle of water.
+根据|gēnjù|according to||根据天气，我们再决定。|Gēnjù tiānqì, wǒmen zài juédìng.|We'll decide according to the weather.
+通过|tōngguò|by means of, to pass (a test)||我通过了考试。|Wǒ tōngguò le kǎoshì.|I passed the exam.
+离|lí|away from (distance)||这里离市中心多远？|Zhèlǐ lí shì zhōngxīn duō yuǎn?|How far is it from the city centre?
+往|wǎng|towards||往前走就到了。|Wǎng qián zǒu jiù dào le.|Go forward and you're there.
+等于|děngyú|to equal||二加三等于五。|Èr jiā sān děngyú wǔ.|Two plus three equals five.
+包括|bāokuò|to include||价格包括早餐吗？|Jiàgé bāokuò zǎocān ma?|Does the price include breakfast?
+属于|shǔyú|to belong to||这个包属于谁？|Zhège bāo shǔyú shéi?|Who does this bag belong to?
+成为|chéngwéi|to become (a role)||我们成为了好朋友。|Wǒmen chéngwéi le hǎo péngyou.|We became good friends.
+像|xiàng|to resemble||你很像你妈妈。|Nǐ hěn xiàng nǐ māma.|You look a lot like your mum.
+好像|hǎoxiàng|to seem||好像要下雨了。|Hǎoxiàng yào xià yǔ le.|It seems like it's going to rain.
+看起来|kàn qǐlai|to look (seem)||看起来很好吃。|Kàn qǐlai hěn hǎochī.|It looks tasty.
+不错|búcuò|not bad, pretty good||你的发音不错。|Nǐ de fāyīn búcuò.|Your pronunciation is pretty good.
+不用|búyòng|no need||不用找钱了。|Búyòng zhǎo qián le.|Keep the change.
+不要|búyào|don't want, do not||我不要这个。|Wǒ búyào zhège.|I don't want this one.
+可惜|kěxī|what a pity||可惜我没时间去。|Kěxī wǒ méi shíjiān qù.|It's a pity I don't have time to go.
+没事|méi shì|it's nothing, no worries||没事，我自己来。|Méi shì, wǒ zìjǐ lái.|No worries, I'll do it myself.
+不客气|bú kèqi|you're welcome||不客气，有需要再找我。|Bú kèqi, yǒu xūyào zài zhǎo wǒ.|You're welcome. Come and find me if you need anything.
+请问|qǐngwèn|excuse me, may I ask||请问，这里有人吗？|Qǐngwèn, zhèlǐ yǒu rén ma?|Excuse me, is anyone sitting here?
+不好意思|bù hǎoyìsi|excuse me, a little embarrassed||不好意思，让一下。|Bù hǎoyìsi, ràng yíxià.|Excuse me, could I get past?
+加油|jiāyóu|come on! (cheering)||加油，你可以的！|Jiāyóu, nǐ kěyǐ de!|Come on, you can do it!
+干杯|gānbēi|cheers!||为我们的友谊干杯！|Wèi wǒmen de yǒuyì gānbēi!|Cheers to our friendship!
+晚安|wǎn'ān|good night||晚安，明天见。|Wǎn'ān, míngtiān jiàn.|Good night, see you tomorrow.
+辛苦|xīnkǔ|hard work, toilsome||您辛苦了！|Nín xīnkǔ le!|Thank you for your hard work!
+恭喜|gōngxǐ|congratulations||恭喜你找到新工作！|Gōngxǐ nǐ zhǎodào xīn gōngzuò!|Congratulations on your new job!
+中心|zhōngxīn|centre|个|我们住在市中心。|Wǒmen zhù zài shì zhōngxīn.|We're staying in the city centre.
+能力|nénglì|ability|种|他的工作能力很强。|Tā de gōngzuò nénglì hěn qiáng.|He is very capable at work.
+水平|shuǐpíng|level, standard||你的中文水平很高。|Nǐ de Zhōngwén shuǐpíng hěn gāo.|Your level of Chinese is high.
+规定|guīdìng|rule, regulation|条|这是酒店的规定。|Zhè shì jiǔdiàn de guīdìng.|This is a hotel rule.
+安排|ānpái|to arrange||明天怎么安排？|Míngtiān zěnme ānpái?|What's the arrangement for tomorrow?
+成绩|chéngjì|marks, results at school||他的成绩很好。|Tā de chéngjì hěn hǎo.|His marks are good.
+态度|tàidu|attitude|种|服务员的态度很好。|Fúwùyuán de tàidu hěn hǎo.|The waiter's attitude is good.
+压力|yālì|pressure, stress||最近工作压力很大。|Zuìjìn gōngzuò yālì hěn dà.|Work has been stressful recently.
+速度|sùdù|speed||高铁的速度很快。|Gāotiě de sùdù hěn kuài.|High-speed trains go very fast.
+左右|zuǒyòu|or so (after a number)||三点左右见吧。|Sān diǎn zuǒyòu jiàn ba.|Let's meet at around three.
+适合|shìhé|to suit (someone)||这个颜色很适合你。|Zhège yánsè hěn shìhé nǐ.|This colour suits you.
+值得|zhíde|to be worth doing||长城值得去看看。|Chángchéng zhíde qù kànkan.|The Great Wall is worth seeing.
+随便|suíbiàn|as you please, casual||随便坐。|Suíbiàn zuò.|Sit wherever you like.
+尽量|jǐnliàng|as much as possible||请尽量早点儿来。|Qǐng jǐnliàng zǎo diǎnr lái.|Please come as early as possible.
+到底|dàodǐ|on earth, after all||你到底想吃什么？|Nǐ dàodǐ xiǎng chī shénme?|What on earth do you want to eat?
+反正|fǎnzhèng|anyway||反正我有时间。|Fǎnzhèng wǒ yǒu shíjiān.|I have time anyway.
+放心|fàngxīn|to rest easy||放心，没问题。|Fàngxīn, méi wèntí.|Rest easy, there's no problem.
+愿意|yuànyì|to be willing||你愿意帮我吗？|Nǐ yuànyì bāng wǒ ma?|Are you willing to help me?
+技术|jìshù|skill, technique|种|他开车的技术很好。|Tā kāichē de jìshù hěn hǎo.|He's a skilled driver.

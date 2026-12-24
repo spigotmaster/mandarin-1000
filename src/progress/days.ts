@@ -24,7 +24,7 @@ export function streak(days: string[], today: string): number {
   return n;
 }
 
-const REVIEW_ONLY_DAYS = 4;
+export const REVIEW_ONLY_DAYS = 4;
 export const MAX_PACE = 20;
 
 export interface Trip { daysLeft: number; pace: number; tooFast: boolean; plane: number; landed: boolean }

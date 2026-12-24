@@ -1,7 +1,7 @@
 :root {
   --bg: #e6f1f7; --card: #fbfdfe; --ink: #10273b; --muted: #4b6377; --rule: #bdd3e0; --shade: #d5e5ee;
   --go: #0b5fb0; --go-edge: #07437d; --on: #fff;
-  --transport: #007f86; --food: #cf3a22;
+  --transport: #007f86; --food: #cf3a22; --directions: #7446b8; --health: #b8246f; --shopping: #5f7300; --hotel: #3f56c4; --core: #41637a;
   --ok: #17733f; --ok-bg: #d8f0de; --no: #96500a; --no-bg: #fbe8c8;
   --t1: #b8302a; --t2: #9a5b00; --t3: #1a7340; --t4: #2b55c4; --t5: #4b6377;
   --line: var(--go);
@@ -12,7 +12,7 @@
   :root {
     --bg: #0d1c2b; --card: #15293c; --ink: #e8f2f9; --muted: #a3bacb; --rule: #35506a; --shade: #21394f;
     --go: #4aa3f0; --go-edge: #2372b8; --on: #06182a;
-    --transport: #2fb9bf; --food: #ff7b62;
+    --transport: #2fb9bf; --food: #ff7b62; --directions: #b592f0; --health: #f277b0; --shopping: #b3c94a; --hotel: #8fa2ff; --core: #8fb3cc;
     --ok: #7ddc9f; --ok-bg: #143a28; --no: #f5bd6b; --no-bg: #43300f;
     --t1: #ff8f87; --t2: #f2b45a; --t3: #7ddc9f; --t4: #93b4ff; --t5: #a3bacb;
   }
@@ -31,6 +31,11 @@ button { cursor: pointer; touch-action: manipulation; }
 .muted { color: var(--muted); }
 .line-transport { --line: var(--transport); }
 .line-food { --line: var(--food); }
+.line-directions { --line: var(--directions); }
+.line-health { --line: var(--health); }
+.line-shopping { --line: var(--shopping); }
+.line-hotel { --line: var(--hotel); }
+.line-core { --line: var(--core); }
 
 .screen { max-width: 32rem; margin: 0 auto; min-height: 100dvh; display: flex; flex-direction: column; gap: 1rem;
   padding: calc(env(safe-area-inset-top) + 1.1rem) 1.15rem calc(env(safe-area-inset-bottom) + 6.2rem); }
@@ -46,7 +51,7 @@ button { cursor: pointer; touch-action: manipulation; }
 .btn:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 0 0 var(--go-edge); }
 .btn.big { font-size: 1.25rem; min-height: 62px; width: 100%; }
 .btn.quiet { background: var(--card); color: var(--ink); box-shadow: 0 4px 0 var(--rule), inset 0 0 0 2px var(--rule); }
-.btn.quiet.line-transport, .btn.quiet.line-food { box-shadow: 0 4px 0 var(--line), inset 0 0 0 2px var(--line); }
+.btn.quiet[class*='line-'] { box-shadow: 0 4px 0 var(--line), inset 0 0 0 2px var(--line); }
 .btn.quiet:active:not(:disabled) { box-shadow: 0 0 0 var(--rule), inset 0 0 0 2px var(--rule); }
 .btn:disabled { opacity: .45; cursor: default; }
 .link { border: 0; background: none; color: var(--go); font-weight: 650; text-decoration: underline; text-underline-offset: 3px; min-height: 44px; padding: .3rem 0; justify-self: start; text-align: left; }
@@ -80,6 +85,16 @@ button { cursor: pointer; touch-action: manipulation; }
 .pack .btn { margin-top: .3rem; }
 .bar { height: 14px; border-radius: 7px; background: var(--shade); overflow: hidden; flex: 1; }
 .bar i { display: block; height: 100%; border-radius: 7px; background: var(--line); transition: width .6s cubic-bezier(.3, 1.1, .5, 1); }
+.set-list { display: grid; }
+.set-list li { display: grid; gap: .35rem; padding: .8rem 0; border-bottom: 2px solid var(--shade); }
+.set-list .links { display: flex; justify-content: space-between; gap: 1rem; }
+.check-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .55rem; }
+.check-grid button { min-height: 76px; border: 2px solid var(--rule); border-radius: 12px; background: var(--card); padding: .4rem .3rem; display: grid; align-content: center; justify-items: center; }
+.check-grid .zh { font-size: 1.45rem; line-height: 1.25; }
+.check-grid small { font-size: .82rem; line-height: 1.2; }
+.check-grid [aria-pressed='true'] { border-color: var(--no); background: var(--no-bg); }
+.postcard { display: grid; gap: .8rem; }
+.postcard canvas { width: 100%; max-width: 17rem; margin: 0 auto; border-radius: 6px; box-shadow: 0 0 0 6px var(--card); transform: rotate(-1.5deg); }
 .later-list li { display: flex; justify-content: space-between; gap: 1rem; padding: .5rem 0; border-bottom: 2px solid var(--shade); }
 
 .search, .field input, .field select, .type-in { width: 100%; min-height: 52px; border: 2px solid var(--rule); border-radius: 12px; background: var(--card); padding: .6rem .85rem; font-size: 1.05rem; appearance: none; }

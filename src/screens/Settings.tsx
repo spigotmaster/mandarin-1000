@@ -76,8 +76,8 @@ export function SettingsScreen({ data, justSaved }: { data: AppData; justSaved: 
       </section>
       <section>
         <h2>About the words</h2>
-        <p>The Chinese was drafted with AI and checked against a dictionary by script. A fluent speaker hasn't reviewed it yet.</p>
-        <p className="muted">Dictionary data from <a href="https://cc-cedict.org/">CC-CEDICT</a>, used under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Review timing by ts-fsrs.</p>
+        <p>The Chinese was drafted with AI and checked against a dictionary by script. A fluent speaker hasn't reviewed it yet. If something looks wrong, open the word and tap Report a mistake.</p>
+        <p className="muted">Everyday words chosen using <a href="https://github.com/rspeer/wordfreq">wordfreq</a>, which includes SUBTLEX-CH by Cai and Brysbaert. Dictionary data from <a href="https://cc-cedict.org/">CC-CEDICT</a>, used under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Review timing by ts-fsrs.</p>
       </section>
     </>
   );

@@ -54,7 +54,7 @@
   ],
   "reply": {
    "zh": "在二楼，坐电梯上去。",
-   "en": "It's on the second floor. Take the lift up."
+   "en": "It's on level 2. Take the lift up."
   }
  },
  {
@@ -557,6 +557,990 @@
   "reply": {
    "zh": "有一点儿，可以少放一些。",
    "en": "A little. We can put in less."
+  }
+ },
+ {
+  "id": 3001,
+  "pack": "directions",
+  "situation": "Ask the way to {e}.",
+  "patternZh": "{w}怎么走？",
+  "patternPinyin": "{p} zěnme zǒu?",
+  "fills": [
+   {
+    "wordId": 3030,
+    "en": "the museum"
+   },
+   {
+    "wordId": 3031,
+    "en": "the park"
+   },
+   {
+    "wordId": 3033,
+    "en": "the temple"
+   },
+   {
+    "wordId": 3032,
+    "en": "the square"
+   },
+   {
+    "wordId": 3045,
+    "en": "the Great Wall"
+   }
+  ],
+  "reply": {
+   "zh": "前面路口左转就到了。",
+   "en": "Turn left at the next intersection and you're there."
+  }
+ },
+ {
+  "id": 3002,
+  "pack": "directions",
+  "situation": "Ask if there is {e} nearby.",
+  "patternZh": "附近有{w}吗？",
+  "patternPinyin": "Fùjìn yǒu {p} ma?",
+  "fills": [
+   {
+    "wordId": 3031,
+    "en": "a park"
+   },
+   {
+    "wordId": 3030,
+    "en": "a museum"
+   },
+   {
+    "wordId": 3036,
+    "en": "a tourist sight"
+   },
+   {
+    "wordId": 3027,
+    "en": "a lift"
+   }
+  ],
+  "reply": {
+   "zh": "有，就在马路对面。",
+   "en": "Yes, just across the road."
+  }
+ },
+ {
+  "id": 3003,
+  "pack": "directions",
+  "situation": "Ask which side {e} is on.",
+  "patternZh": "{w}在哪一边？",
+  "patternPinyin": "{p} zài nǎ yì biān?",
+  "fills": [
+   {
+    "wordId": 3016,
+    "en": "the bridge"
+   },
+   {
+    "wordId": 3047,
+    "en": "the river"
+   },
+   {
+    "wordId": 3048,
+    "en": "the lake"
+   },
+   {
+    "wordId": 3034,
+    "en": "the city wall"
+   }
+  ],
+  "reply": {
+   "zh": "在右边，很容易找到。",
+   "en": "On the right. It's easy to find."
+  }
+ },
+ {
+  "id": 3004,
+  "pack": "directions",
+  "situation": "Ask if you should {e} here.",
+  "patternZh": "要在这里{w}吗？",
+  "patternPinyin": "Yào zài zhèlǐ {p} ma?",
+  "fills": [
+   {
+    "wordId": 3012,
+    "en": "turn left"
+   },
+   {
+    "wordId": 3013,
+    "en": "turn right"
+   }
+  ],
+  "reply": {
+   "zh": "不是，再往前走一点。",
+   "en": "No, go on a little further."
+  }
+ },
+ {
+  "id": 3005,
+  "pack": "directions",
+  "situation": "Say you'd like to buy two {e}.",
+  "patternZh": "我想买两张{w}。",
+  "patternPinyin": "Wǒ xiǎng mǎi liǎng zhāng {p}.",
+  "fills": [
+   {
+    "wordId": 3037,
+    "en": "entry tickets"
+   },
+   {
+    "wordId": 3038,
+    "en": "student tickets"
+   },
+   {
+    "wordId": 3017,
+    "en": "maps"
+   }
+  ],
+  "reply": {
+   "zh": "一共一百二十块。",
+   "en": "That's 120 yuan altogether."
+  }
+ },
+ {
+  "id": 3006,
+  "pack": "directions",
+  "situation": "Ask if you can {e} here.",
+  "patternZh": "这里可以{w}吗？",
+  "patternPinyin": "Zhèlǐ kěyǐ {p} ma?",
+  "fills": [
+   {
+    "wordId": 3042,
+    "en": "take photos"
+   }
+  ],
+  "reply": {
+   "zh": "可以，但是请不要用闪光灯。",
+   "en": "Yes, but please don't use a flash."
+  }
+ },
+ {
+  "id": 3007,
+  "pack": "directions",
+  "situation": "Say you're {e} and ask for help.",
+  "patternZh": "我{w}了，你可以帮我吗？",
+  "patternPinyin": "Wǒ {p} le, nǐ kěyǐ bāng wǒ ma?",
+  "fills": [
+   {
+    "wordId": 3020,
+    "en": "lost"
+   }
+  ],
+  "reply": {
+   "zh": "你想去哪里？我看看地图。",
+   "en": "Where do you want to go? Let me look at the map."
+  }
+ },
+ {
+  "id": 3008,
+  "pack": "directions",
+  "situation": "Ask what time {e} closes.",
+  "patternZh": "{w}几点关门？",
+  "patternPinyin": "{p} jǐ diǎn guānmén?",
+  "fills": [
+   {
+    "wordId": 3030,
+    "en": "the museum"
+   },
+   {
+    "wordId": 3031,
+    "en": "the park"
+   },
+   {
+    "wordId": 3033,
+    "en": "the temple"
+   }
+  ],
+  "reply": {
+   "zh": "下午五点，四点半停止入场。",
+   "en": "Five pm. Last entry is at half past four."
+  }
+ },
+ {
+  "id": 3009,
+  "pack": "directions",
+  "situation": "Ask how long it takes to go there from here {e}.",
+  "patternZh": "从这里{w}去要多久？",
+  "patternPinyin": "Cóng zhèlǐ {p} qù yào duōjiǔ?",
+  "fills": [
+   {
+    "wordId": 3050,
+    "en": "on foot"
+   }
+  ],
+  "reply": {
+   "zh": "大概一刻钟，不太远。",
+   "en": "About a quarter of an hour. It's not too far."
+  }
+ },
+ {
+  "id": 3010,
+  "pack": "directions",
+  "situation": "Ask if there is {e} who speaks English.",
+  "patternZh": "有没有会说英语的{w}？",
+  "patternPinyin": "Yǒu méiyǒu huì shuō Yīngyǔ de {p}?",
+  "fills": [
+   {
+    "wordId": 3039,
+    "en": "a tour guide"
+   }
+  ],
+  "reply": {
+   "zh": "有，每天上午十点出发。",
+   "en": "Yes, they set off at ten every morning."
+  }
+ },
+ {
+  "id": 4001,
+  "pack": "health",
+  "situation": "Ask where the nearest {e} is.",
+  "patternZh": "最近的{w}在哪儿？",
+  "patternPinyin": "Zuìjìn de {p} zài nǎr?",
+  "fills": [
+   {
+    "wordId": 4001,
+    "en": "hospital"
+   },
+   {
+    "wordId": 4004,
+    "en": "pharmacy"
+   },
+   {
+    "wordId": 4035,
+    "en": "police station"
+   }
+  ],
+  "reply": {
+   "zh": "就在下一个路口。",
+   "en": "Just at the next intersection."
+  }
+ },
+ {
+  "id": 4002,
+  "pack": "health",
+  "situation": "Tell a doctor you {e}.",
+  "patternZh": "我{w}了。",
+  "patternPinyin": "Wǒ {p} le.",
+  "fills": [
+   {
+    "wordId": 4012,
+    "en": "have a cold"
+   },
+   {
+    "wordId": 4013,
+    "en": "have a fever"
+   },
+   {
+    "wordId": 4006,
+    "en": "are ill"
+   },
+   {
+    "wordId": 4021,
+    "en": "are injured"
+   }
+  ],
+  "reply": {
+   "zh": "这样多长时间了？",
+   "en": "How long has it been like this?"
+  }
+ },
+ {
+  "id": 4003,
+  "pack": "health",
+  "situation": "Say you {e}.",
+  "patternZh": "我有点儿{w}。",
+  "patternPinyin": "Wǒ yǒudiǎnr {p}.",
+  "fills": [
+   {
+    "wordId": 4009,
+    "en": "have a bit of a headache"
+   },
+   {
+    "wordId": 4019,
+    "en": "feel a bit dizzy"
+   },
+   {
+    "wordId": 4020,
+    "en": "feel a bit sick"
+   },
+   {
+    "wordId": 4007,
+    "en": "feel a bit unwell"
+   }
+  ],
+  "reply": {
+   "zh": "坐下休息一会儿吧。",
+   "en": "Sit down and rest for a while."
+  }
+ },
+ {
+  "id": 4004,
+  "pack": "health",
+  "situation": "Ask a pharmacist if they have {e}.",
+  "patternZh": "你们有{w}吗？",
+  "patternPinyin": "Nǐmen yǒu {p} ma?",
+  "fills": [
+   {
+    "wordId": 4029,
+    "en": "painkillers"
+   },
+   {
+    "wordId": 4030,
+    "en": "plasters"
+   },
+   {
+    "wordId": 4031,
+    "en": "face masks"
+   }
+  ],
+  "reply": {
+   "zh": "有，你对什么药过敏吗？",
+   "en": "Yes. Are you allergic to any medicine?"
+  }
+ },
+ {
+  "id": 4005,
+  "pack": "health",
+  "situation": "Say your {e} really hurts.",
+  "patternZh": "我的{w}很疼。",
+  "patternPinyin": "Wǒ de {p} hěn téng.",
+  "fills": [
+   {
+    "wordId": 4015,
+    "en": "throat"
+   },
+   {
+    "wordId": 4016,
+    "en": "tooth"
+   },
+   {
+    "wordId": 4018,
+    "en": "foot"
+   },
+   {
+    "wordId": 4017,
+    "en": "eye"
+   }
+  ],
+  "reply": {
+   "zh": "我给你检查一下。",
+   "en": "Let me examine you."
+  }
+ },
+ {
+  "id": 4006,
+  "pack": "health",
+  "situation": "Ask someone to call {e} for you.",
+  "patternZh": "请帮我叫{w}。",
+  "patternPinyin": "Qǐng bāng wǒ jiào {p}.",
+  "fills": [
+   {
+    "wordId": 4028,
+    "en": "an ambulance"
+   },
+   {
+    "wordId": 4002,
+    "en": "a doctor"
+   },
+   {
+    "wordId": 4033,
+    "en": "the police"
+   }
+  ],
+  "reply": {
+   "zh": "好，他们马上就来。",
+   "en": "OK, they're on their way."
+  }
+ },
+ {
+  "id": 4007,
+  "pack": "health",
+  "situation": "Say your {e} has been stolen.",
+  "patternZh": "我的{w}被偷了。",
+  "patternPinyin": "Wǒ de {p} bèi tōu le.",
+  "fills": [
+   {
+    "wordId": 4042,
+    "en": "wallet"
+   },
+   {
+    "wordId": 5043,
+    "en": "phone"
+   },
+   {
+    "wordId": 1019,
+    "en": "passport"
+   }
+  ],
+  "reply": {
+   "zh": "是什么时候发生的？",
+   "en": "When did it happen?"
+  }
+ },
+ {
+  "id": 4008,
+  "pack": "health",
+  "situation": "Say sorry, you {e}.",
+  "patternZh": "对不起，我{w}。",
+  "patternPinyin": "Duìbuqǐ, wǒ {p}.",
+  "fills": [
+   {
+    "wordId": 4048,
+    "en": "don't understand"
+   }
+  ],
+  "reply": {
+   "zh": "没关系，我说慢一点。",
+   "en": "No problem, I'll speak more slowly."
+  }
+ },
+ {
+  "id": 4009,
+  "pack": "health",
+  "situation": "Ask someone to {e}.",
+  "patternZh": "请你{w}。",
+  "patternPinyin": "Qǐng nǐ {p}.",
+  "fills": [
+   {
+    "wordId": 4049,
+    "en": "say it again"
+   },
+   {
+    "wordId": 4037,
+    "en": "help out"
+   }
+  ],
+  "reply": {
+   "zh": "好的，没问题。",
+   "en": "Sure, no problem."
+  }
+ },
+ {
+  "id": 4010,
+  "pack": "health",
+  "situation": "Ask if you need {e}.",
+  "patternZh": "我需要{w}吗？",
+  "patternPinyin": "Wǒ xūyào {p} ma?",
+  "fills": [
+   {
+    "wordId": 4026,
+    "en": "an injection"
+   },
+   {
+    "wordId": 4025,
+    "en": "to register"
+   },
+   {
+    "wordId": 4034,
+    "en": "to call the police"
+   }
+  ],
+  "reply": {
+   "zh": "不用，别担心。",
+   "en": "No need, don't worry."
+  }
+ },
+ {
+  "id": 5001,
+  "pack": "shopping",
+  "situation": "Ask how much {e} costs.",
+  "patternZh": "{w}多少钱？",
+  "patternPinyin": "{p} duōshao qián?",
+  "fills": [
+   {
+    "wordId": 5047,
+    "en": "a SIM card"
+   },
+   {
+    "wordId": 5045,
+    "en": "a charger"
+   },
+   {
+    "wordId": 5041,
+    "en": "the tea"
+   },
+   {
+    "wordId": 5027,
+    "en": "the hat"
+   }
+  ],
+  "reply": {
+   "zh": "原来两百，现在打八折。",
+   "en": "It was 200. Now it's 20% off."
+  }
+ },
+ {
+  "id": 5002,
+  "pack": "shopping",
+  "situation": "Ask if you can pay with {e}.",
+  "patternZh": "我可以用{w}付吗？",
+  "patternPinyin": "Wǒ kěyǐ yòng {p} fù ma?",
+  "fills": [
+   {
+    "wordId": 5010,
+    "en": "WeChat"
+   },
+   {
+    "wordId": 5011,
+    "en": "Alipay"
+   },
+   {
+    "wordId": 5006,
+    "en": "cash"
+   },
+   {
+    "wordId": 5008,
+    "en": "a credit card"
+   }
+  ],
+  "reply": {
+   "zh": "可以，请扫这个二维码。",
+   "en": "Yes, please scan this QR code."
+  }
+ },
+ {
+  "id": 5003,
+  "pack": "shopping",
+  "situation": "Ask if they have a {e} one.",
+  "patternZh": "有没有{w}的？",
+  "patternPinyin": "Yǒu méiyǒu {p} de?",
+  "fills": [
+   {
+    "wordId": 5030,
+    "en": "large"
+   },
+   {
+    "wordId": 5031,
+    "en": "small"
+   },
+   {
+    "wordId": 5034,
+    "en": "red"
+   },
+   {
+    "wordId": 5035,
+    "en": "black"
+   },
+   {
+    "wordId": 5036,
+    "en": "white"
+   },
+   {
+    "wordId": 5037,
+    "en": "blue"
+   }
+  ],
+  "reply": {
+   "zh": "这个颜色只剩一件了。",
+   "en": "There's only one left in this colour."
+  }
+ },
+ {
+  "id": 5004,
+  "pack": "shopping",
+  "situation": "Say you'd like to try on this {e}.",
+  "patternZh": "我想试一下这个{w}。",
+  "patternPinyin": "Wǒ xiǎng shì yíxià zhège {p}.",
+  "fills": [
+   {
+    "wordId": 5026,
+    "en": "jacket"
+   },
+   {
+    "wordId": 5027,
+    "en": "hat"
+   }
+  ],
+  "reply": {
+   "zh": "没问题，试衣间在那边。",
+   "en": "No problem. The fitting room is over there."
+  }
+ },
+ {
+  "id": 5005,
+  "pack": "shopping",
+  "situation": "Politely ask where {e} is.",
+  "patternZh": "请问，{w}在哪儿？",
+  "patternPinyin": "Qǐngwèn, {p} zài nǎr?",
+  "fills": [
+   {
+    "wordId": 5016,
+    "en": "the checkout"
+   },
+   {
+    "wordId": 5029,
+    "en": "the fitting room"
+   },
+   {
+    "wordId": 5017,
+    "en": "the supermarket"
+   },
+   {
+    "wordId": 5050,
+    "en": "the ATM"
+   }
+  ],
+  "reply": {
+   "zh": "在三楼，电梯旁边。",
+   "en": "On level 3, next to the lift."
+  }
+ },
+ {
+  "id": 5006,
+  "pack": "shopping",
+  "situation": "Ask if they can make it a bit {e}.",
+  "patternZh": "可以{w}一点吗？",
+  "patternPinyin": "Kěyǐ {p} yìdiǎn ma?",
+  "fills": [
+   {
+    "wordId": 5002,
+    "en": "cheaper"
+   }
+  ],
+  "reply": {
+   "zh": "已经是最低价了。",
+   "en": "That's already the lowest price."
+  }
+ },
+ {
+  "id": 5007,
+  "pack": "shopping",
+  "situation": "Ask if you can {e} this.",
+  "patternZh": "这个可以{w}吗？",
+  "patternPinyin": "Zhège kěyǐ {p} ma?",
+  "fills": [
+   {
+    "wordId": 5042,
+    "en": "return"
+   },
+   {
+    "wordId": 5004,
+    "en": "get a discount on"
+   }
+  ],
+  "reply": {
+   "zh": "可以，有发票吗？",
+   "en": "Yes. Do you have the receipt?"
+  }
+ },
+ {
+  "id": 5008,
+  "pack": "shopping",
+  "situation": "Ask where you can {e}.",
+  "patternZh": "哪里可以{w}？",
+  "patternPinyin": "Nǎlǐ kěyǐ {p}?",
+  "fills": [
+   {
+    "wordId": 5044,
+    "en": "charge your phone"
+   },
+   {
+    "wordId": 5049,
+    "en": "change money"
+   },
+   {
+    "wordId": 5014,
+    "en": "pay"
+   }
+  ],
+  "reply": {
+   "zh": "那边的柜台可以。",
+   "en": "You can at the counter over there."
+  }
+ },
+ {
+  "id": 5009,
+  "pack": "shopping",
+  "situation": "Ask for {e}.",
+  "patternZh": "请给我一个{w}。",
+  "patternPinyin": "Qǐng gěi wǒ yí ge {p}.",
+  "fills": [
+   {
+    "wordId": 5022,
+    "en": "a bag"
+   },
+   {
+    "wordId": 5046,
+    "en": "a power bank"
+   },
+   {
+    "wordId": 5045,
+    "en": "a charger"
+   }
+  ],
+  "reply": {
+   "zh": "要大的还是小的？",
+   "en": "A big one or a small one?"
+  }
+ },
+ {
+  "id": 5010,
+  "pack": "shopping",
+  "situation": "Say you'd like to buy some {e} for a friend.",
+  "patternZh": "我想买一些{w}送朋友。",
+  "patternPinyin": "Wǒ xiǎng mǎi yìxiē {p} sòng péngyou.",
+  "fills": [
+   {
+    "wordId": 5039,
+    "en": "gifts"
+   },
+   {
+    "wordId": 5040,
+    "en": "local specialities"
+   },
+   {
+    "wordId": 5041,
+    "en": "tea"
+   }
+  ],
+  "reply": {
+   "zh": "这种最受欢迎。",
+   "en": "This kind is the most popular."
+  }
+ },
+ {
+  "id": 6001,
+  "pack": "hotel",
+  "situation": "Ask for {e}.",
+  "patternZh": "我要一个{w}。",
+  "patternPinyin": "Wǒ yào yí ge {p}.",
+  "fills": [
+   {
+    "wordId": 6011,
+    "en": "a single room"
+   },
+   {
+    "wordId": 6012,
+    "en": "a twin or double room"
+   },
+   {
+    "wordId": 6013,
+    "en": "a room with a double bed"
+   }
+  ],
+  "reply": {
+   "zh": "请问住几个晚上？",
+   "en": "How many nights are you staying?"
+  }
+ },
+ {
+  "id": 6002,
+  "pack": "hotel",
+  "situation": "Ask if they have {e} tonight.",
+  "patternZh": "今天晚上有{w}吗？",
+  "patternPinyin": "Jīntiān wǎnshang yǒu {p} ma?",
+  "fills": [
+   {
+    "wordId": 6014,
+    "en": "a vacancy"
+   },
+   {
+    "wordId": 6011,
+    "en": "a single room"
+   },
+   {
+    "wordId": 6012,
+    "en": "a twin or double room"
+   }
+  ],
+  "reply": {
+   "zh": "不好意思，都住满了。",
+   "en": "I'm sorry, we're full."
+  }
+ },
+ {
+  "id": 6003,
+  "pack": "hotel",
+  "situation": "Ask what time {e} is.",
+  "patternZh": "几点{w}？",
+  "patternPinyin": "Jǐ diǎn {p}?",
+  "fills": [
+   {
+    "wordId": 6005,
+    "en": "check-in"
+   },
+   {
+    "wordId": 6006,
+    "en": "check-out"
+   }
+  ],
+  "reply": {
+   "zh": "中午十二点以前。",
+   "en": "Before twelve noon."
+  }
+ },
+ {
+  "id": 6004,
+  "pack": "hotel",
+  "situation": "Ask for the {e} password.",
+  "patternZh": "{w}的密码是多少？",
+  "patternPinyin": "{p} de mìmǎ shì duōshao?",
+  "fills": [
+   {
+    "wordId": 6019,
+    "en": "wifi"
+   },
+   {
+    "wordId": 6050,
+    "en": "safe"
+   }
+  ],
+  "reply": {
+   "zh": "在房卡的后面。",
+   "en": "It's on the back of the key card."
+  }
+ },
+ {
+  "id": 6005,
+  "pack": "hotel",
+  "situation": "Tell the front desk there is no {e} in your room.",
+  "patternZh": "房间里没有{w}。",
+  "patternPinyin": "Fángjiān lǐ méiyǒu {p}.",
+  "fills": [
+   {
+    "wordId": 6023,
+    "en": "towel"
+   },
+   {
+    "wordId": 6024,
+    "en": "toothbrush"
+   },
+   {
+    "wordId": 6029,
+    "en": "toilet paper"
+   },
+   {
+    "wordId": 6027,
+    "en": "shampoo"
+   },
+   {
+    "wordId": 6040,
+    "en": "slippers"
+   }
+  ],
+  "reply": {
+   "zh": "我们马上给您送上去。",
+   "en": "We'll bring some up right away."
+  }
+ },
+ {
+  "id": 6006,
+  "pack": "hotel",
+  "situation": "Say the {e} in your room is broken.",
+  "patternZh": "房间的{w}坏了。",
+  "patternPinyin": "Fángjiān de {p} huài le.",
+  "fills": [
+   {
+    "wordId": 6017,
+    "en": "air conditioning"
+   },
+   {
+    "wordId": 6035,
+    "en": "light"
+   },
+   {
+    "wordId": 6038,
+    "en": "TV"
+   },
+   {
+    "wordId": 6028,
+    "en": "hairdryer"
+   },
+   {
+    "wordId": 6039,
+    "en": "fridge"
+   }
+  ],
+  "reply": {
+   "zh": "我叫人去修一下。",
+   "en": "I'll send someone to fix it."
+  }
+ },
+ {
+  "id": 6007,
+  "pack": "hotel",
+  "situation": "Ask if you can {e}.",
+  "patternZh": "我可以{w}吗？",
+  "patternPinyin": "Wǒ kěyǐ {p} ma?",
+  "fills": [
+   {
+    "wordId": 6016,
+    "en": "stay longer"
+   },
+   {
+    "wordId": 6015,
+    "en": "leave your luggage in storage"
+   },
+   {
+    "wordId": 6005,
+    "en": "check in now"
+   }
+  ],
+  "reply": {
+   "zh": "请稍等，我查一下。",
+   "en": "One moment, I'll check."
+  }
+ },
+ {
+  "id": 6008,
+  "pack": "hotel",
+  "situation": "Ask to change to a {e} room.",
+  "patternZh": "可以换一个{w}的房间吗？",
+  "patternPinyin": "Kěyǐ huàn yí ge {p} de fángjiān ma?",
+  "fills": [
+   {
+    "wordId": 6047,
+    "en": "quiet"
+   },
+   {
+    "wordId": 6042,
+    "en": "clean"
+   }
+  ],
+  "reply": {
+   "zh": "可以，请先把房卡给我。",
+   "en": "Yes, please give me your key card first."
+  }
+ },
+ {
+  "id": 6009,
+  "pack": "hotel",
+  "situation": "Complain that your room is too {e}.",
+  "patternZh": "我的房间太{w}了。",
+  "patternPinyin": "Wǒ de fángjiān tài {p} le.",
+  "fills": [
+   {
+    "wordId": 6046,
+    "en": "noisy"
+   },
+   {
+    "wordId": 6043,
+    "en": "dirty"
+   }
+  ],
+  "reply": {
+   "zh": "真对不起，我们马上处理。",
+   "en": "I'm so sorry, we'll sort it out right away."
+  }
+ },
+ {
+  "id": 6010,
+  "pack": "hotel",
+  "situation": "Ask for an extra {e}.",
+  "patternZh": "可以多给我一个{w}吗？",
+  "patternPinyin": "Kěyǐ duō gěi wǒ yí ge {p} ma?",
+  "fills": [
+   {
+    "wordId": 6031,
+    "en": "pillow"
+   },
+   {
+    "wordId": 6037,
+    "en": "travel adapter"
+   }
+  ],
+  "reply": {
+   "zh": "当然可以，您住哪个房间？",
+   "en": "Of course. Which room are you in?"
   }
  }
 ]

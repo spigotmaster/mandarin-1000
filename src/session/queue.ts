@@ -1,5 +1,5 @@
 import type { CardRow, Skill } from '../db/db';
-import { questions, toneParts, wordById, words, type PackId, type Question, type Word } from '../content';
+import { isTravel, questions, similar, toneParts, wordById, words, type PackId, type Question, type Word } from '../content';
 
 export type Item =
   | { kind: 'intro'; word: Word }
@@ -8,7 +8,7 @@ export type Item =
 /** The same skill is asked in different ways as a word becomes familiar. */
 export type Form = 'meaning' | 'tone' | 'gap' | 'type';
 
-export const MAX_REVIEWS = 40;
+export const MAX_REVIEWS = 25;
 const NEW_PER_SESSION = 5;
 const PAUSE_NEW_AT = 100;
 
@@ -25,7 +25,7 @@ export function shuffle<T>(a: T[], rand: Rand = Math.random): T[] {
 export function pickForm(skill: Skill, settled: boolean, word: Word, canHear: boolean, rand: Rand = Math.random): { skill: Skill; form: Form } {
   if (skill === 'recall') return { skill, form: 'type' };
   const variant = settled && rand() < 0.4;
-  if (skill === 'listen') return { skill, form: variant && canHear && toneParts(word) ? 'tone' : 'meaning' };
+  if (skill === 'listen') return { skill, form: variant && canHear && toneParts(word)?.some((t) => t.tone !== 5) ? 'tone' : 'meaning' };
   return { skill, form: variant ? 'gap' : 'meaning' };
 }
 
@@ -34,12 +34,12 @@ export interface Plan { reviews: CardRow[]; fresh: Word[]; waiting: number }
 export function plan(o: { cards: CardRow[]; now: Date; today: string; perDay: number; pack?: PackId; extra?: boolean }): Plan {
   const due = o.cards
     .filter((c) => c.due <= o.now.getTime() && wordById.has(c.wordId) && (!o.pack || wordById.get(c.wordId)!.pack === o.pack))
-    .sort((a, b) => a.due - b.due);
+    // Travel words come first, so a trip is never held up by everyday words.
+    .sort((a, b) => Number(isTravel(wordById.get(b.wordId)!)) - Number(isTravel(wordById.get(a.wordId)!)) || a.due - b.due);
   const started = new Set(o.cards.map((c) => c.wordId));
   const today = new Set(o.cards.filter((c) => c.addedOn === o.today && !c.known).map((c) => c.wordId)).size;
   const room = due.length > PAUSE_NEW_AT ? 0 : o.extra ? NEW_PER_SESSION : Math.max(0, Math.min(NEW_PER_SESSION, o.perDay - today));
   const unseen = words.filter((w) => !started.has(w.id) && (!o.pack || w.pack === o.pack));
-  // Without a chosen pack, finish the one already under way before opening the next.
   return { reviews: due.slice(0, MAX_REVIEWS), fresh: unseen.slice(0, room), waiting: due.length };
 }
 
@@ -61,7 +61,7 @@ export function buildQueue(p: Plan, started: Set<number>, canHear: boolean, pack
     if (rest.length) q.push(rest.shift()!);
   }
   const known = new Set([...started, ...p.fresh.map((w) => w.id)]);
-  const ask = askItems(known, pack, rand)[0];
+  const ask = askItems(known, pack?.startsWith('core') ? undefined : pack, rand)[0];
   if (ask && q.length) q.push(ask);
   return spread(q);
 }
@@ -96,7 +96,7 @@ export function requeue(rest: Item[], item: Item, gap: number): Item[] {
 }
 
 export function choices(word: Word, by: (w: Word) => string, rand: Rand = Math.random): Word[] {
-  const others = shuffle(words.filter((w) => w.id !== word.id && by(w) !== by(word)), rand);
+  const others = shuffle(words.filter((w) => w.id !== word.id && by(w) !== by(word) && !similar(w, word)), rand);
   const near = others.filter((w) => w.pack === word.pack);
   const sameLength = near.filter((w) => w.simplified.length === word.simplified.length);
   return shuffle([word, ...[...new Set([...sameLength.slice(0, 2), ...near])].slice(0, 3)], rand);
@@ -113,4 +113,10 @@ export function toneChoices(word: Word, rand: Rand = Math.random): string[][] {
     seen.set(next.join(), next);
   }
   return shuffle([...seen.values()], rand);
+}
+
+/** Wrong answers for a gap come from another topic, so only one word can make sense. */
+export function gapChoices(word: Word, rand: Rand = Math.random): Word[] {
+  const pool = words.filter((w) => isTravel(w) && w.pack !== word.pack && !word.sentence.zh.includes(w.simplified) && !similar(w, word) && w.simplified.length > 1);
+  return shuffle([word, ...shuffle(pool, rand).slice(0, 3)], rand);
 }

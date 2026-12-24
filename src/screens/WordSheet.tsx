@@ -1,5 +1,5 @@
 import type { AppData } from '../App';
-import { cities, type Word } from '../content';
+import { topicOf, type Word } from '../content';
 import { Pinyin, Play, Sheet, Zh } from '../ui/parts';
 import { say } from '../ui/sound';
 
@@ -28,7 +28,8 @@ export function WordSheet({ word, data, onClose }: { word: Word; data: AppData; 
             return <div key={s}><dt>{names[s]}</dt><dd>{!c ? 'Not yet' : d <= 0 ? 'Due now' : d === 1 ? 'Due in a day' : `Due in ${d} days`}</dd></div>;
           })}
         </dl>
-      ) : <p className="muted">You haven't started this word. It's in {cities.find((c) => c.pack === word.pack)!.topic}.</p>}
+      ) : <p className="muted">You haven't started this word. It's in {topicOf(word.pack)}.</p>}
+      <a className="link" href={`https://github.com/spigotmaster/mandarin-1000/issues/new?title=${encodeURIComponent(`Check ${word.simplified} (${word.pinyin})`)}&body=${encodeURIComponent(`${word.simplified} ${word.pinyin}: ${word.meaning}\n${word.sentence.zh}\n${word.sentence.pinyin}\n${word.sentence.en}\n\nWhat's wrong: `)}`} target="_blank" rel="noreferrer">Report a mistake</a>
     </Sheet>
   );
 }

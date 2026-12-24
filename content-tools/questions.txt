@@ -1,7 +1,7 @@
 # pattern ({w} is the gap) | pinyin | situation ({e} is the English for the gap) | fills: characters=English;... | reply | reply meaning
 @transport
 请问，{w}怎么走？|Qǐngwèn, {p} zěnme zǒu?|Ask someone how to get to {e}.|地铁站=the subway station;火车站=the train station;售票处=the ticket office;候车室=the waiting room|一直走，然后右转。|Go straight, then turn right.
-{w}在哪儿？|{p} zài nǎr?|Ask where {e} is.|出口=the exit;入口=the entrance;检票口=the ticket gate;登机口=the boarding gate|在二楼，坐电梯上去。|It's on the second floor. Take the lift up.
+{w}在哪儿？|{p} zài nǎr?|Ask where {e} is.|出口=the exit;入口=the entrance;检票口=the ticket gate;登机口=the boarding gate|在二楼，坐电梯上去。|It's on level 2. Take the lift up.
 {w}离这里远吗？|{p} lí zhèlǐ yuǎn ma?|Ask if {e} is far from here.|机场=the airport;车站=the station;地铁站=the subway station;火车站=the train station|不远，走路十分钟。|Not far, ten minutes on foot.
 我想买一张{w}票。|Wǒ xiǎng mǎi yì zhāng {p} piào.|Say you'd like to buy {e} ticket.|单程=a one-way;往返=a return;火车=a train;高铁=a high-speed train|请给我看一下护照。|Please show me your passport.
 {w}几点开？|{p} jǐ diǎn kāi?|Ask what time {e} leaves.|火车=the train;高铁=the high-speed train;末班车=the last train|还有五分钟就开了。|It leaves in five minutes.
@@ -21,3 +21,47 @@
 可以{w}吗？|Kěyǐ {p} ma?|Ask if you can {e}.|点菜=order now;打包=take the food away;买单=pay the bill|可以，我马上过来。|Sure, I'll be right over.
 哪里有好吃的{w}？|Nǎlǐ yǒu hǎochī de {p}?|Ask where to find good {e}.|火锅=hot pot;小吃=street snacks;包子=steamed buns;烤鸭=roast duck|前面那家很有名。|The place up ahead is famous.
 这个菜{w}不{w}？|Zhège cài {p} bu {p}?|Ask if this dish is {e}.|辣=spicy;甜=sweet;酸=sour;咸=salty|有一点儿，可以少放一些。|A little. We can put in less.
+@directions
+{w}怎么走？|{p} zěnme zǒu?|Ask the way to {e}.|博物馆=the museum;公园=the park;寺庙=the temple;广场=the square;长城=the Great Wall|前面路口左转就到了。|Turn left at the next intersection and you're there.
+附近有{w}吗？|Fùjìn yǒu {p} ma?|Ask if there is {e} nearby.|公园=a park;博物馆=a museum;景点=a tourist sight;电梯=a lift|有，就在马路对面。|Yes, just across the road.
+{w}在哪一边？|{p} zài nǎ yì biān?|Ask which side {e} is on.|桥=the bridge;河=the river;湖=the lake;城墙=the city wall|在右边，很容易找到。|On the right. It's easy to find.
+要在这里{w}吗？|Yào zài zhèlǐ {p} ma?|Ask if you should {e} here.|左转=turn left;右转=turn right|不是，再往前走一点。|No, go on a little further.
+我想买两张{w}。|Wǒ xiǎng mǎi liǎng zhāng {p}.|Say you'd like to buy two {e}.|门票=entry tickets;学生票=student tickets;地图=maps|一共一百二十块。|That's 120 yuan altogether.
+这里可以{w}吗？|Zhèlǐ kěyǐ {p} ma?|Ask if you can {e} here.|拍照=take photos|可以，但是请不要用闪光灯。|Yes, but please don't use a flash.
+我{w}了，你可以帮我吗？|Wǒ {p} le, nǐ kěyǐ bāng wǒ ma?|Say you're {e} and ask for help.|迷路=lost|你想去哪里？我看看地图。|Where do you want to go? Let me look at the map.
+{w}几点关门？|{p} jǐ diǎn guānmén?|Ask what time {e} closes.|博物馆=the museum;公园=the park;寺庙=the temple|下午五点，四点半停止入场。|Five pm. Last entry is at half past four.
+从这里{w}去要多久？|Cóng zhèlǐ {p} qù yào duōjiǔ?|Ask how long it takes to go there from here {e}.|走路=on foot|大概一刻钟，不太远。|About a quarter of an hour. It's not too far.
+有没有会说英语的{w}？|Yǒu méiyǒu huì shuō Yīngyǔ de {p}?|Ask if there is {e} who speaks English.|导游=a tour guide|有，每天上午十点出发。|Yes, they set off at ten every morning.
+@health
+最近的{w}在哪儿？|Zuìjìn de {p} zài nǎr?|Ask where the nearest {e} is.|医院=hospital;药店=pharmacy;派出所=police station|就在下一个路口。|Just at the next intersection.
+我{w}了。|Wǒ {p} le.|Tell a doctor you {e}.|感冒=have a cold;发烧=have a fever;生病=are ill;受伤=are injured|这样多长时间了？|How long has it been like this?
+我有点儿{w}。|Wǒ yǒudiǎnr {p}.|Say you {e}.|头疼=have a bit of a headache;头晕=feel a bit dizzy;恶心=feel a bit sick;不舒服=feel a bit unwell|坐下休息一会儿吧。|Sit down and rest for a while.
+你们有{w}吗？|Nǐmen yǒu {p} ma?|Ask a pharmacist if they have {e}.|止痛药=painkillers;创可贴=plasters;口罩=face masks|有，你对什么药过敏吗？|Yes. Are you allergic to any medicine?
+我的{w}很疼。|Wǒ de {p} hěn téng.|Say your {e} really hurts.|嗓子=throat;牙=tooth;脚=foot;眼睛=eye|我给你检查一下。|Let me examine you.
+请帮我叫{w}。|Qǐng bāng wǒ jiào {p}.|Ask someone to call {e} for you.|救护车=an ambulance;医生=a doctor;警察=the police|好，他们马上就来。|OK, they're on their way.
+我的{w}被偷了。|Wǒ de {p} bèi tōu le.|Say your {e} has been stolen.|钱包=wallet;手机=phone;护照=passport|是什么时候发生的？|When did it happen?
+对不起，我{w}。|Duìbuqǐ, wǒ {p}.|Say sorry, you {e}.|听不懂=don't understand|没关系，我说慢一点。|No problem, I'll speak more slowly.
+请你{w}。|Qǐng nǐ {p}.|Ask someone to {e}.|再说一遍=say it again;帮忙=help out|好的，没问题。|Sure, no problem.
+我需要{w}吗？|Wǒ xūyào {p} ma?|Ask if you need {e}.|打针=an injection;挂号=to register;报警=to call the police|不用，别担心。|No need, don't worry.
+@shopping
+{w}多少钱？|{p} duōshao qián?|Ask how much {e} costs.|手机卡=a SIM card;充电器=a charger;茶叶=the tea;帽子=the hat|原来两百，现在打八折。|It was 200. Now it's 20% off.
+我可以用{w}付吗？|Wǒ kěyǐ yòng {p} fù ma?|Ask if you can pay with {e}.|微信=WeChat;支付宝=Alipay;现金=cash;信用卡=a credit card|可以，请扫这个二维码。|Yes, please scan this QR code.
+有没有{w}的？|Yǒu méiyǒu {p} de?|Ask if they have a {e} one.|大号=large;小号=small;红色=red;黑色=black;白色=white;蓝色=blue|这个颜色只剩一件了。|There's only one left in this colour.
+我想试一下这个{w}。|Wǒ xiǎng shì yíxià zhège {p}.|Say you'd like to try on this {e}.|外套=jacket;帽子=hat|没问题，试衣间在那边。|No problem. The fitting room is over there.
+请问，{w}在哪儿？|Qǐngwèn, {p} zài nǎr?|Politely ask where {e} is.|收银台=the checkout;试衣间=the fitting room;超市=the supermarket;取款机=the ATM|在三楼，电梯旁边。|On level 3, next to the lift.
+可以{w}一点吗？|Kěyǐ {p} yìdiǎn ma?|Ask if they can make it a bit {e}.|便宜=cheaper|已经是最低价了。|That's already the lowest price.
+这个可以{w}吗？|Zhège kěyǐ {p} ma?|Ask if you can {e} this.|退货=return;打折=get a discount on|可以，有发票吗？|Yes. Do you have the receipt?
+哪里可以{w}？|Nǎlǐ kěyǐ {p}?|Ask where you can {e}.|充电=charge your phone;换钱=change money;付款=pay|那边的柜台可以。|You can at the counter over there.
+请给我一个{w}。|Qǐng gěi wǒ yí ge {p}.|Ask for {e}.|袋子=a bag;充电宝=a power bank;充电器=a charger|要大的还是小的？|A big one or a small one?
+我想买一些{w}送朋友。|Wǒ xiǎng mǎi yìxiē {p} sòng péngyou.|Say you'd like to buy some {e} for a friend.|礼物=gifts;特产=local specialities;茶叶=tea|这种最受欢迎。|This kind is the most popular.
+@hotel
+我要一个{w}。|Wǒ yào yí ge {p}.|Ask for {e}.|单人间=a single room;双人间=a twin or double room;大床房=a room with a double bed|请问住几个晚上？|How many nights are you staying?
+今天晚上有{w}吗？|Jīntiān wǎnshang yǒu {p} ma?|Ask if they have {e} tonight.|空房=a vacancy;单人间=a single room;双人间=a twin or double room|不好意思，都住满了。|I'm sorry, we're full.
+几点{w}？|Jǐ diǎn {p}?|Ask what time {e} is.|入住=check-in;退房=check-out|中午十二点以前。|Before twelve noon.
+{w}的密码是多少？|{p} de mìmǎ shì duōshao?|Ask for the {e} password.|无线网=wifi;保险箱=safe|在房卡的后面。|It's on the back of the key card.
+房间里没有{w}。|Fángjiān lǐ méiyǒu {p}.|Tell the front desk there is no {e} in your room.|毛巾=towel;牙刷=toothbrush;卫生纸=toilet paper;洗发水=shampoo;拖鞋=slippers|我们马上给您送上去。|We'll bring some up right away.
+房间的{w}坏了。|Fángjiān de {p} huài le.|Say the {e} in your room is broken.|空调=air conditioning;灯=light;电视=TV;吹风机=hairdryer;冰箱=fridge|我叫人去修一下。|I'll send someone to fix it.
+我可以{w}吗？|Wǒ kěyǐ {p} ma?|Ask if you can {e}.|续住=stay longer;寄存=leave your luggage in storage;入住=check in now|请稍等，我查一下。|One moment, I'll check.
+可以换一个{w}的房间吗？|Kěyǐ huàn yí ge {p} de fángjiān ma?|Ask to change to a {e} room.|安静=quiet;干净=clean|可以，请先把房卡给我。|Yes, please give me your key card first.
+我的房间太{w}了。|Wǒ de fángjiān tài {p} le.|Complain that your room is too {e}.|吵=noisy;脏=dirty|真对不起，我们马上处理。|I'm so sorry, we'll sort it out right away.
+可以多给我一个{w}吗？|Kěyǐ duō gěi wǒ yí ge {p} ma?|Ask for an extra {e}.|枕头=pillow;转换插头=travel adapter|当然可以，您住哪个房间？|Of course. Which room are you in?

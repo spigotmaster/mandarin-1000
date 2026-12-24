@@ -1,11 +1,12 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { AppData } from '../App';
-import { cities, markTone, plainPinyin, questions, wordById, words, type PackId, type Word } from '../content';
+import { allPacks, checkTyped, cities, lineOf, markTone, plainPinyin, questions, topicOf, wordById, words, type PackId, type Word } from '../content';
 import { db, finishDay, introduce, saveAnswer } from '../db/db';
 import { packProgress, statuses } from '../progress/status';
 import { toRating } from '../schedule/schedule';
-import { choices, itemWord, requeue, shuffle, toneChoices, type Item } from '../session/queue';
+import { choices, gapChoices, itemWord, requeue, shuffle, toneChoices, type Item } from '../session/queue';
 import { Icon, Pinyin, Play, Zh } from '../ui/parts';
+import { Postcard, type Card as PostcardInfo } from '../ui/Postcard';
 import { canHear, chime, hush, say } from '../ui/sound';
 
 interface Result { ok: boolean; hint: boolean }
@@ -61,7 +62,7 @@ export function Session({ items, data, onDone }: { items: Item[]; data: AppData;
   if (!item) return null;
   const pack = item.kind === 'ask' ? item.question.pack : item.word.pack;
   return (
-    <main className={`screen session line-${pack}`}>
+    <main className={`screen session ${lineOf(pack)}`}>
       <header className="session-top">
         <button type="button" className="icon-btn" onClick={() => { hush(); onDone(); }} aria-label="Stop. Your answers are saved."><Icon name="close" /></button>
         <div className="bar" role="progressbar" aria-label="Session" aria-valuenow={Math.round(bar.current * 100)}><i style={{ width: `${bar.current * 100}%` }} /></div>
@@ -123,10 +124,7 @@ function Choose({ item, onNext }: { item: CardItem; onNext: (r: Result) => void 
   const options = useMemo(() => {
     if (form === 'tone') return toneChoices(word).map((s) => ({ node: s.map(markTone).join('') as ReactNode, ok: s.join() === word.syllables.join() }));
     const by = (w: Word) => (form === 'gap' ? w.simplified : w.meaning);
-    // In a gap, the other choices come from the other pack so only one can make sense.
-    const list = form === 'gap'
-      ? shuffle([word, ...shuffle(words.filter((w) => w.pack !== word.pack && !word.sentence.zh.includes(w.simplified))).slice(0, 3)])
-      : choices(word, by);
+    const list = form === 'gap' ? gapChoices(word) : choices(word, by);
     return list.map((w) => ({ node: form === 'gap' ? <Zh>{w.simplified}</Zh> : w.meaning, ok: w.id === word.id }));
   }, [word, form]);
   useEffect(() => { if (skill === 'listen') say(word.simplified); }, [word, skill]);
@@ -164,7 +162,8 @@ const near = (a: string, b: string) => {
 function TypeIt({ word, onNext }: { word: Word; onNext: (r: Result) => void }) {
   const [text, setText] = useState('');
   const [hint, setHint] = useState(false);
-  const [nudged, setNudged] = useState(false);
+  const [nudge, setNudge] = useState<string | null>(null);
+  const nudged = useRef(false);
   const [ok, setOk] = useState<boolean | null>(null);
   const input = useRef<HTMLInputElement>(null);
   useEffect(() => { input.current?.focus(); }, []);
@@ -172,10 +171,11 @@ function TypeIt({ word, onNext }: { word: Word; onNext: (r: Result) => void }) {
   const check = () => {
     const t = text.trim();
     if (!t || ok !== null) return;
-    if (t === word.simplified || t === word.traditional) return finish(true);
-    const a = plainPinyin(t), b = plainPinyin(word.pinyin);
-    if (a === b) return finish(true);
-    if (!nudged && a && near(a, b)) return setNudged(true);
+    const r = checkTyped(t, word);
+    if (r === 'same') return finish(true);
+    if (r) { setText(''); return setNudge(`${r.other.simplified} means something similar. Try another word.`); }
+    const a = plainPinyin(t);
+    if (!nudged.current && a && near(a, plainPinyin(word.pinyin))) { nudged.current = true; return setNudge('Very close. Check your spelling.'); }
     finish(false);
   };
   return (
@@ -184,11 +184,11 @@ function TypeIt({ word, onNext }: { word: Word; onNext: (r: Result) => void }) {
         <p className="ask-line">Say it, then type it</p>
         <p className="hero-en huge">{word.meaning}</p>
         <form onSubmit={(e) => { e.preventDefault(); check(); }}>
-          <input ref={input} className="type-in" value={text} onChange={(e) => { setText(e.target.value); setNudged(false); }} readOnly={ok !== null}
+          <input ref={input} className="type-in" value={text} onChange={(e) => { setText(e.target.value); setNudge(null); }} readOnly={ok !== null}
             placeholder="Pinyin or characters" aria-label={`Mandarin for ${word.meaning}, in pinyin or characters`} autoCapitalize="none" autoCorrect="off" autoComplete="off" spellCheck={false} enterKeyHint="done" />
         </form>
         <div className="reveal" aria-live="polite">
-          {nudged ? <p>Very close. Check your spelling.</p>
+          {nudge && ok === null ? <p>{nudge}</p>
             : hint ? <p>It has {word.simplified.length} {word.simplified.length === 1 ? 'character' : 'characters'} and starts with <Zh>{word.simplified[0]}</Zh></p>
             : ok === null && <button type="button" className="link" onClick={() => setHint(true)}>Give me a hint</button>}
         </div>
@@ -254,32 +254,40 @@ function Ask({ item, onNext }: { item: Extract<Item, { kind: 'ask' }>; onNext: (
 function Finish({ data, onDone }: { data: AppData; onDone: () => void }) {
   const [after, setAfter] = useState<{ moved: Word[]; now: Record<string, number> } | null>(null);
   const [grown, setGrown] = useState(false);
+  const [card, setCard] = useState<PostcardInfo | null>(null);
   useEffect(() => {
     void db.cards.toArray().then((cards) => {
       const st = statuses(cards);
+      const strong = (m: Map<number, string>) => words.filter((w) => m.get(w.id) === 'strong').length;
+      const done = cities.find((c) => packProgress(c.pack, st) === 1 && data.progress[c.pack] < 1);
+      const hundred = Math.floor(strong(st) / 100);
+      if (done) setCard({ kind: 'city', city: done });
+      else if (hundred > Math.floor(strong(data.status) / 100)) setCard({ kind: 'words', count: hundred * 100 });
       setAfter({
         moved: words.filter((w) => st.get(w.id) !== data.status.get(w.id)),
-        now: Object.fromEntries(cities.filter((c) => c.pack).map((c) => [c.pack!, packProgress(c.pack!, st)])),
+        now: Object.fromEntries(allPacks.map((c) => [c.pack, packProgress(c.pack, st)])),
       });
       setTimeout(() => setGrown(true), 80);
     });
-  }, [data.status]);
-  const touched = cities.filter((c) => c.pack && after && after.now[c.pack] !== data.progress[c.pack as PackId]);
+  }, [data.status, data.progress]);
+  const touched = allPacks.filter((c) => after && after.now[c.pack] !== data.progress[c.pack]);
+  const cityOf = (p: PackId) => cities.find((c) => c.pack === p);
   return (
     <main className="screen session finish">
       <h1>Session finished</h1>
       {after && after.moved.length > 0 ? (
         <>
           <p>{after.moved.length} {after.moved.length === 1 ? 'word' : 'words'} moved forward.</p>
-          <div className="wall">{after.moved.map((w, i) => <span key={w.id} className={`tile line-${w.pack} ${grown ? 'learning' : 'new'}`} style={{ transitionDelay: `${i * 70}ms` }}><Zh>{w.simplified.slice(0, 3)}</Zh></span>)}</div>
+          <div className="wall">{after.moved.map((w, i) => <span key={w.id} className={`tile ${lineOf(w.pack)} ${grown ? 'learning' : 'new'}`} style={{ transitionDelay: `${i * 70}ms` }}><Zh>{w.simplified.slice(0, 3)}</Zh></span>)}</div>
         </>
       ) : <p>Your words are a little stronger.</p>}
       {touched.map((c) => (
-        <div key={c.id} className={`grow line-${c.pack}`}>
-          <p>{c.city} <Zh>{c.zh}</Zh><span>{Math.round(after!.now[c.pack!]! * 100)}%</span></p>
-          <div className="bar"><i style={{ width: `${(grown ? after!.now[c.pack!]! : data.progress[c.pack!]) * 100}%` }} /></div>
+        <div key={c.pack} className={`grow ${lineOf(c.pack)}`}>
+          <p>{cityOf(c.pack) ? <>{cityOf(c.pack)!.city} <Zh>{cityOf(c.pack)!.zh}</Zh></> : topicOf(c.pack)}<span>{Math.round(after!.now[c.pack]! * 100)}%</span></p>
+          <div className="bar"><i style={{ width: `${(grown ? after!.now[c.pack]! : data.progress[c.pack]) * 100}%` }} /></div>
         </div>
       ))}
+      {card && <Postcard card={card} />}
       <button type="button" className="btn big" onClick={onDone}>Done</button>
     </main>
   );

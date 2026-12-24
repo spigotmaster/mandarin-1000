@@ -1,18 +1,21 @@
 import 'fake-indexeddb/auto';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { Rating } from 'ts-fsrs';
-import { markTone, plainPinyin, questions, searchWords, toneParts, wordById, words } from './content';
+import { allPacks, checkTyped, isTravel, markTone, plainPinyin, questions, searchWords, similar, toneParts, travelWords, wordById, words, wordsIn } from './content';
 import { db, exportBackup, importBackup, introduce, markKnown, saveAnswer } from './db/db';
 import { dayKey, streak, tripPlan } from './progress/days';
 import { statuses } from './progress/status';
-import { buildQueue, choices, itemWord, plan, requeue, toneChoices, type Item } from './session/queue';
+import { buildQueue, choices, gapChoices, itemWord, pickForm, plan, requeue, toneChoices, type Item } from './session/queue';
 
 const now = new Date(2027, 0, 4, 9);
 beforeEach(async () => { await Promise.all([db.cards.clear(), db.reviews.clear(), db.days.clear(), db.settings.clear()]); });
 
 describe('content', () => {
   it('has unique ids and every question can be filled', () => {
-    expect(new Set(words.map((w) => w.id)).size).toBe(100);
+    expect(new Set(words.map((w) => w.id)).size).toBe(1000);
+    expect(travelWords).toHaveLength(300);
+    expect(questions).toHaveLength(60);
+    for (const p of allPacks) expect(wordsIn(p.pack)).toHaveLength(p.pack.startsWith('core') ? 100 : 50);
     for (const q of questions) {
       expect(q.patternZh).toContain('{w}'); expect(q.patternPinyin).toContain('{p}'); expect(q.situation).toContain('{e}');
       for (const f of q.fills) expect(wordById.has(f.wordId)).toBe(true);
@@ -23,8 +26,21 @@ describe('content', () => {
   });
   it('writes tone marks in the right place', () => {
     expect(['tie3', 'zou3', 'gui4', 'jiu3', 'nv3', 'de5'].map(markTone)).toEqual(['tiě', 'zǒu', 'guì', 'jiǔ', 'nǚ', 'de']);
-    expect(words.filter((w) => !toneParts(w)).map((w) => w.simplified)).toEqual(['下一站']); // spoken yí, dictionary yī
+    expect(words.filter((w) => !toneParts(w)).map((w) => w.simplified)).toEqual([]);
     expect(plainPinyin('Lǜ chá')).toBe(plainPinyin('lv cha'));
+  });
+});
+
+const find = (zh: string) => words.find((w) => w.simplified === zh)!;
+describe('typed answers', () => {
+  it('accepts characters, pinyin and spoken variants', () => {
+    for (const w of words) { expect(checkTyped(w.simplified, w)).toBe('same'); expect(checkTyped(w.pinyin, w)).toBe('same'); }
+    expect(checkTyped('shui', find('谁'))).toBe('same');
+    expect(checkTyped('nv er', find('女儿'))).toBe('same');
+  });
+  it('nudges for a word that means the same, and rejects a wrong one', () => {
+    expect(checkTyped('keshi', find('但是'))).toEqual({ other: find('可是') });
+    expect(checkTyped('zhongguo', find('但是'))).toBe(false);
   });
 });
 
@@ -43,10 +59,18 @@ describe('saving', () => {
   });
   it('treats a known word as strong until it is missed', async () => {
     const id = words[0]!.id;
-    await markKnown(id, 0, now);
+    await markKnown([id], now);
     expect(statuses(await db.cards.toArray()).get(id)).toBe('strong');
     await saveAnswer('x', id, 'read', Rating.Again, now);
     expect(statuses(await db.cards.toArray()).get(id)).toBe('learning');
+  });
+  it('spreads hundreds of known everyday words out after the trip', async () => {
+    await markKnown(words.filter((w) => !isTravel(w)).map((w) => w.id), now, 40);
+    const cards = await db.cards.toArray();
+    expect(cards).toHaveLength(1400);
+    const perDay: Record<number, number> = {};
+    for (const c of cards) { const d = Math.floor((c.due - now.getTime()) / 86_400_000); expect(d).toBeGreaterThanOrEqual(40); perDay[d] = (perDay[d] ?? 0) + 1; }
+    expect(Math.max(...Object.values(perDay))).toBeLessThanOrEqual(20);
   });
   it('restores a backup exactly and leaves progress alone if the file is bad', async () => {
     await introduce(words[0]!.id, now);
@@ -81,6 +105,11 @@ describe('sessions', () => {
     expect(plan({ cards, now, today: dayKey(now), perDay: 12 }).fresh).toHaveLength(2);
     expect(plan({ cards, now, today: '2027-01-05', perDay: 10 }).fresh).toHaveLength(5);
   });
+  it('teaches travel words before everyday words', () => {
+    const p = plan({ cards: [], now, today: dayKey(now), perDay: 10 });
+    expect(p.fresh.every(isTravel)).toBe(true);
+    expect(plan({ cards: [], now, today: dayKey(now), perDay: 10, pack: 'core3' }).fresh.map((w) => w.pack)).toEqual(Array(5).fill('core3'));
+  });
   it('puts a missed card back later', () => {
     const item = (i: number): Item => ({ kind: 'card', word: words[i]!, skill: 'read', form: 'meaning', tries: 0 });
     const q = requeue([item(1), item(2), item(3), item(4)], item(0), 3);
@@ -90,6 +119,9 @@ describe('sessions', () => {
     for (const w of words) {
       const c = choices(w, (x) => x.meaning);
       expect(new Set(c.map((x) => x.meaning)).size).toBe(4); expect(c).toContain(w);
+      expect(c.filter((x) => x !== w && similar(x, w))).toEqual([]);
+      const g = gapChoices(w); expect(new Set(g).size).toBe(4); expect(g).toContain(w);
+      if (w.syllables.every((x) => x.endsWith('5'))) { expect(pickForm('listen', true, w, true, () => 0).form).toBe('meaning'); continue; }
       const t = toneChoices(w).map((s) => s.join());
       expect(new Set(t).size).toBe(4); expect(t).toContain(w.syllables.join());
     }

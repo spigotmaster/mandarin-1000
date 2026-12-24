@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { AppData } from '../App';
-import { cities, wordsIn, type PackId, type Word } from '../content';
+import { lineOf, topicOf, wordsIn, type PackId, type Word } from '../content';
 import { markKnown } from '../db/db';
 import { Icon, Pinyin, Zh } from '../ui/parts';
 import { say } from '../ui/sound';
@@ -12,12 +12,12 @@ export function Placement({ pack, data, onDone }: { pack: PackId; data: AppData;
   const [known, setKnown] = useState(0);
   const [busy, setBusy] = useState(false);
   const w = list[i];
-  const topic = cities.find((c) => c.pack === pack)!.topic;
+  const topic = topicOf(pack);
 
   const next = async (yes: boolean) => {
     if (busy || !w) return;
     setBusy(true);
-    if (yes) { await markKnown(w.id, known, new Date()); setKnown(known + 1); }
+    if (yes) { await markKnown([w.id], new Date()); setKnown(known + 1); }
     setShown(false); setI(i + 1); setBusy(false);
   };
 
@@ -29,7 +29,7 @@ export function Placement({ pack, data, onDone }: { pack: PackId; data: AppData;
     </main>
   );
   return (
-    <main className={`screen session line-${pack}`}>
+    <main className={`screen session ${lineOf(pack)}`}>
       <header className="session-top">
         <button type="button" className="icon-btn" onClick={onDone} aria-label="Stop and save"><Icon name="close" /></button>
         <div className="bar"><i style={{ width: `${(i / list.length) * 100}%` }} /></div>

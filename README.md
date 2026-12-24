@@ -8,10 +8,11 @@ On iPhone, open that in Safari, tap Share, then Add to Home Screen. Always study
 
 ## In this version
 
-- 100 words and 20 question patterns: Trains and metro, Food and drink
+- 300 travel words in six city packs, with 60 question patterns and likely replies
+- 700 everyday words in seven sets, chosen from common words in wordfreq's Chinese list
 - Hearing, reading and saying each word, scheduled with FSRS
 - A check that skips words you already know
-- Trip countdown, city route, word wall, streak
+- Trip countdown, city route, word wall, streak, postcards to share
 - Backup and restore from Settings
 
 ## Work on it
@@ -36,5 +37,7 @@ python3 content-tools/build.py
 Add new words at the end of a pack. Word ids come from their position and saved progress points to them, so inserting or reordering would mix up progress.
 
 ## Credits
+
+Everyday words were chosen with the help of [wordfreq](https://github.com/rspeer/wordfreq) (CC BY-SA 4.0), which includes [SUBTLEX-CH](https://doi.org/10.1371/journal.pone.0010729) by Cai and Brysbaert.
 
 Dictionary data: [CC-CEDICT](https://cc-cedict.org/), CC BY-SA 4.0. The word data in `src/content` is shared under the same licence. Sentences and questions were drafted with AI and still need review by a fluent speaker.

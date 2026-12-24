@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useRegisterSW } from 'virtual:pwa-register/react';
-import { packs, PLANNED_TRAVEL_WORDS, words, type PackId, type Word } from './content';
+import { allPacks, travelWords, words, type PackId, type Word } from './content';
 import { db, defaults, loadSettings, saveSettings, type CardRow, type Settings } from './db/db';
-import { dayKey, streak, tripPlan, type Trip } from './progress/days';
+import { dayKey, daysBetween, REVIEW_ONLY_DAYS, streak, tripPlan, type Trip } from './progress/days';
 import { packProgress, statuses, type Status } from './progress/status';
 import { askItems, buildQueue, plan, type Item, type Plan } from './session/queue';
 import { canHear, configureSound, unlock } from './ui/sound';
@@ -14,6 +14,7 @@ import { Progress } from './screens/Progress';
 import { SettingsScreen } from './screens/Settings';
 import { Session } from './screens/Session';
 import { Placement } from './screens/Placement';
+import { QuickCheck } from './screens/QuickCheck';
 import { Welcome } from './screens/Welcome';
 
 export interface AppData {
@@ -25,6 +26,7 @@ export interface AppData {
   days: string[];
   streak: number;
   trip?: Trip;
+  perDay: number;
   plan: Plan;
   refresh: () => Promise<void>;
   study: (pack?: PackId, extra?: boolean) => void;
@@ -32,6 +34,8 @@ export interface AppData {
   place: (pack: PackId) => void;
   openWord: (w: Word) => void;
 }
+
+const AFTER_TRIP = 30; // days of light review before normal learning picks up again
 
 type Tab = 'today' | 'packs' | 'words' | 'progress' | 'settings';
 const tabs: { id: Tab; label: string }[] = [
@@ -78,14 +82,16 @@ export function App() {
     const today = dayKey(now);
     const status = statuses(cards);
     const started = new Set(cards.map((c) => c.wordId));
-    const trip = settings.tripDate
-      ? tripPlan({ today, tripDate: settings.tripDate, setOn: settings.tripSetOn ?? today, unknown: PLANNED_TRAVEL_WORDS - started.size, studied: days })
+    const travelLeft = travelWords.filter((w) => !started.has(w.id)).length;
+    const trip = settings.tripDate && daysBetween(settings.tripDate, today) <= AFTER_TRIP
+      ? tripPlan({ today, tripDate: settings.tripDate, setOn: settings.tripSetOn ?? today, unknown: travelLeft, studied: days })
       : undefined;
-    const perDay = trip ? trip.pace : settings.goal;
+    // Once every travel word is under way, everyday words fill the days left. The last days are for review.
+    const perDay = !trip ? settings.goal : trip.pace || (travelLeft === 0 && trip.daysLeft > REVIEW_ONLY_DAYS ? settings.goal : 0);
     const begin = (items: Item[]) => { if (items.length) { unlock(); setSession({ items, key: Date.now() }); } };
     return {
-      settings, set, cards, status, days, trip, refresh,
-      progress: Object.fromEntries(packs.map((p) => [p.pack, packProgress(p.pack, status)])) as Record<PackId, number>,
+      settings, set, cards, status, days, trip, refresh, perDay,
+      progress: Object.fromEntries(allPacks.map((p) => [p.pack, packProgress(p.pack, status)])) as Record<PackId, number>,
       streak: streak(days, today),
       plan: plan({ cards, now, today, perDay }),
       study: (pack, extra) => begin(buildQueue(plan({ cards, now: new Date(), today, perDay, pack, extra }), started, canHear(), pack)),
@@ -98,7 +104,8 @@ export function App() {
   if (failed) return <main className="screen"><h1>Your progress couldn't be opened</h1><p>Close the app and open it again. If this keeps happening, turn off Private Browsing.</p></main>;
   if (!ready) return null;
   if (!settings.welcomed) return <Welcome data={data} />;
-  if (placing) return <Placement pack={placing} data={data} onDone={() => { setPlacing(null); void refresh(); }} />;
+  const placed = () => { setPlacing(null); void refresh(); };
+  if (placing) return placing.startsWith('core') ? <QuickCheck pack={placing} data={data} onDone={placed} /> : <Placement pack={placing} data={data} onDone={placed} />;
   if (session) return <Session key={session.key} items={session.items} data={data} onDone={() => { setSession(null); void refresh(); }} />;
 
   return (
