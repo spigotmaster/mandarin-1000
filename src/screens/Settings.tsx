@@ -19,7 +19,7 @@ export function SettingsScreen({ data, justSaved }: { data: AppData; justSaved: 
   useEffect(() => { void navigator.serviceWorker?.getRegistration().then((r) => setOffline(!!r?.active)); }, [justSaved]);
 
   const backup = async () => {
-    const f = new File([await exportBackup()], `${course.name.toLowerCase()}-1000-${today}.json`, { type: 'application/json' });
+    const f = new File([await exportBackup()], `thousand-${course.name.toLowerCase()}-${today}.json`, { type: 'application/json' });
     try {
       if (navigator.canShare?.({ files: [f] })) await navigator.share({ files: [f] });
       else {

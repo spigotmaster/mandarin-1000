@@ -1,6 +1,8 @@
-# mandarin-1000
+# Thousand
 
 A home screen web app for travel Mandarin and Italian. It teaches the words and questions a trip needs, with spaced review, and works offline. Each language keeps its own progress.
+
+The repo, web address and storage keep the name `mandarin-1000`. Changing them would lose saved progress.
 
 **Open it:** https://spigotmaster.github.io/mandarin-1000/
 

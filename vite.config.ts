@@ -12,9 +12,9 @@ export default defineConfig({
       registerType: 'prompt', // never reload in the middle of a session
       includeAssets: ['icons/*.png'],
       manifest: {
-        name: 'Mandarin 1000',
-        short_name: 'Mandarin',
-        description: 'Travel Mandarin for people who already know some',
+        name: 'Thousand',
+        short_name: 'Thousand',
+        description: 'Travel Mandarin and Italian for people who already know some',
         start_url: base,
         scope: base,
         display: 'standalone',

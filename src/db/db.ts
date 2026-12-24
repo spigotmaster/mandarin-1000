@@ -142,9 +142,9 @@ export async function exportBackup() {
 /** Checks the whole file before touching anything, then replaces all progress in one step. */
 export async function importBackup(text: string) {
   let b: any;
-  try { b = JSON.parse(text); } catch { throw new Error('That file is not a Mandarin 1000 backup.'); }
+  try { b = JSON.parse(text); } catch { throw new Error('That file is not a Thousand backup.'); }
   if (b?.app !== 'mandarin-1000' || b.version !== 1 || ![b.cards, b.reviews, b.days, b.settings].every(Array.isArray))
-    throw new Error('That file is not a Mandarin 1000 backup.');
+    throw new Error('That file is not a Thousand backup.');
   const from = b.course === 'it' ? 'it' : 'zh'; // backups made before Italian was added have no language
   if (from !== course.id) throw new Error(`That's ${from === 'it' ? 'an Italian' : 'a Mandarin'} backup. Switch to ${from === 'it' ? 'Italian' : 'Mandarin'} first, then restore it.`);
   try {
