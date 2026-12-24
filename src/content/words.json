@@ -2358,9 +2358,9 @@
   "source": "travel",
   "pack": "directions",
   "sentence": {
-   "zh": "请去这个地址。",
-   "pinyin": "Qǐng qù zhège dìzhǐ.",
-   "en": "Please go to this address."
+   "zh": "请送我到这个地址。",
+   "pinyin": "Qǐng sòng wǒ dào zhège dìzhǐ.",
+   "en": "Please take me to this address."
   }
  },
  {
@@ -16133,9 +16133,9 @@
   "source": "core",
   "pack": "core",
   "sentence": {
-   "zh": "谢谢你的好心。",
-   "pinyin": "Xièxie nǐ de hǎo xīn.",
-   "en": "Thank you for your kind heart."
+   "zh": "我的心跳得很快。",
+   "pinyin": "Wǒ de xīn tiào de hěn kuài.",
+   "en": "My heart is beating fast."
   }
  },
  {
@@ -19204,8 +19204,8 @@
   "source": "core",
   "pack": "core",
   "sentence": {
-   "zh": "不用找钱了。",
-   "pinyin": "Búyòng zhǎo qián le.",
+   "zh": "不用找了。",
+   "pinyin": "Búyòng zhǎo le.",
    "en": "Keep the change."
   }
  },

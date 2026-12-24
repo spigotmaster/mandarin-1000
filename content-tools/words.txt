@@ -119,7 +119,7 @@
 红绿灯|hónglǜdēng|traffic lights|个|在第二个红绿灯停一下。|Zài dì-èr ge hónglǜdēng tíng yíxià.|Stop at the second set of traffic lights.
 桥|qiáo|bridge|座|这座桥有六百年的历史。|Zhè zuò qiáo yǒu liùbǎi nián de lìshǐ.|This bridge is six hundred years old.
 地图|dìtú|map|张|你能在地图上指给我看吗？|Nǐ néng zài dìtú shang zhǐ gěi wǒ kàn ma?|Can you show me on the map?
-地址|dìzhǐ|address|个|请去这个地址。|Qǐng qù zhège dìzhǐ.|Please go to this address.
+地址|dìzhǐ|address|个|请送我到这个地址。|Qǐng sòng wǒ dào zhège dìzhǐ.|Please take me to this address.
 方向|fāngxiàng|direction|个|我们走错方向了。|Wǒmen zǒu cuò fāngxiàng le.|We went the wrong way.
 迷路|mílù|to get lost||我好像迷路了。|Wǒ hǎoxiàng mílù le.|I think I'm lost.
 导航|dǎoháng|satnav, navigation||我跟着导航走。|Wǒ gēnzhe dǎoháng zǒu.|I'm following the navigation.
@@ -820,7 +820,7 @@
 头|tóu|head|个|小心你的头！|Xiǎoxīn nǐ de tóu!|Watch your head!
 脸|liǎn|face|张|你的脸红了。|Nǐ de liǎn hóng le.|Your face has gone red.
 手|shǒu|hand|只|把手给我。|Bǎ shǒu gěi wǒ.|Give me your hand.
-心|xīn|heart|颗|谢谢你的好心。|Xièxie nǐ de hǎo xīn.|Thank you for your kind heart.
+心|xīn|heart|颗|我的心跳得很快。|Wǒ de xīn tiào de hěn kuài.|My heart is beating fast.
 头发|tóufa|hair|根|我想剪头发。|Wǒ xiǎng jiǎn tóufa.|I want to get my hair cut.
 声音|shēngyīn|sound, voice|个|外面是什么声音？|Wàimiàn shì shénme shēngyīn?|What's that sound outside?
 味道|wèidao|taste, smell|种|味道怎么样？|Wèidao zěnmeyàng?|How does it taste?
@@ -975,7 +975,7 @@
 好像|hǎoxiàng|to seem||好像要下雨了。|Hǎoxiàng yào xià yǔ le.|It seems like it's going to rain.
 看起来|kàn qǐlai|to look (seem)||看起来很好吃。|Kàn qǐlai hěn hǎochī.|It looks tasty.
 不错|búcuò|not bad, pretty good||你的发音不错。|Nǐ de fāyīn búcuò.|Your pronunciation is pretty good.
-不用|búyòng|no need||不用找钱了。|Búyòng zhǎo qián le.|Keep the change.
+不用|búyòng|no need||不用找了。|Búyòng zhǎo le.|Keep the change.
 不要|búyào|don't want, do not||我不要这个。|Wǒ búyào zhège.|I don't want this one.
 可惜|kěxī|what a pity||可惜我没时间去。|Kěxī wǒ méi shíjiān qù.|It's a pity I don't have time to go.
 没事|méi shì|it's nothing, no worries||没事，我自己来。|Méi shì, wǒ zìjǐ lái.|No worries, I'll do it myself.
