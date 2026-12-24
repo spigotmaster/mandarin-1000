@@ -104,8 +104,18 @@ it('handles unfinished Parole cards', () => {
   expect(c.cards.map((x) => [x.skill, x.settled]).sort()).toEqual([['listen', false], ['read', false], ['recall', true]]);
 });
 
-it("won't restore a Mandarin backup over Italian", async () => {
-  const mine = JSON.parse(await exportBackup());
-  expect(mine.course).toBe('it');
-  await expect(importBackup(JSON.stringify({ ...mine, course: undefined }))).rejects.toThrow('Mandarin backup');
+it('backs up both languages in one file and puts each back where it belongs', async () => {
+  await introduce(words[0]!.id, now);
+  const italian = await db.cards.toArray(), row = { ...italian[0]!, wordId: 1001 };
+  // A backup from before Italian was added goes to Mandarin and leaves Italian alone.
+  const old = JSON.stringify({ app: 'mandarin-1000', version: 1, cards: [row], reviews: [], days: [{ day: '2026-12-24', sessions: 1 }], settings: [{ key: 'welcomed', value: true }] });
+  expect(await importBackup(old)).toEqual([{ course: 'zh', words: 1 }]);
+  expect(await db.cards.toArray()).toEqual(italian);
+  const both = await exportBackup();
+  expect(Object.keys(JSON.parse(both).courses)).toEqual(['zh', 'it']);
+  await importBackup(old.replace('1001', '1002'));
+  await db.cards.clear();
+  expect((await importBackup(both)).map((d) => d.course)).toEqual(['zh', 'it']);
+  expect(await db.cards.toArray()).toEqual(italian);
+  expect(JSON.parse(await exportBackup()).courses.zh.cards).toEqual([row]);
 });

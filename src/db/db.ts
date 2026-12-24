@@ -2,7 +2,7 @@ import { Dexie, type Table } from 'dexie';
 import { Rating, type Grade } from 'ts-fsrs';
 import { answer, newCard, parseCard } from '../schedule/schedule';
 import { isTravel, wordById, words } from '../content';
-import { course } from '../course';
+import { course, courses, type CourseId } from '../course';
 import { dayKey } from '../progress/days';
 import type { DriveLog } from '../drive/lesson';
 import type { Strictness } from '../drive/recogniser';
@@ -34,7 +34,7 @@ export interface Settings {
   speed: number;
   lastBackup: number | null;
   drive: DriveLog | null; // results from Drive mode
-  strictness: Strictness; // how closely Drive mode marks
+  strictness: Strictness; // how closely it marks what you say
 }
 export const defaults: Settings = {
   welcomed: false, goal: 10, tripDate: null, tripSetOn: null, sound: true, speed: 0.9, lastBackup: null, drive: null, strictness: 'normal',
@@ -45,12 +45,19 @@ class AppDb extends Dexie {
   reviews!: Table<ReviewRow, string>;
   days!: Table<{ day: string; sessions: number }, string>;
   settings!: Table<{ key: string; value: unknown }, string>;
-  constructor() {
-    super(course.database); // one per language, and unique: every app on the same github.io address shares storage
+  constructor(name: string) {
+    super(name); // one per language, and unique: every app on the same github.io address shares storage
     this.version(1).stores({ cards: '[wordId+skill], due', reviews: 'id, reviewedAt', days: 'day', settings: 'key' });
   }
 }
-export const db = new AppDb();
+export const db = new AppDb(course.database);
+
+/** Runs something on a language's own database, open or not. */
+async function withDb<T>(id: CourseId, use: (d: AppDb) => Promise<T>): Promise<T> {
+  if (id === course.id) return use(db);
+  const d = new AppDb(courses[id].database);
+  try { return await use(d); } finally { d.close(); }
+}
 
 const HOUR = 3_600_000;
 
@@ -136,33 +143,48 @@ export async function finishDay(now: Date) {
   });
 }
 
+interface Saved { cards: CardRow[]; reviews: ReviewRow[]; days: { day: string; sessions: number }[]; settings: { key: string; value: unknown }[] }
+const ids: CourseId[] = ['zh', 'it'];
+
+/** One file with everything, in every language that has been started. */
 export async function exportBackup() {
-  const [cards, reviews, days, settings] = await Promise.all([
-    db.cards.toArray(), db.reviews.toArray(), db.days.toArray(), db.settings.toArray(),
-  ]);
-  return JSON.stringify({ app: 'mandarin-1000', course: course.id, version: 1, savedAt: new Date().toISOString(), cards, reviews, days, settings });
+  const saved: Partial<Record<CourseId, Saved>> = {};
+  for (const id of ids) {
+    const s = await withDb(id, async (d) => ({ cards: await d.cards.toArray(), reviews: await d.reviews.toArray(), days: await d.days.toArray(), settings: await d.settings.toArray() }));
+    if (id === course.id || s.cards.length || s.settings.length) saved[id] = s;
+  }
+  return JSON.stringify({ app: 'mandarin-1000', version: 2, savedAt: new Date().toISOString(), courses: saved });
 }
 
-/** Checks the whole file before touching anything, then replaces all progress in one step. */
-export async function importBackup(text: string) {
+/** Checks the whole file, so nothing is touched unless all of it is sound. */
+function readBackup(text: string): [CourseId, Saved][] {
+  const not = 'That file is not a Thousand backup.';
   let b: any;
-  try { b = JSON.parse(text); } catch { throw new Error('That file is not a Thousand backup.'); }
-  if (b?.app !== 'mandarin-1000' || b.version !== 1 || ![b.cards, b.reviews, b.days, b.settings].every(Array.isArray))
-    throw new Error('That file is not a Thousand backup.');
-  const from = b.course === 'it' ? 'it' : 'zh'; // backups made before Italian was added have no language
-  if (from !== course.id) throw new Error(`That's ${from === 'it' ? 'an Italian' : 'a Mandarin'} backup. Switch to ${from === 'it' ? 'Italian' : 'Mandarin'} first, then restore it.`);
+  try { b = JSON.parse(text); } catch { throw new Error(not); }
+  if (b?.app !== 'mandarin-1000') throw new Error(not);
+  // Version 1 held one language, and none was named before Italian was added.
+  const all: Record<string, any> = b.version === 1 ? { [b.course === 'it' ? 'it' : 'zh']: b } : b.version === 2 ? b.courses ?? {} : {};
+  const found = ids.filter((id) => all[id]).map((id): [CourseId, Saved] => [id, all[id]]);
+  if (!found.length || found.some(([, s]) => ![s.cards, s.reviews, s.days, s.settings].every(Array.isArray))) throw new Error(not);
   try {
-    for (const c of b.cards) {
+    for (const [, s] of found) for (const c of s.cards) {
       if (typeof c.wordId !== 'number' || typeof c.due !== 'number' || !['listen', 'read', 'recall'].includes(c.skill)) throw 0;
       if (isNaN(parseCard(c.json).due.getTime())) throw 0;
     }
   } catch { throw new Error('That backup is damaged, so nothing was changed.'); }
-  await db.transaction('rw', db.cards, db.reviews, db.days, db.settings, async () => {
-    await Promise.all([db.cards.clear(), db.reviews.clear(), db.days.clear(), db.settings.clear()]);
-    await db.cards.bulkAdd(b.cards);
-    await db.reviews.bulkAdd(b.reviews);
-    await db.days.bulkAdd(b.days);
-    await db.settings.bulkAdd(b.settings);
-  });
-  return new Set(b.cards.map((c: CardRow) => c.wordId).filter((i: number) => wordById.has(i))).size;
+  return found;
+}
+export const backupCourses = (text: string) => readBackup(text).map(([id]) => id);
+
+/** Replaces all progress in each language the file holds. Other languages are left alone. */
+export async function importBackup(text: string): Promise<{ course: CourseId; words: number }[]> {
+  const found = readBackup(text);
+  for (const [id, s] of found) await withDb(id, (d) => d.transaction('rw', d.cards, d.reviews, d.days, d.settings, async () => {
+    await Promise.all([d.cards.clear(), d.reviews.clear(), d.days.clear(), d.settings.clear()]);
+    await d.cards.bulkAdd(s.cards);
+    await d.reviews.bulkAdd(s.reviews);
+    await d.days.bulkAdd(s.days);
+    await d.settings.bulkAdd(s.settings);
+  }));
+  return found.map(([id, s]) => ({ course: id, words: new Set(s.cards.map((c) => c.wordId)).size }));
 }

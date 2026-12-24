@@ -10,12 +10,15 @@ const url = (f: { name: string; hash: string }) => `${base}${f.name}?v=${f.hash}
 const urls = [...mine.map(url), wasmUrl];
 export const totalMB = Math.round((mine.reduce((n, f) => n + f.size, 0) + 12e6) / 1e6);
 
-export async function saved(): Promise<boolean> {
+const sizeOf = (u: string) => mine.find((f) => url(f) === u)?.size ?? 12e6;
+/** How much is still to download, in MB. An update usually only changes a file or two. */
+export async function missingMB(): Promise<number> {
   try {
-    if (!(await caches.has(CACHE))) return false;
-    const c = await caches.open(CACHE);
-    return (await Promise.all(urls.map((u) => c.match(u)))).every(Boolean);
-  } catch { return false; }
+    if (!(await caches.has(CACHE))) return totalMB;
+    const c = await caches.open(CACHE), have = await Promise.all(urls.map((u) => c.match(u)));
+    const bytes = urls.reduce((n, u, i) => n + (have[i] ? 0 : sizeOf(u)), 0);
+    return bytes ? Math.max(1, Math.round(bytes / 1e6)) : 0;
+  } catch { return totalMB; }
 }
 
 /** Downloads whatever is missing, so an interrupted download carries on where it stopped. */
@@ -23,7 +26,7 @@ export async function save(onProgress: (share: number) => void, signal: AbortSig
   const c = await caches.open(CACHE), all = totalMB * 1e6;
   let got = 0;
   for (const u of urls) {
-    const size = mine.find((f) => url(f) === u)?.size ?? 12e6;
+    const size = sizeOf(u);
     if (await c.match(u)) { got += size; onProgress(got / all); continue; }
     const r = await fetch(u, { signal });
     if (!r.ok || !r.body) throw new Error('download');

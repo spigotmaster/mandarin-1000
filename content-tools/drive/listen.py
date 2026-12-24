@@ -5,7 +5,7 @@ python3 content-tools/drive/listen.py it path/to/sherpa-onnx-whisper-base
 
 Both come from the asr-models release of k2-fsa/sherpa-onnx. byte_utils.py is icefall/byte_utils.py from k2-fsa/icefall.
 """
-import json, os, re, sys
+import json, os, re, sys, unicodedata
 import onnxruntime as ort
 from pypinyin import lazy_pinyin
 
@@ -42,6 +42,11 @@ if L == 'zh':
     phrases = [w['sentence']['zh'] for w in words] + [q['patternZh'].replace('{w}', f.get('text') or by[f['wordId']]) for q in questions for f in q['fills']]
     han = lambda s: re.sub(r'[^\u4e00-\u9fff]', '', s)
     info['say'] = {p: lazy_pinyin(han(p)) for p in phrases}  # how each phrase sounds, without tones
+    toneless = lambda s: ''.join(c for c in unicodedata.normalize('NFD', s.lower().replace('ü', 'v')) if c.isalpha() and c.isascii())
+    for w in words:  # single words, for flashcards, read the way the app teaches them
+        t = han(w['simplified']); own_way = [toneless(x) for x in w['syllables']]
+        info['say'].setdefault(w['simplified'], own_way if len(own_way) == len(t) else lazy_pinyin(t))
+    phrases += [w['simplified'] for w in words]
     need = {s for v in info['say'].values() for s in v}
     spellings = {s: [] for s in need}
     own = {c for p in phrases for c in han(p)}

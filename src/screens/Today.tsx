@@ -43,7 +43,7 @@ export function Today({ data }: { data: AppData }) {
         )}
       </section>
 
-      <button type="button" className="btn quiet" onClick={data.drive}>Practise while driving</button>
+      <button type="button" className="btn quiet" onClick={data.drive}>Practise out loud</button>
 
       <dl className="facts">
         <div><dt>Streak</dt><dd>{plural(data.streak, 'day')}</dd></div>

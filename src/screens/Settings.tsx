@@ -1,10 +1,9 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { AppData } from '../App';
-import { exportBackup, importBackup } from '../db/db';
+import { exportBackup } from '../db/db';
 import { course } from '../course';
-import { looksLikeParole } from '../db/parole';
 import { LanguageSwitch } from '../ui/LanguageSwitch';
-import { ParoleImport } from '../ui/ParoleImport';
+import { Restore } from '../ui/Restore';
 import { dayKey } from '../progress/days';
 import { Icon } from '../ui/parts';
 import { canHear, chime, configureSound, say, unlock } from '../ui/sound';
@@ -13,13 +12,12 @@ export function SettingsScreen({ data, justSaved }: { data: AppData; justSaved: 
   const { settings: s, set } = data;
   const [msg, setMsg] = useState('');
   const [offline, setOffline] = useState(false);
-  const [pending, setPending] = useState<string | null>(null);
-  const file = useRef<HTMLInputElement>(null);
+  const [update, setUpdate] = useState('');
   const today = dayKey(new Date());
   useEffect(() => { void navigator.serviceWorker?.getRegistration().then((r) => setOffline(!!r?.active)); }, [justSaved]);
 
   const backup = async () => {
-    const f = new File([await exportBackup()], `thousand-${course.name.toLowerCase()}-${today}.json`, { type: 'application/json' });
+    const f = new File([await exportBackup()], `thousand-backup-${today}.json`, { type: 'application/json' });
     try {
       if (navigator.canShare?.({ files: [f] })) await navigator.share({ files: [f] });
       else {
@@ -31,10 +29,9 @@ export function SettingsScreen({ data, justSaved }: { data: AppData; justSaved: 
       setMsg('Backup saved.');
     } catch (e) { if ((e as Error).name !== 'AbortError') setMsg("The backup couldn't be saved. Try again."); }
   };
-  const restore = async () => {
-    try { const n = await importBackup(pending!); await data.refresh(); setMsg(`Restored progress for ${n} words.`); }
-    catch (e) { setMsg((e as Error).message); }
-    setPending(null);
+  const checkUpdate = async () => {
+    setUpdate('Checking…');
+    setUpdate(await data.checkUpdate().then((r) => (r === 'none' ? 'You have the latest version.' : r === 'new' ? '' : "Couldn't check. Try again with a connection.")));
   };
 
   return (
@@ -43,7 +40,7 @@ export function SettingsScreen({ data, justSaved }: { data: AppData; justSaved: 
       <section>
         <h2>Language</h2>
         <LanguageSwitch />
-        <p className="muted">Each language keeps its own progress, trip and backups.</p>
+        <p className="muted">Each language keeps its own progress and trip.</p>
       </section>
       <section>
         <h2>Trip</h2>
@@ -69,17 +66,21 @@ export function SettingsScreen({ data, justSaved }: { data: AppData; justSaved: 
       </section>
       <section>
         <h2>Backup</h2>
-        <p>Your {course.name} progress is only on this phone. Save a backup each week, and before you delete the app icon.</p>
+        <p>Your progress is only on this phone, and deleting the app icon deletes it. A backup is one file with all of it, in both languages.</p>
+        <p>To move to a new icon, save a backup to Files, add the new icon, open it and choose Restore. The voice files for practising out loud need downloading again.</p>
         <p className="muted">{s.lastBackup ? `Last backup ${new Date(s.lastBackup).toLocaleDateString('en-AU', { day: 'numeric', month: 'long' })}` : 'No backup yet'}</p>
         <div className="row">
           <button type="button" className="btn" onClick={() => void backup()}>Save backup</button>
-          <button type="button" className="btn quiet" onClick={() => file.current?.click()}>Restore</button>
         </div>
+        <Restore data={data} label="Restore a backup" className="btn quiet" />
         {course.id === 'it' && <p className="muted">Restore also accepts backups from Parole, and adds them to what's here.</p>}
-        <input ref={file} type="file" accept="application/json,.json" hidden onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ''; if (f) void f.text().then(setPending); }} />
-        {pending && looksLikeParole(pending) && <ParoleImport text={pending} onDone={(m) => { setPending(null); setMsg(m); void data.refresh(); }} />}
-        {pending && !looksLikeParole(pending) && <div className="tip"><p>Restoring replaces all your {course.name} progress on this phone.</p><div className="row"><button type="button" className="btn" onClick={() => void restore()}>Replace my progress</button><button type="button" className="btn quiet" onClick={() => setPending(null)}>Cancel</button></div></div>}
         <p role="status">{msg}</p>
+      </section>
+      <section>
+        <h2>Updates</h2>
+        <p>The app updates inside the icon you have, and your progress stays. You don't need to add it to your home screen again.</p>
+        {data.updateReady ? <button type="button" className="btn" onClick={data.update}>Update now</button> : <button type="button" className="btn quiet" onClick={() => void checkUpdate()}>Check for updates</button>}
+        <p role="status">{!data.updateReady && update}</p>
       </section>
       <section>
         <h2>Offline</h2>

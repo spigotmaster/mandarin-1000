@@ -48,6 +48,8 @@ for q in Q:
         qs+=[(f"q{q['id']}-{n}.e",'en',en_clean(q['situation'].replace('{e}',f['en']))),(f"q{q['id']}-{n}.t",'t',q['patternZh'].replace('{w}',f.get('text') or byi[f['wordId']]['simplified']))]
 S=[('go','Your turn.'),('again','Once more.'),('ready','Drive mode is listening. When you hear the tone, say the phrase out loud.'),('nomic',"Drive mode is playing without listening. Say each phrase out loud in the pause."),('quiet',"I can't hear you, so I've paused. Say something to carry on."),('bye','Drive mode finished.'),('now','Now say.')]
 S+=[(f'score{a}',{0:'Round done. The missed ones will come back.',1:'Round done. One phrase right first time.',10:'All ten right first time. Excellent.'}.get(a,f'Round done. {a} phrases right first time.')) for a in range(11)]
+S+=[('readyw','Flashcards. When you hear the tone, say the word out loud.'),('nomicw','Flashcards, without listening. Say each word out loud in the pause.')]
+S+=[(f'scorew{a}',{1:'Round done. One word right first time.',0:'Round done. The missed ones will come back.',10:'All ten right first time. Excellent.'}.get(a,f'Round done. {a} words right first time.')) for a in range(11)]
 S+=[('test','Sound check. After the tone, repeat this phrase.'),('testok','I can hear you clearly.'),('testno',"I couldn't make that out. Check the volume, or move the phone closer, then try again.")]
 jobs=[(f's.{k}','en',v) for k,v in S]+qs+jobs
 t=time.time();n=0

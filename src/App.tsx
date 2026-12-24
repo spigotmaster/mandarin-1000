@@ -1,4 +1,4 @@
-import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useRegisterSW } from 'virtual:pwa-register/react';
 import { allPacks, travelWords, words, type PackId, type Word } from './content';
 import { db, defaults, loadSettings, saveSettings, type CardRow, type Settings } from './db/db';
@@ -31,6 +31,9 @@ export interface AppData {
   perDay: number;
   plan: Plan;
   refresh: () => Promise<void>;
+  updateReady: boolean;
+  update: () => void;
+  checkUpdate: () => Promise<'new' | 'none' | 'failed'>;
   study: (pack?: PackId, extra?: boolean) => void;
   ask: (pack: PackId) => void;
   drive: () => void;
@@ -61,7 +64,15 @@ export function App() {
   const [placing, setPlacing] = useState<PackId | null>(null);
   const [word, setWord] = useState<Word | null>(null);
   const [driving, setDriving] = useState(false);
-  const { offlineReady: [offlineReady], needRefresh: [needRefresh], updateServiceWorker } = useRegisterSW();
+  const registration = useRef<ServiceWorkerRegistration | undefined>(undefined);
+  const { offlineReady: [offlineReady], needRefresh: [needRefresh], updateServiceWorker } = useRegisterSW({ onRegisteredSW: (_, r) => { registration.current = r; } });
+
+  /** iPhone keeps a home screen app open for days, so it has to look for new versions itself. */
+  const checkUpdate = useCallback(async () => {
+    const r = registration.current;
+    if (!r) return 'failed' as const;
+    try { await r.update(); return r.installing || r.waiting ? ('new' as const) : ('none' as const); } catch { return 'failed' as const; }
+  }, []);
 
   const refresh = useCallback(async () => {
     const [s, c, d] = await Promise.all([loadSettings(), db.cards.toArray(), db.days.toArray()]);
@@ -73,11 +84,11 @@ export function App() {
     refresh().then(() => setReady(true), () => setFailed(true));
     void navigator.storage?.persist?.();
     const onHash = () => setTab(fromHash());
-    const onShow = () => document.visibilityState === 'visible' && setNow(new Date());
+    const onShow = () => { if (document.visibilityState === 'visible') { setNow(new Date()); void checkUpdate(); } };
     addEventListener('hashchange', onHash);
     document.addEventListener('visibilitychange', onShow);
     return () => { removeEventListener('hashchange', onHash); document.removeEventListener('visibilitychange', onShow); };
-  }, [refresh]);
+  }, [refresh, checkUpdate]);
   useEffect(() => { scrollTo(0, 0); }, [tab, settings.welcomed, session, placing, driving]);
 
   const set = useCallback(async (s: Partial<Settings>) => { await saveSettings(s); await refresh(); }, [refresh]);
@@ -94,7 +105,8 @@ export function App() {
     const perDay = !trip ? settings.goal : trip.pace || (travelLeft === 0 && trip.daysLeft > REVIEW_ONLY_DAYS ? settings.goal : 0);
     const begin = (items: Item[]) => { if (items.length) { unlock(); setSession({ items, key: Date.now() }); } };
     return {
-      settings, set, cards, status, days, trip, refresh, perDay,
+      settings, set, cards, status, days, trip, refresh, perDay, checkUpdate,
+      updateReady: needRefresh, update: () => void updateServiceWorker(true),
       progress: Object.fromEntries(allPacks.map((p) => [p.pack, packProgress(p.pack, status)])) as Record<PackId, number>,
       streak: streak(days, today),
       plan: plan({ cards, now, today, perDay }),
@@ -104,7 +116,7 @@ export function App() {
       place: (pack) => { unlock(); setPlacing(pack); },
       openWord: setWord,
     };
-  }, [cards, days, settings, now, refresh, set]);
+  }, [cards, days, settings, now, refresh, set, checkUpdate, needRefresh, updateServiceWorker]);
 
   if (failed) return <main className="screen"><h1>Your progress couldn't be opened</h1><p>Close the app and open it again. If this keeps happening, turn off Private Browsing.</p></main>;
   if (!ready) return null;

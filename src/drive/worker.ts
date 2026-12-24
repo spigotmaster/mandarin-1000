@@ -4,7 +4,7 @@ import { italian, mandarin, type Recogniser, type Strictness } from './recognise
 
 export type ToWorker =
   | { type: 'load'; course: 'zh' | 'it'; wasm: ArrayBuffer; parts: ArrayBuffer[]; info: any }
-  | { type: 'start'; id: number; target: string[]; rate: number; strictness: Strictness }
+  | { type: 'start'; id: number; target: string[]; word: boolean; rate: number; strictness: Strictness }
   | { type: 'sound'; id: number; samples: Float32Array }
   | { type: 'stop' };
 export type FromWorker =
@@ -49,7 +49,7 @@ self.onmessage = async ({ data: m }: MessageEvent<ToWorker>) => {
   } else if (m.type === 'start') {
     while (busy) await new Promise((r) => setTimeout(r, 10)); // let the last check finish before reusing the model
     raw = []; length = checked = 0; rate = m.rate; strictness = m.strictness;
-    recogniser?.start(m.target); turn = m.id;
+    recogniser?.start(m.target, m.word); turn = m.id;
   } else if (m.type === 'sound') {
     if (m.id !== turn) return;
     raw.push(m.samples); length += m.samples.length;

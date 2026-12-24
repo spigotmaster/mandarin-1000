@@ -10,7 +10,8 @@ export interface Heard {
   finished: boolean; // they spoke, then stopped
 }
 export interface Recogniser {
-  start(target: string[]): void;
+  /** `word` is for flashcards, where a single word gives less to go on. */
+  start(target: string[], word?: boolean): void;
   /** `x` is everything recorded since start, at 16 kHz. */
   hear(x: Float32Array, strictness: Strictness): Promise<Heard>;
 }
@@ -22,6 +23,7 @@ const options: ort.InferenceSession.SessionOptions = { executionProviders: ['was
 // ---------- Mandarin: scores the expected phrase directly against the sound ----------
 const CHUNK = 77, STEP = 64, SIZE = 1000;
 export const MANDARIN_PASS: Record<Strictness, number> = { relaxed: -4.6, normal: -3.8, strict: -2.5 };
+export const MANDARIN_WORD: Record<Strictness, number> = { relaxed: -4.8, normal: -4.1, strict: -3 };
 
 export async function mandarin(model: Uint8Array, spellings: Record<string, number[][]>, shapes: Record<string, { type: string; dims: number[] }>): Promise<Recogniser> {
   const s = await ort.InferenceSession.create(model, options);
@@ -33,10 +35,10 @@ export async function mandarin(model: Uint8Array, spellings: Record<string, numb
     const out = await s.run({ x: f32(frames, [1, CHUNK, 80]), ...state });
     return { rows: out.log_probs!.data as Float32Array, state: Object.fromEntries(Object.keys(shapes).map((k) => [k, out[`new_${k}`]!])) };
   };
-  let graph: Graph, state: Record<string, T>, at = 0, rows: Float32Array[] = [];
+  let graph: Graph, pass = MANDARIN_PASS, state: Record<string, T>, at = 0, rows: Float32Array[] = [];
   const join = (a: Float32Array[]) => { const o = new Float32Array(a.reduce((n, x) => n + x.length, 0)); let p = 0; for (const x of a) { o.set(x, p); p += x.length; } return o; };
   return {
-    start(target) { graph = phraseGraph(target, spellings); state = blankState(); at = 0; rows = []; },
+    start(target, word) { pass = word ? MANDARIN_WORD : MANDARIN_PASS; graph = phraseGraph(target, spellings); state = blankState(); at = 0; rows = []; },
     async hear(x, strictness) {
       // Whole chunks are kept. The unfinished end is padded with quiet, scored, then thrown away and redone next time.
       for (let f = kaldiFrames(x, at, false); f.length >= CHUNK * 80; f = f.subarray(STEP * 80)) {
@@ -59,13 +61,14 @@ export async function mandarin(model: Uint8Array, spellings: Record<string, numb
         if (k > 0) { last = t; sounds++; }
       }
       const quiet = x.length / RATE - (last + 1) * 0.04; // one row is 40 ms
-      return { score, right: score >= MANDARIN_PASS[strictness], speech: sounds > 0, finished: sounds > 0 && quiet > 1.6 };
+      return { score, right: score >= pass[strictness], speech: sounds > 0, finished: sounds > 0 && quiet > 1.6 };
     },
   };
 }
 
 // ---------- Italian: writes down what it hears, then compares the letters ----------
 export const ITALIAN_PASS: Record<Strictness, number> = { relaxed: 0.52, normal: 0.6, strict: 0.78 };
+export const ITALIAN_WORD: Record<Strictness, number> = { relaxed: 0.62, normal: 0.68, strict: 0.8 };
 const SOT = 50258, EOT = 50257, IT = 50274, TRANSCRIBE = 50359, NO_TIMES = 50363, VOCAB = 51865, LAYERS = 6, CTX = 448, WIDTH = 512;
 
 export async function italian(encoder: Uint8Array, decoder: Uint8Array, tokens: string[]): Promise<Recogniser> {
@@ -73,7 +76,7 @@ export async function italian(encoder: Uint8Array, decoder: Uint8Array, tokens: 
   const bytes = tokens.map((t) => Uint8Array.from(atob(/^[\w+/]+={0,2}$/.test(t) ? t : ''), (c) => c.charCodeAt(0)));
   // It must spell numbers out, because the phrases do.
   const digits = new Set(bytes.flatMap((b, i) => (b.some((c) => c >= 48 && c <= 57) ? [i] : [])));
-  let want = '', written = '', done = 0;
+  let pass = ITALIAN_PASS, want = '', written = '', done = 0;
   const write = async (x: Float32Array) => {
     const padded = new Float32Array(x.length + 8000 * 2); padded.set(x);
     const mel = whisperMel(padded);
@@ -97,13 +100,13 @@ export async function italian(encoder: Uint8Array, decoder: Uint8Array, tokens: 
     return new TextDecoder().decode(Uint8Array.from(all));
   };
   return {
-    start(target) { want = target.join(' '); written = ''; done = 0; },
+    start(target, word) { pass = word ? ITALIAN_WORD : ITALIAN_PASS; want = target.join(' '); written = ''; done = 0; },
     async hear(x, strictness) {
       const talk = voiceActivity(x), secs = x.length / RATE;
       // Writing it down is slow, so do it once they stop, or every 3 seconds if the noise hides the end.
       if (talk.speech && (talk.quiet > 0.5 || secs - done > 3) && secs - done > 0.4 && done <= secs - talk.quiet + 0.3) { written = await write(x); done = secs; }
       const score = likeness(want, written);
-      return { score, right: score >= ITALIAN_PASS[strictness], speech: talk.speech && plainEnough(written), finished: talk.speech && talk.quiet > 1.4 && done > secs - talk.quiet };
+      return { score, right: score >= pass[strictness], speech: talk.speech && plainEnough(written), finished: talk.speech && talk.quiet > 1.4 && done > secs - talk.quiet };
     },
   };
 }

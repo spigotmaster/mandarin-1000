@@ -57,8 +57,8 @@
   },
   {
    "name": "listen.json",
-   "size": 112298,
-   "hash": "748afa733b"
+   "size": 133886,
+   "hash": "bb1794e99b"
   },
   {
    "name": "model-1.bin",
@@ -72,8 +72,8 @@
   },
   {
    "name": "speech.bin",
-   "size": 257212,
-   "hash": "fc832693ff"
+   "size": 406177,
+   "hash": "666997008b"
   },
   {
    "name": "transport.bin",
@@ -174,8 +174,8 @@
   },
   {
    "name": "speech.bin",
-   "size": 257332,
-   "hash": "c113edb413"
+   "size": 406177,
+   "hash": "9b4254ece1"
   },
   {
    "name": "transport.bin",

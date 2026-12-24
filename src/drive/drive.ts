@@ -161,10 +161,10 @@ export class Drive {
   }
 
   /** Listens until the phrase is said, they stop talking, or time runs out. */
-  private listen(say: string, seconds: number): Promise<{ right: boolean; speech: boolean }> {
+  private listen(say: string, seconds: number, word = false): Promise<{ right: boolean; speech: boolean }> {
     if (this.pausing || this.stopped) return Promise.resolve({ right: false, speech: true });
     const id = ++this.turn, target: string[] = this.info.say ? this.info.say[say] : [say];
-    this.worker!.postMessage({ type: 'start', id, target, rate: this.ctx.sampleRate, strictness: this.strictness } satisfies ToWorker);
+    this.worker!.postMessage({ type: 'start', id, target, word, rate: this.ctx.sampleRate, strictness: this.strictness } satisfies ToWorker);
     return new Promise((done) => {
       let speech = false;
       const end = (right: boolean) => { clearTimeout(timer); this.onSound = this.onHeard = undefined; this.worker?.postMessage({ type: 'stop' } satisfies ToWorker); done({ right, speech }); };
@@ -182,43 +182,44 @@ export class Drive {
   }
 
   private async drill(d: Drill, hooks: Hooks): Promise<Result> {
-    const b = d.pack;
+    const b = d.pack, answer = `${d.clip}.${d.card ? 'w' : 't'}`;
     hooks.view({ step: 'teach', drill: d });
-    if (d.word) {
-      await this.play(b, `${d.key}.m`); await wait(250);
-      if (d.hint) { await this.play(b, `${d.key}.w`); await wait(450); }
+    if (d.card) await this.play(b, `${d.clip}.m`);
+    else if (d.word) {
+      await this.play(b, `${d.clip}.m`); await wait(250);
+      if (d.hint) { await this.play(b, `${d.clip}.w`); await wait(450); }
       await this.play('speech', 'now'); await wait(100);
     }
-    await this.play(b, `${d.key}.e`);
+    if (!d.card) await this.play(b, `${d.clip}.e`);
     const allow = 3.5 + Math.max(3, d.say.length * (course.id === 'zh' ? 0.55 : 0.16)); // time to think, then to say it
     const chance = async (again: boolean) => {
       await this.beep([[880, 0]]);
       hooks.view({ step: 'listen', drill: d, again });
       if (this.mic !== 'on') { await wait((again ? 0 : allow) * 1000); return { right: false, speech: true }; }
-      return this.listen(d.say, allow);
+      return this.listen(d.say, allow, d.card);
     };
     const praise = async () => { hooks.view({ step: 'right', drill: d }); await this.beep([[659, 0], [988, 0.1]]); };
     const first = await chance(false);
     if (this.pausing || this.stopped) return 'missed';
-    if (first.right) { await praise(); await wait(150); await this.play(b, `${d.key}.t`); this.silent = 0; return 'right'; }
+    if (first.right) { await praise(); await wait(150); await this.play(b, answer); this.silent = 0; return 'right'; }
     hooks.view({ step: 'answer', drill: d });
-    if (this.mic !== 'on') { await this.play(b, `${d.key}.t`); await wait(900); await this.play(b, `${d.key}.t`); return 'missed'; }
+    if (this.mic !== 'on') { await this.play(b, answer); await wait(900); await this.play(b, answer); return 'missed'; }
     await this.beep([[330, 0]], 0.18);
-    await this.play(b, `${d.key}.t`); await wait(200);
+    await this.play(b, answer); await wait(200);
     await this.play('speech', 'again');
     const second = await chance(true);
     if (this.pausing || this.stopped) return 'missed';
     this.silent = first.speech || second.speech ? 0 : this.silent + 1;
     if (second.right) { await praise(); return 'heard'; }
     hooks.view({ step: 'missed', drill: d });
-    await this.play(b, `${d.key}.t`);
+    await this.play(b, answer);
     return 'missed';
   }
 
-  async run(hooks: Hooks) {
+  async run(hooks: Hooks, cards = false) {
     try {
       hooks.view({ step: 'intro' });
-      await this.play('speech', this.mic === 'on' ? 'ready' : 'nomic');
+      await this.play('speech', (this.mic === 'on' ? 'ready' : 'nomic') + (cards ? 'w' : ''));
       await wait(500);
       for (;;) {
         const results: Result[] = [], round = hooks.round();
@@ -238,7 +239,7 @@ export class Drive {
           hooks.roundDone(results);
           const right = results.filter((r) => r === 'right').length;
           hooks.view({ step: 'score', right });
-          await this.play('speech', `score${right}`);
+          await this.play('speech', `score${cards ? 'w' : ''}${right}`);
           await wait(1200);
         }
         await this.gate(hooks);
@@ -256,7 +257,7 @@ export class Drive {
   /** Says a phrase and checks it can hear it back. For trying in the parked car. */
   async soundCheck(d: Drill, onListen: () => void) {
     await this.play('speech', 'test'); await wait(200);
-    await this.play(d.pack, `${d.key}.t`); await this.beep([[880, 0]]);
+    await this.play(d.pack, `${d.clip}.t`); await this.beep([[880, 0]]);
     onListen();
     const r = await this.listen(d.say, 7);
     await this.play('speech', r.right ? 'testok' : 'testno');

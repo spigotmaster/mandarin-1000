@@ -41,6 +41,17 @@ describe('rounds', () => {
   it('stays inside one pack', () => {
     expect(nextRound({ cards: [], now: 0, log: emptyLog, seen: new Set(), pack: 'core3' }).every((d) => d.pack === 'core3')).toBe(true);
   });
+  it('makes flashcards of single words, and only repeats missed flashcards there', async () => {
+    const log = { rounds: [], practise: [`w${words[5]!.id}`, `f${words[6]!.id}`] };
+    const r = nextRound({ cards: [], now: 0, log, seen: new Set(), cardsOnly: true });
+    expect(r).toHaveLength(ROUND);
+    expect(r.every((d) => d.key[0] === 'f' && !d.hint && d.say === (d.card ? d.word!.simplified : d.word!.sentence.zh))).toBe(true);
+    expect(drillFor(`f${words.find((w) => w.simplified === '火车')!.id}`)!.card).toBe(true);
+    for (const short of ['书', '地铁']) expect(drillFor(`f${words.find((w) => w.simplified === short)!.id}`)!.card).toBe(false);
+    expect(r.map((d) => d.key)).toContain(`f${words[6]!.id}`);
+    expect(nextRound({ cards: [], now: 0, log, seen: new Set() }).every((d) => !d.card)).toBe(true);
+    expect(trend([{ at: 1, right: 7, heard: 2, missed: 1 }, { at: 2, right: 5, heard: 5, missed: 0, cards: true }], true).recent).toBe(50);
+  });
   it('keeps misses to practise until they are right first time', () => {
     const a = practiseAfter([], [{ key: 'w1', result: 'missed' }, { key: 'w2', result: 'heard' }, { key: 'w3', result: 'right' }]);
     expect(a).toEqual(['w1', 'w2']);
@@ -91,11 +102,11 @@ describe('recordings', () => {
     const ws = JSON.parse(readFileSync(`src/content/${L}/words.json`, 'utf8')), qs = JSON.parse(readFileSync(`src/content/${L}/questions.json`, 'utf8'));
     for (const w of ws) for (const k of 'mwet') expect(has.has(`w${w.id}.${k}`), `w${w.id}.${k}`).toBe(true);
     for (const q of qs) q.fills.forEach((_: unknown, i: number) => { for (const k of 'et') expect(has.has(`q${q.id}-${i}.${k}`)).toBe(true); });
-    for (const s of ['now', 'again', 'ready', 'nomic', 'quiet', 'test', 'testok', 'testno', ...Array.from({ length: 11 }, (_, i) => `score${i}`)]) expect(has.has(s), s).toBe(true);
+    for (const s of ['now', 'again', 'ready', 'nomic', 'quiet', 'test', 'testok', 'testno', 'readyw', 'nomicw', ...Array.from({ length: 11 }, (_, i) => `scorew${i}`), ...Array.from({ length: 11 }, (_, i) => `score${i}`)]) expect(has.has(s), s).toBe(true);
   });
   it('knows how every Mandarin phrase sounds', () => {
     const info = JSON.parse(readFileSync('public/drive/zh/listen.json', 'utf8'));
-    for (const d of [...words.map((w) => drillFor(`w${w.id}`)!), ...questions.flatMap((q) => q.fills.map((_, i) => askDrill(q, i)))]) {
+    for (const d of [...words.map((w) => drillFor(`w${w.id}`)!), ...words.map((w) => drillFor(`f${w.id}`)!), ...questions.flatMap((q) => q.fills.map((_, i) => askDrill(q, i)))]) {
       expect(info.say[d.say], d.key + d.say).toBeDefined(); expect(info.say[d.say].length).toBeGreaterThan(0);
       for (const s of info.say[d.say]) expect(info.spellings[s].length).toBeGreaterThan(0);
     }

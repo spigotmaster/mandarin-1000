@@ -200,3 +200,9 @@ button { cursor: pointer; touch-action: manipulation; }
 .drive-list li { display: grid; padding: .55rem 0; border-bottom: 2px solid var(--shade); }
 .drive-list .zh { font-size: 1.15rem; font-weight: 650; }
 .drive-list span:last-child { color: var(--muted); }
+
+.flashcard { width: min(100%, 22rem); min-height: 15rem; display: grid; align-content: center; gap: .8rem; padding: 1.5rem 1rem; background: var(--card, #fff); border-radius: 18px; border-bottom: 5px solid var(--shade); text-align: center; }
+.flashcard.turned { animation: turn .25s ease-out; }
+.flashcard-word { font-size: clamp(2.2rem, 12vw, 3.4rem); line-height: 1.2; font-weight: 700; overflow-wrap: anywhere; }
+@keyframes turn { from { transform: rotateY(70deg); } }
+@media (prefers-reduced-motion: reduce) { .flashcard.turned { animation: none; } }

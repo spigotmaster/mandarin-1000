@@ -49,7 +49,8 @@ Add new words at the end of a pack. Word ids come from their position and saved 
 It plays a phrase in English, listens, and marks what you said. Everything runs on the phone, with no server.
 
 - `src/drive/lesson.ts` picks the phrases, `drive.ts` runs the conversation, `recogniser.ts` listens (in `worker.ts`), `match.ts` compares.
-- It asks for whole phrases because single words are too short to recognise over road noise.
+- Phrases suit driving, because they are recognised most reliably over road noise. Flashcards ask for single words.
+- Mandarin flashcards ask for one-syllable words inside their phrase, along with a few longer words the recogniser mishears (`UNSURE` in `lesson.ts`).
 - Mandarin is scored directly against the expected phrase, ignoring tones. Italian is written down by Whisper, then compared by letters.
 - A right answer without a hint counts as a review. Misses never count against a word, since they may only be noise.
 - The files in `public/drive` are downloaded only when someone sets up Drive mode. `src/drive/manifest.json` lists them.

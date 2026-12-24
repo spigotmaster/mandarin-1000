@@ -84,7 +84,7 @@ describe('saving', () => {
     await expect(importBackup(file.replace('"skill":"listen"', '"skill":"nope"'))).rejects.toThrow('nothing was changed');
     expect(await db.cards.toArray()).toEqual(before);
     await db.cards.clear();
-    expect(await importBackup(file)).toBe(1);
+    expect(await importBackup(file)).toEqual([{ course: 'zh', words: 1 }]);
     expect(await db.cards.toArray()).toEqual(before);
   });
 });
