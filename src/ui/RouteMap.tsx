@@ -1,11 +1,7 @@
+import { course } from '../course';
 import { cities, type PackId } from '../content';
 
-// x, y, then where the label sits
-const at: Record<string, [number, number, 'right' | 'left' | 'below' | 'above']> = {
-  beijing: [226, 42, 'right'], xian: [158, 84, 'left'], chengdu: [104, 144, 'left'],
-  guangzhou: [172, 200, 'below'], hangzhou: [246, 176, 'right'], shanghai: [306, 118, 'above'],
-};
-const pts = cities.map((c) => at[c.id]!);
+const pts = cities.map((c) => c.at);
 const R = 15;
 const C = 2 * Math.PI * R;
 
@@ -27,10 +23,10 @@ export function RouteMap({ progress, plane }: { progress: Record<PackId, number>
   const label = cities.map((c) => `${c.city}: ${`${Math.round(progress[c.pack] * 100)}%`}`).join(', ');
   const p = plane === undefined ? undefined : along(plane);
   return (
-    <svg viewBox="20 8 330 246" className="route" role="img" aria-label={`Your route. ${label}`}>
+    <svg viewBox="20 8 330 250" className="route" role="img" aria-label={`Your route. ${label}`}>
       <polyline points={pts.map((q) => `${q[0]},${q[1]}`).join(' ')} className="route-line" />
       {cities.map((c) => {
-        const [x, y, side] = at[c.id]!;
+        const [x, y, side] = c.at;
         const v = progress[c.pack];
         const tx = side === 'right' ? x + 25 : side === 'left' ? x - 25 : x, ty = side === 'below' ? y + 33 : side === 'above' ? y - 39 : y - 1;
         const anchor = side === 'right' ? 'start' : side === 'left' ? 'end' : 'middle';
@@ -39,7 +35,7 @@ export function RouteMap({ progress, plane }: { progress: Record<PackId, number>
             <circle cx={x} cy={y} r={R} className="stop-base" />
             <circle cx={x} cy={y} r={R} className="stop-ring" strokeDasharray={`${v * C} ${C}`} transform={`rotate(-90 ${x} ${y})`} />
             <circle cx={x} cy={y} r={v >= 1 ? 9 : 4} className="stop-dot" />
-            <text textAnchor={anchor}><tspan x={tx} y={ty} className="stop-name">{c.city}</tspan><tspan x={tx} y={ty + 15} className="stop-zh" lang="zh-Hans">{c.zh}</tspan></text>
+            <text textAnchor={anchor}><tspan x={tx} y={ty} className="stop-name">{c.city}</tspan><tspan x={tx} y={ty + 15} className="stop-zh" lang={course.lang}>{c.zh}</tspan></text>
           </g>
         );
       })}

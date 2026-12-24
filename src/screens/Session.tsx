@@ -1,10 +1,11 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { AppData } from '../App';
-import { allPacks, checkTyped, cities, lineOf, markTone, plainPinyin, questions, topicOf, wordById, words, type PackId, type Word } from '../content';
+import { course } from '../course';
+import { allPacks, blanked, checkTyped, cities, lineOf, markTone, plainPinyin, questions, short, spoken, topicOf, wordById, words, type PackId, type Word } from '../content';
 import { db, finishDay, introduce, saveAnswer } from '../db/db';
 import { packProgress, statuses } from '../progress/status';
 import { toRating } from '../schedule/schedule';
-import { choices, gapChoices, itemWord, requeue, shuffle, toneChoices, type Item } from '../session/queue';
+import { articleChoices, choices, gapChoices, itemWord, requeue, shuffle, toneChoices, type Item } from '../session/queue';
 import { Icon, Pinyin, Play, Zh } from '../ui/parts';
 import { Postcard, type Card as PostcardInfo } from '../ui/Postcard';
 import { canHear, chime, hush, say } from '../ui/sound';
@@ -76,13 +77,13 @@ export function Session({ items, data, onDone }: { items: Item[]; data: AppData;
 }
 
 function Intro({ word, onNext }: { word: Word; onNext: () => void }) {
-  useEffect(() => { say(word.simplified); }, [word]);
+  useEffect(() => { say(spoken(word)); }, [word]);
   return (
     <>
       <div className="stage">
         <p className="ask-line">New word</p>
         <Zh className="hero-zh">{word.simplified}</Zh>
-        <p className="hero-py"><Pinyin word={word} /> <Play text={word.simplified} /></p>
+        <p className="hero-py"><Pinyin word={word} /> <Play text={spoken(word)} /></p>
         <p className="hero-en">{word.meaning}</p>
         <Example word={word} />
       </div>
@@ -94,7 +95,7 @@ function Intro({ word, onNext }: { word: Word; onNext: () => void }) {
 const Example = ({ word }: { word: Word }) => (
   <div className="example">
     <p><Zh>{word.sentence.zh}</Zh> <Play text={word.sentence.zh} label="Play sentence" /></p>
-    <p className="muted">{word.sentence.pinyin}</p>
+    {word.sentence.pinyin && <p className="muted">{word.sentence.pinyin}</p>}
     <p>{word.sentence.en}</p>
   </div>
 );
@@ -123,23 +124,24 @@ function Choose({ item, onNext }: { item: CardItem; onNext: (r: Result) => void 
   const [heard] = useState(canHear);
   const options = useMemo(() => {
     if (form === 'tone') return toneChoices(word).map((s) => ({ node: s.map(markTone).join('') as ReactNode, ok: s.join() === word.syllables.join() }));
+    if (form === 'article') return articleChoices().map((x) => ({ node: x as ReactNode, ok: x === word.article }));
     const by = (w: Word) => (form === 'gap' ? w.simplified : w.meaning);
     const list = form === 'gap' ? gapChoices(word) : choices(word, by);
     return list.map((w) => ({ node: form === 'gap' ? <Zh>{w.simplified}</Zh> : w.meaning, ok: w.id === word.id }));
   }, [word, form]);
-  useEffect(() => { if (skill === 'listen') say(word.simplified); }, [word, skill]);
+  useEffect(() => { if (skill === 'listen') say(spoken(word)); }, [word, skill]);
 
-  const pick = (i: number) => { if (picked === null) { setPicked(i); if (skill === 'read') say(form === 'gap' ? word.sentence.zh : word.simplified); } };
+  const pick = (i: number) => { if (picked === null) { setPicked(i); if (skill === 'read') say(form === 'gap' ? word.sentence.zh : spoken(word)); } };
   const ok = picked !== null && options[picked]!.ok;
-  const prompt = form === 'tone' ? 'Which tones did you hear?' : form === 'gap' ? 'Fill the gap' : skill === 'listen' ? 'What did you hear?' : 'What does this mean?';
+  const prompt = form === 'tone' ? 'Which tones did you hear?' : form === 'article' ? 'Which article goes with this?' : form === 'gap' ? 'Fill the gap' : skill === 'listen' ? 'What did you hear?' : 'What does this mean?';
   return (
     <>
       <div className="stage">
         <p className="ask-line">{prompt}</p>
-        {skill === 'listen' ? (heard ? <Play text={word.simplified} big /> : <><p className="hero-py">{word.pinyin}</p><p className="muted">There's no Chinese voice on this phone, so here's the pinyin.</p></>)
-          : form === 'gap' ? <><p className="gap-line"><Zh>{word.sentence.zh.replace(word.simplified, '＿＿')}</Zh></p><p>{word.sentence.en}</p></>
+        {skill === 'listen' ? (heard ? <Play text={spoken(word)} big /> : <><p className="hero-py">{word.pinyin || word.simplified}</p><p className="muted">There's no {course.name} voice on this phone, so here it is in writing.</p></>)
+          : form === 'gap' ? <><p className="gap-line"><Zh>{blanked(word)}</Zh></p><p>{word.sentence.en}</p></>
           : <Zh className="hero-zh">{word.simplified}</Zh>}
-        {skill === 'read' && form === 'meaning' && picked === null && (hint ? <p className="hero-py"><Pinyin word={word} /></p> : <button type="button" className="link" onClick={() => setHint(true)}>Show pinyin</button>)}
+        {course.id === 'zh' && skill === 'read' && form === 'meaning' && picked === null && (hint ? <p className="hero-py"><Pinyin word={word} /></p> : <button type="button" className="link" onClick={() => setHint(true)}>Show pinyin</button>)}
       </div>
       <div className={form === 'meaning' ? 'options' : 'options two'}>
         {options.map((o, i) => (
@@ -167,7 +169,7 @@ function TypeIt({ word, onNext }: { word: Word; onNext: (r: Result) => void }) {
   const [ok, setOk] = useState<boolean | null>(null);
   const input = useRef<HTMLInputElement>(null);
   useEffect(() => { input.current?.focus(); }, []);
-  const finish = (v: boolean) => { setOk(v); input.current?.blur(); say(word.simplified); };
+  const finish = (v: boolean) => { setOk(v); input.current?.blur(); say(spoken(word)); };
   const check = () => {
     const t = text.trim();
     if (!t || ok !== null) return;
@@ -175,7 +177,7 @@ function TypeIt({ word, onNext }: { word: Word; onNext: (r: Result) => void }) {
     if (r === 'same') return finish(true);
     if (r) { setText(''); return setNudge(`${r.other.simplified} means something similar. Try another word.`); }
     const a = plainPinyin(t);
-    if (!nudged.current && a && near(a, plainPinyin(word.pinyin))) { nudged.current = true; return setNudge('Very close. Check your spelling.'); }
+    if (!nudged.current && a && near(a, plainPinyin(course.id === 'zh' ? word.pinyin : word.simplified))) { nudged.current = true; return setNudge('Very close. Check your spelling.'); }
     finish(false);
   };
   return (
@@ -185,11 +187,11 @@ function TypeIt({ word, onNext }: { word: Word; onNext: (r: Result) => void }) {
         <p className="hero-en huge">{word.meaning}</p>
         <form onSubmit={(e) => { e.preventDefault(); check(); }}>
           <input ref={input} className="type-in" value={text} onChange={(e) => { setText(e.target.value); setNudge(null); }} readOnly={ok !== null}
-            placeholder="Pinyin or characters" aria-label={`Mandarin for ${word.meaning}, in pinyin or characters`} autoCapitalize="none" autoCorrect="off" autoComplete="off" spellCheck={false} enterKeyHint="done" />
+            placeholder={course.typeHint} aria-label={`${course.name} for ${word.meaning}`} autoCapitalize="none" autoCorrect="off" autoComplete="off" spellCheck={false} enterKeyHint="done" />
         </form>
         <div className="reveal" aria-live="polite">
           {nudge && ok === null ? <p>{nudge}</p>
-            : hint ? <p>It has {word.simplified.length} {word.simplified.length === 1 ? 'character' : 'characters'} and starts with <Zh>{word.simplified[0]}</Zh></p>
+            : hint ? <p>It has {word.simplified.length} {course.id === 'zh' ? 'character' : 'letter'}{word.simplified.length === 1 ? '' : 's'} and starts with <Zh>{word.simplified[0]}</Zh></p>
             : ok === null && <button type="button" className="link" onClick={() => setHint(true)}>Give me a hint</button>}
         </div>
       </div>
@@ -207,7 +209,7 @@ function Ask({ item, onNext }: { item: Extract<Item, { kind: 'ask' }>; onNext: (
   const { question: q, fill } = item;
   const f = q.fills[fill]!;
   const word = wordById.get(f.wordId)!;
-  const zh = q.patternZh.replaceAll('{w}', word.simplified);
+  const zh = q.patternZh.replaceAll('{w}', f.text ?? word.simplified);
   const pyRaw = q.patternPinyin.replaceAll('{p}', word.pinyin);
   const py = pyRaw.charAt(0).toUpperCase() + pyRaw.slice(1);
   const [stage, setStage] = useState<'say' | 'compare' | 'reply'>('say');
@@ -220,9 +222,9 @@ function Ask({ item, onNext }: { item: Extract<Item, { kind: 'ask' }>; onNext: (
   if (stage !== 'reply') return (
     <>
       <div className="stage">
-        <p className="ask-line">Say this out loud in Mandarin</p>
+        <p className="ask-line">Say this out loud in {course.name}</p>
         <p className="hero-en huge">{q.situation.replace('{e}', f.en)}</p>
-        {stage === 'compare' && <div className="example pop"><p className="ask-zh"><Zh>{zh}</Zh> <Play text={zh} /></p><p className="muted">{py}</p></div>}
+        {stage === 'compare' && <div className="example pop"><p className="ask-zh"><Zh>{zh}</Zh> <Play text={zh} /></p>{py && <p className="muted">{py}</p>}</div>}
       </div>
       <div className="actions">
         {stage === 'say' ? <button type="button" className="btn" onClick={() => { setStage('compare'); say(zh); }}>Show answer</button> : (
@@ -278,7 +280,7 @@ function Finish({ data, onDone }: { data: AppData; onDone: () => void }) {
       {after && after.moved.length > 0 ? (
         <>
           <p>{after.moved.length} {after.moved.length === 1 ? 'word' : 'words'} moved forward.</p>
-          <div className="wall">{after.moved.map((w, i) => <span key={w.id} className={`tile ${lineOf(w.pack)} ${grown ? 'learning' : 'new'}`} style={{ transitionDelay: `${i * 70}ms` }}><Zh>{w.simplified.slice(0, 3)}</Zh></span>)}</div>
+          <div className="wall">{after.moved.map((w, i) => <span key={w.id} className={`tile ${lineOf(w.pack)} ${grown ? 'learning' : 'new'}`} style={{ transitionDelay: `${i * 70}ms` }}><Zh>{short(w)}</Zh></span>)}</div>
         </>
       ) : <p>Your words are a little stronger.</p>}
       {touched.map((c) => (

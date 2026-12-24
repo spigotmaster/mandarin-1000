@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { AppData } from '../App';
-import { cities, coreSets, words, wordsIn, type PackId, type Word } from '../content';
+import { cities, coreSets, short, words, wordsIn, type PackId, type Word } from '../content';
 import { Sheet, Zh } from '../ui/parts';
 import { Postcard, type Card } from '../ui/Postcard';
 import { WordSheet } from './WordSheet';
@@ -12,7 +12,7 @@ export function Progress({ data, word, setWord }: { data: AppData; word: Word | 
     <div className="wall">
       {wordsIn(pack).map((w) => (
         <button key={w.id} type="button" className={`tile ${data.status.get(w.id)}`} onClick={() => setWord(w)} aria-label={`${w.meaning}, ${data.status.get(w.id)}`}>
-          <Zh>{w.simplified.slice(0, 3)}</Zh>
+          <Zh>{short(w)}</Zh>
         </button>
       ))}
     </div>

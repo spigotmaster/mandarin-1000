@@ -1,11 +1,15 @@
 import 'fake-indexeddb/auto';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { Rating } from 'ts-fsrs';
-import { allPacks, checkTyped, isTravel, markTone, plainPinyin, questions, searchWords, similar, toneParts, travelWords, wordById, words, wordsIn } from './content';
-import { db, exportBackup, importBackup, introduce, markKnown, saveAnswer } from './db/db';
+import { loadContent } from './content/raw';
 import { dayKey, streak, tripPlan } from './progress/days';
-import { statuses } from './progress/status';
-import { buildQueue, choices, gapChoices, itemWord, pickForm, plan, requeue, toneChoices, type Item } from './session/queue';
+import type { Item } from './session/queue';
+
+await loadContent('zh');
+const { allPacks, checkTyped, isTravel, markTone, plainPinyin, questions, searchWords, similar, toneParts, travelWords, wordById, words, wordsIn } = await import('./content');
+const { db, exportBackup, importBackup, introduce, markKnown, saveAnswer } = await import('./db/db');
+const { statuses } = await import('./progress/status');
+const { buildQueue, choices, gapChoices, itemWord, pickForm, plan, requeue, toneChoices } = await import('./session/queue');
 
 const now = new Date(2027, 0, 4, 9);
 beforeEach(async () => { await Promise.all([db.cards.clear(), db.reviews.clear(), db.days.clear(), db.settings.clear()]); });

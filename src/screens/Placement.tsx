@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { AppData } from '../App';
-import { lineOf, topicOf, wordsIn, type PackId, type Word } from '../content';
+import { lineOf, spoken, topicOf, wordsIn, type PackId, type Word } from '../content';
 import { markKnown } from '../db/db';
 import { Icon, Pinyin, Zh } from '../ui/parts';
 import { say } from '../ui/sound';
@@ -43,7 +43,7 @@ export function Placement({ pack, data, onDone }: { pack: PackId; data: AppData;
         {shown ? (
           <><button type="button" className="btn" onClick={() => void next(true)}>I was right</button><button type="button" className="btn quiet" onClick={() => void next(false)}>I was wrong</button></>
         ) : (
-          <><button type="button" className="btn" onClick={() => { setShown(true); say(w.simplified); }}>I know it</button><button type="button" className="btn quiet" onClick={() => void next(false)}>Not sure</button></>
+          <><button type="button" className="btn" onClick={() => { setShown(true); say(spoken(w)); }}>I know it</button><button type="button" className="btn quiet" onClick={() => void next(false)}>Not sure</button></>
         )}
       </div>
     </main>

@@ -1,3 +1,5 @@
+import { course } from '../course';
+
 let ctx: AudioContext | undefined;
 let voice: SpeechSynthesisVoice | undefined;
 let rate = 0.9;
@@ -8,17 +10,17 @@ const norm = (l: string) => l.replace('_', '-').toLowerCase();
 
 function pickVoice() {
   const all = synth?.getVoices() ?? [];
-  const zh = all.filter((v) => ['zh-cn', 'zh-hans-cn', 'cmn-hans-cn', 'zh'].includes(norm(v.lang)));
-  // Apple also ships character voices for Chinese that are hard to learn from.
-  const plain = zh.filter((v) => !/eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley/i.test(v.name));
-  voice = plain.find((v) => /premium|enhanced/i.test(v.name)) ?? plain.find((v) => /ting-?ting/i.test(v.name)) ?? plain[0] ?? zh[0];
+  const mine = all.filter((v) => course.voices.includes(norm(v.lang)));
+  // Apple also ships character voices that are hard to learn from.
+  const plain = mine.filter((v) => !/eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley/i.test(v.name));
+  voice = plain.find((v) => /premium|enhanced/i.test(v.name)) ?? plain.find((v) => course.bestVoice.test(v.name)) ?? plain[0] ?? mine[0];
 }
 pickVoice();
 synth?.addEventListener?.('voiceschanged', pickVoice);
 
 export const configureSound = (o: { speed: number; sound: boolean }) => { rate = o.speed; effects = o.sound; };
 
-/** The list can be empty for a moment after opening, so only an explicit list without Chinese counts as "no". */
+/** The list can be empty for a moment after opening, so only an explicit list without the language counts as "no". */
 export function canHear() {
   if (!synth) return false;
   pickVoice();
@@ -39,7 +41,7 @@ export function say(zh: string, slow = false) {
   pickVoice();
   synth.cancel();
   const u = new SpeechSynthesisUtterance(zh);
-  u.lang = 'zh-CN';
+  u.lang = course.lang;
   if (voice) u.voice = voice;
   u.rate = slow ? rate * 0.65 : rate;
   synth.speak(u);

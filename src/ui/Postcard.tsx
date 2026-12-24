@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { course } from '../course';
 import type { City } from '../content';
 
 export type Card = { kind: 'city'; city: City } | { kind: 'words'; count: number };
@@ -8,7 +9,12 @@ const W = 1080, H = 1350;
 function draw(c: CanvasRenderingContext2D, card: Card) {
   const colour = colours[card.kind === 'city' ? card.city.pack : 'words']!;
   const zhFont = "'PingFang SC','Noto Sans SC','Noto Sans CJK SC',sans-serif";
-  const text = (s: string, x: number, y: number, font: string, fill = '#fff') => { c.font = font; c.fillStyle = fill; c.fillText(s, x, y); };
+  const text = (s: string, x: number, y: number, font: string, fill = '#fff') => {
+    // Long names shrink to fit the card.
+    let f = font;
+    for (c.font = f; c.measureText(s).width > W - x - 70; c.font = f) f = f.replace(/(\d+)px/, (_, n) => `${n - 6}px`);
+    c.fillStyle = fill; c.fillText(s, x, y);
+  };
   c.fillStyle = colour;
   c.fillRect(0, 0, W, H);
   // A metro line running off both edges, with this stop reached.
@@ -18,14 +24,14 @@ function draw(c: CanvasRenderingContext2D, card: Card) {
   c.fillStyle = colour; c.beginPath(); c.arc(560, 750, 36, 0, 7); c.fill();
   c.textBaseline = 'alphabetic';
   if (card.kind === 'city') {
-    text(card.city.zh, 80, 380, `700 290px ${zhFont}`);
-    text(card.city.city, 90, 500, "800 84px 'Overpass Variable',sans-serif");
+    text(card.city.zh || card.city.city, 80, 380, course.id === 'zh' ? `700 290px ${zhFont}` : "800 260px 'Overpass Variable',sans-serif");
+    if (card.city.zh) text(card.city.city, 90, 500, "800 84px 'Overpass Variable',sans-serif");
     text('All 50 words strong', 90, 1190, "800 72px 'Overpass Variable',sans-serif");
     text(card.city.topic, 90, 1270, "500 50px 'Overpass Variable',sans-serif");
   } else {
     text(`${card.count}`, 76, 380, "800 330px 'Overpass Variable',sans-serif");
-    text('strong Mandarin words', 90, 500, "800 72px 'Overpass Variable',sans-serif");
-    text('加油！', 86, 1230, `700 130px ${zhFont}`);
+    text(`strong ${course.name} words`, 90, 500, "800 72px 'Overpass Variable',sans-serif");
+    text(course.cheer, 86, 1230, `700 130px ${zhFont}`);
   }
 }
 

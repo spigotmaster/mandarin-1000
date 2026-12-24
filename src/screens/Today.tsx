@@ -1,6 +1,8 @@
 import type { AppData } from '../App';
+import { course } from '../course';
 import { cities, coreSets, lineOf, words, wordsIn, type PackId } from '../content';
 import { Icon } from '../ui/parts';
+import { LanguageSwitch } from '../ui/LanguageSwitch';
 import { RouteMap } from '../ui/RouteMap';
 
 const plural = (n: number, w: string) => `${n} ${w}${n === 1 ? '' : 's'}`;
@@ -19,8 +21,9 @@ export function Today({ data }: { data: AppData }) {
   const nextDue = Math.min(...cards.map((c) => c.due));
   return (
     <>
+      <LanguageSwitch />
       <header className="top">
-        <h1>{trip ? (trip.landed ? 'Enjoy China' : `${plural(trip.daysLeft, 'day')} until you fly`) : 'Your route'}</h1>
+        <h1>{trip ? (trip.landed ? course.landed : `${plural(trip.daysLeft, 'day')} until you fly`) : 'Your route'}</h1>
         <a href="#/settings" className="icon-btn" aria-label="Settings"><Icon name="gear" /></a>
       </header>
       <RouteMap progress={data.progress} plane={trip?.plane} />

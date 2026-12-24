@@ -1,4 +1,4 @@
-/** Local calendar day, so a late session or a flight to China counts on the day you see on your phone. */
+/** Local calendar day, so a late session or a flight overseas counts on the day you see on your phone. */
 export function dayKey(d: Date): string {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 }

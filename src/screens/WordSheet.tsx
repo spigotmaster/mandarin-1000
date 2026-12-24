@@ -1,5 +1,5 @@
 import type { AppData } from '../App';
-import { topicOf, type Word } from '../content';
+import { spoken, topicOf, type Word } from '../content';
 import { Pinyin, Play, Sheet, Zh } from '../ui/parts';
 import { say } from '../ui/sound';
 
@@ -10,13 +10,13 @@ export function WordSheet({ word, data, onClose }: { word: Word; data: AppData; 
   return (
     <Sheet title={word.meaning} onClose={onClose}>
       <Zh className="hero-zh">{word.simplified}</Zh>
-      <p className="hero-py"><Pinyin word={word} /> <Play text={word.simplified} label="Play word" /></p>
+      <p className="hero-py"><Pinyin word={word} /> <Play text={spoken(word)} label="Play word" /></p>
       <p className="hero-en">{word.meaning}</p>
       {word.measureWord && <p className="muted">Counted with <Zh>{word.measureWord}</Zh></p>}
       {word.traditional !== word.simplified && <p className="muted">Traditional <span lang="zh-Hant" className="zh">{word.traditional}</span></p>}
       <div className="example">
         <p><Zh>{word.sentence.zh}</Zh> <Play text={word.sentence.zh} label="Play sentence" /></p>
-        <p className="muted">{word.sentence.pinyin}</p>
+        {word.sentence.pinyin && <p className="muted">{word.sentence.pinyin}</p>}
         <p>{word.sentence.en}</p>
         <button type="button" className="link" onClick={() => say(word.sentence.zh, true)}>Play slowly</button>
       </div>

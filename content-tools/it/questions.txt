@@ -1,0 +1,67 @@
+# pattern ({w} is the gap) | situation ({e} is the English for the gap) | fills: word=text in the gap=English;... | reply | reply meaning
+@transport
+Dov'è {w}?|Ask where {e} is.|stazione=la stazione=the train station;biglietteria=la biglietteria=the ticket office;binario=il binario cinque=platform five;deposito bagagli=il deposito bagagli=the left luggage office|Sempre dritto, poi a destra.|Straight on, then right.
+A che ora parte {w}?|Ask what time {e} leaves.|treno=il treno=the train;autobus=l'autobus=the bus;traghetto=il traghetto=the ferry;volo=il volo=the flight|Tra dieci minuti.|In ten minutes.
+Vorrei un biglietto {w}.|Say you'd like {e} ticket.|prima classe=di prima classe=a first-class;seconda classe=di seconda classe=a second-class;andata=di sola andata=a one-way;andata e ritorno=di andata e ritorno=a return|Per quale giorno?|For which day?
+Ho perso {w}.|Say you've lost or missed {e}.|coincidenza=la coincidenza=your connection;passaporto=il passaporto=your passport;zaino=lo zaino=your backpack;treno=il treno=the train|Non si preoccupi, La aiuto io.|Don't worry, I'll help you.
+Quanto ci vuole {w}?|Ask how long it takes {e}.|taxi=in taxi=by taxi;aeroporto=per l'aeroporto=to get to the airport;bicicletta=in bicicletta=by bicycle;autobus=in autobus=by bus|Circa mezz'ora, se non c'è traffico.|About half an hour, if there's no traffic.
+Questo {w} va in centro?|Ask if this {e} goes to the centre.|autobus=autobus=bus;tram=tram=tram;treno=treno=train|No, deve prendere il numero otto.|No, you need to take the number eight.
+Il treno è {w}?|Ask if the train is {e}.|in orario=in orario=on time;in ritardo=in ritardo=late;cancellato=cancellato=cancelled|C'è un ritardo di venti minuti.|There's a twenty-minute delay.
+Vorrei {w} una macchina.|Say you'd like to {e} a car.|noleggiare=noleggiare=hire|Per quanti giorni?|For how many days?
+Dove posso {w}?|Ask where you can {e}.|timbrare=timbrare il biglietto=validate your ticket;cambiare treno=cambiare treno=change trains;benzina=fare benzina=get petrol|Laggiù, vicino all'entrata.|Over there, near the entrance.
+C'è un posto vicino {w}?|Ask if there's a seat by {e}.|finestrino=al finestrino=the window;corridoio=al corridoio=the aisle|Mi dispiace, il treno è pieno.|I'm sorry, the train is full.
+@hotel
+Vorrei {w} per due notti.|Say you'd like {e} for two nights.|camera singola=una camera singola=a single room;camera doppia=una camera doppia=a double room;balcone=una camera con balcone=a room with a balcony;vista sul mare=una camera con vista sul mare=a room with a sea view|Ha già una prenotazione?|Do you already have a booking?
+A che ora {w}?|Ask what time {e}.|colazione=è la colazione=breakfast is;fare il check-in=posso fare il check-in=you can check in;lasciare la camera=devo lasciare la camera=you have to check out|Dalle sette alle dieci.|From seven to ten.
+C'è {w} in camera?|Ask if there's {e} in the room.|frigorifero=un frigorifero=a fridge;cassaforte=una cassaforte=a safe;asciugacapelli=un asciugacapelli=a hairdryer;aria condizionata=l'aria condizionata=air conditioning|Sì, in tutte le camere.|Yes, in all the rooms.
+{w} non funziona.|Say that {e} isn't working.|doccia=La doccia=the shower;riscaldamento=Il riscaldamento=the heating;ascensore=L'ascensore=the lift;wifi=Il wifi=the wifi;televisione=La televisione=the television|Mando subito qualcuno.|I'll send someone right away.
+Posso avere {w}?|Ask if you can have {e}.|asciugamano=un altro asciugamano=another towel;cuscino=un altro cuscino=another pillow;coperta=una coperta=a blanket;chiave=la chiave=the key|Certo, glielo porto subito.|Of course, I'll bring it to you right away.
+Qual è {w}?|Ask what {e} is.|password=la password del wifi=the wifi password;piano=il piano=the floor|È scritto sulla chiave.|It's written on the key.
+La camera è {w}.|Tell reception the room is {e}.|rumoroso=rumorosa=noisy;sporco=sporca=dirty|Mi dispiace, gliene do un'altra.|I'm sorry, I'll give you another one.
+È {w}?|Ask if {e} is included.|colazione=inclusa la colazione=breakfast;tassa di soggiorno=inclusa la tassa di soggiorno=the tourist tax|No, si paga a parte.|No, you pay separately.
+Potete {w}?|Ask if they can {e}.|riparare=riparare la lampada=repair the lamp;lenzuola=cambiare le lenzuola=change the sheets|Sì, lo facciamo stamattina.|Yes, we'll do it this morning.
+Mi manca {w}.|Say you don't have any {e} in the room.|carta igienica=la carta igienica=toilet paper;sapone=il sapone=soap|Arrivo subito.|I'll be right there.
+@food
+Vorrei {w}, per favore.|Order {e}.|pizza=una pizza=a pizza;insalata=un'insalata=a salad;gelato=un gelato=an ice cream;birra=una birra=a beer;cappuccino=un cappuccino=a cappuccino|Certo. Altro?|Of course. Anything else?
+Possiamo avere {w}?|Ask if you can have {e}.|menù=il menù=the menu;conto=il conto=the bill;pane=del pane=some bread;bicchiere=un altro bicchiere=another glass|Arrivo subito.|I'll be right with you.
+Mi porta {w}?|Ask the waiter to bring you {e}.|forchetta=una forchetta=a fork;coltello=un coltello=a knife;cucchiaio=un cucchiaio=a spoon;sale=il sale=the salt|Ecco a Lei.|Here you are.
+Non mangio {w}.|Say you don't eat {e}.|carne=carne=meat;pesce=pesce=fish;maiale=maiale=pork;frutti di mare=frutti di mare=seafood;formaggio=formaggio=cheese|Allora Le consiglio la pasta al pomodoro.|Then I recommend the pasta with tomato sauce.
+C'è {w} dentro?|Ask if there is {e} in it.|uovo=uovo=egg;manzo=manzo=beef;prosciutto=prosciutto=ham;zucchero=zucchero=sugar|Chiedo in cucina.|I'll ask in the kitchen.
+Sono {w}.|Tell the waiter you're {e}.|vegetariano=vegetariano=vegetarian;allergico=allergico alle noci=allergic to nuts|Nessun problema, abbiamo molti piatti adatti.|No problem, we have lots of suitable dishes.
+È molto {w}?|Ask if it's very {e}.|piccante=piccante=spicy;dolce=dolce=sweet|Solo un po'.|Just a little.
+Cosa consiglia come {w}?|Ask what they recommend for {e}.|antipasto=antipasto=a starter;primo=primo=a first course;contorno=contorno=a side dish;dolce=dolce=dessert|Oggi abbiamo un piatto speciale.|We have a special today.
+Un {w} da portare via.|Order a {e} to take away.|panino=panino=sandwich;gelato=gelato=ice cream;cappuccino=cappuccino=cappuccino|Sono tre euro e cinquanta.|That's three euros fifty.
+Può consigliarmi {w}?|Ask someone to recommend {e}.|ristorante=un ristorante=a restaurant;trattoria=una trattoria=a small, simple restaurant;bar=un bar=a café|Ce n'è uno ottimo qui vicino.|There's an excellent one near here.
+@shopping
+Quanto costa {w}?|Ask how much {e} is.|borsa=questa borsa=this bag;giacca=questa giacca=this jacket;ombrello=questo ombrello=this umbrella;cappello=questo cappello=this hat|Costa trenta euro.|It's thirty euros.
+Posso pagare {w}?|Ask if you can pay {e}.|carta di credito=con la carta di credito=by credit card;contanti=in contanti=in cash;cassa=alla cassa=at the checkout|Sì, nessun problema.|Yes, no problem.
+Posso provare {w}?|Ask if you can try on {e}.|camicia=questa camicia=this shirt;pantaloni=questi pantaloni=these trousers;gonna=questa gonna=this skirt;scarpe=queste scarpe=these shoes;cappotto=questo cappotto=this coat|Certo, il camerino è lì.|Of course, the fitting room is there.
+Dov'è {w} più vicino?|Ask where the nearest {e} is.|bancomat=il bancomat=ATM;supermercato=il supermercato=supermarket;tabaccaio=il tabaccaio=tobacconist;ufficio postale=l'ufficio postale=post office|In fondo alla strada.|At the end of the street.
+Mi può fare {w}?|Ask if they can give you {e}.|sconto=uno sconto=a discount;scontrino=lo scontrino=a receipt|Vediamo che cosa posso fare.|Let's see what I can do.
+Cerco {w}.|Say you're looking for {e}.|regalo=un regalo=a present;maglietta=una maglietta=a T-shirt;occhiali da sole=gli occhiali da sole=sunglasses;caricabatterie=un caricabatterie=a charger|Di che colore?|What colour?
+Avete {w}?|Ask if they have {e}.|scheda SIM=schede SIM=SIM cards;taglia=una taglia più grande=a bigger size;cartolina=cartoline=postcards;francobollo=francobolli=stamps|No, li abbiamo finiti.|No, we've run out.
+È troppo {w}.|Say it's too {e}.|costoso=costoso=expensive|C'è un modello più economico.|There's a cheaper model.
+Il negozio è {w}?|Ask if the shop is {e}.|aperto=aperto=open;chiuso=chiuso=closed|Apriamo alle quattro.|We open at four.
+Non ho {w}.|Say you don't have {e}.|spiccioli=spiccioli=any small change;contanti=contanti=any cash;sacchetto=un sacchetto=a bag;portafoglio=il portafoglio=your wallet|Non fa niente.|It doesn't matter.
+@directions
+Scusi, dov'è {w}?|Politely ask where {e} is.|museo=il museo=the museum;duomo=il duomo=the cathedral;uscita=l'uscita=the exit;ufficio turistico=l'ufficio turistico=the tourist office;spiaggia=la spiaggia=the beach|Giri a sinistra al semaforo.|Turn left at the traffic lights.
+Come arrivo {w}?|Ask how to get to {e}.|centro storico=al centro storico=the old town;castello=al castello=the castle;parco=al parco=the park;fiume=al fiume=the river|Può andare a piedi, è vicino.|You can walk, it's close.
+Devo girare {w}?|Ask if you should turn {e}.|a destra=a destra=right;a sinistra=a sinistra=left|No, vada sempre dritto.|No, keep going straight on.
+È {w}?|Ask if it's {e}.|lontano da qui=lontano da qui=far from here;gratuito=gratuito=free;di fronte=di fronte al museo=opposite the museum|No, sono cinque minuti.|No, it's five minutes.
+A che ora apre {w}?|Ask what time {e} opens.|museo=il museo=the museum;mostra=la mostra=the exhibition;castello=il castello=the castle;torre=la torre=the tower|Alle nove, ma il lunedì è chiuso.|At nine, but it's closed on Mondays.
+Vorrei {w}.|Say you'd like {e}.|biglietto d'ingresso=un biglietto d'ingresso=an entry ticket;cartina=una cartina=a map;visita guidata=una visita guidata=a guided tour|La prossima comincia alle undici.|The next one starts at eleven.
+Può farci {w}?|Ask someone to take {e} of you both.|foto=una foto=a photo|Certo! Sorridete!|Of course! Smile!
+{w}. Mi può aiutare?|Say you're {e} and ask for help.|mi sono perso=Mi sono perso=lost|Dove deve andare?|Where do you need to go?
+Me lo può mostrare {w}?|Ask someone to show you {e}.|mappa=sulla mappa=on the map;cartina=sulla cartina=on the paper map|Guardi, noi siamo qui.|Look, we're here.
+Ci si può andare {w}?|Ask if you can get there {e}.|a piedi=a piedi=on foot|Sì, è una bella passeggiata.|Yes, it's a nice walk.
+@health
+Ho {w}.|Tell the doctor you have {e}.|mal di testa=mal di testa=a headache;mal di pancia=mal di pancia=a stomach ache;mal di gola=mal di gola=a sore throat;febbre=la febbre=a fever;raffreddore=il raffreddore=a cold|Da quanto tempo?|For how long?
+Ho bisogno di {w}.|Say you need {e}.|medico=un medico=a doctor;ambulanza=un'ambulanza=an ambulance;interprete=un interprete=an interpreter|Chiamo subito.|I'll call right away.
+Dov'è {w} più vicino?|Ask where the nearest {e} is.|ospedale=l'ospedale=hospital;pronto soccorso=il pronto soccorso=emergency department|È a due strade da qui.|It's two streets from here.
+Ha qualcosa per {w}?|Ask a pharmacist for something for {e}.|tosse=la tosse=a cough;mal di denti=il mal di denti=toothache;nausea=la nausea=nausea;scottatura=una scottatura=sunburn;diarrea=la diarrea=diarrhoea|Prenda queste due volte al giorno.|Take these twice a day.
+Mi fa male {w}.|Say your {e} hurts.|schiena=la schiena=back;ginocchio=il ginocchio=knee;caviglia=la caviglia=ankle;gola=la gola=throat;pancia=la pancia=tummy|Mi faccia vedere.|Let me see.
+Avete {w}?|Ask if they have {e}.|cerotto=dei cerotti=plasters;antidolorifico=degli antidolorifici=painkillers;crema solare=della crema solare=sun cream|Sì. È allergico a qualche medicina?|Yes. Are you allergic to any medicine?
+Vorrei fare {w}.|Say you'd like to file {e}.|denuncia=una denuncia=a police report|Mi racconti che cosa è successo.|Tell me what happened.
+{w}. Chiamate qualcuno!|Shout "{e}" and tell people to call someone.|aiuto=Aiuto=Help;emergenza=È un'emergenza=It's an emergency|Sto chiamando adesso!|I'm calling now!
+Scusi, {w}.|Say sorry, {e}.|non capisco=non capisco=you don't understand|Non si preoccupi, parlo piano.|Don't worry, I'll speak slowly.
+Può parlare {w}?|Ask someone to speak {e}.|più lentamente=più lentamente=more slowly|Certo, mi scusi.|Of course, sorry.

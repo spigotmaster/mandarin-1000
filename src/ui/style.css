@@ -169,3 +169,17 @@ button { cursor: pointer; touch-action: manipulation; }
 @keyframes rise { from { transform: translateY(24px); opacity: 0; } }
 @keyframes pop { 40% { transform: scale(1.03); } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+.langs { display: flex; gap: .3rem; background: var(--shade); border-radius: 12px; padding: 4px; }
+.langs button { flex: 1; min-height: 44px; border: 0; border-radius: 9px; background: none; color: var(--muted); font-weight: 700; }
+.langs [aria-pressed='true'] { background: var(--card); color: var(--ink); }
+.course-it .zh, .course-it .stop-zh { font-family: inherit; }
+.course-it .hero-zh { font-size: clamp(2.1rem, 11vw, 3.3rem); font-weight: 750; letter-spacing: -.01em; overflow-wrap: anywhere; text-wrap: balance; }
+.course-it .welcome-zh { font-size: clamp(2.6rem, 14vw, 4rem); font-weight: 850; letter-spacing: -.02em; }
+.course-it .word-list button { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; }
+.course-it .word-list .zh { font-size: 1.1rem; font-weight: 700; overflow-wrap: anywhere; }
+.course-it .word-list .pinyin { display: none; }
+.course-it .wall { grid-template-columns: repeat(auto-fill, minmax(5.6rem, 1fr)); }
+.course-it .tile { font-size: .82rem; line-height: 1.15; padding: .2rem; overflow-wrap: anywhere; }
+.course-it .check-grid .zh { font-size: 1.1rem; font-weight: 700; }
+.course-it .answer .zh { font-weight: 750; }

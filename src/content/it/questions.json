@@ -1,0 +1,1707 @@
+[
+ {
+  "id": 1001,
+  "pack": "transport",
+  "situation": "Ask where {e} is.",
+  "patternZh": "Dov'è {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 1002,
+    "text": "la stazione",
+    "en": "the train station"
+   },
+   {
+    "wordId": 1008,
+    "text": "la biglietteria",
+    "en": "the ticket office"
+   },
+   {
+    "wordId": 1009,
+    "text": "il binario cinque",
+    "en": "platform five"
+   },
+   {
+    "wordId": 1036,
+    "text": "il deposito bagagli",
+    "en": "the left luggage office"
+   }
+  ],
+  "reply": {
+   "zh": "Sempre dritto, poi a destra.",
+   "en": "Straight on, then right."
+  }
+ },
+ {
+  "id": 1002,
+  "pack": "transport",
+  "situation": "Ask what time {e} leaves.",
+  "patternZh": "A che ora parte {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 1001,
+    "text": "il treno",
+    "en": "the train"
+   },
+   {
+    "wordId": 1005,
+    "text": "l'autobus",
+    "en": "the bus"
+   },
+   {
+    "wordId": 1047,
+    "text": "il traghetto",
+    "en": "the ferry"
+   },
+   {
+    "wordId": 1029,
+    "text": "il volo",
+    "en": "the flight"
+   }
+  ],
+  "reply": {
+   "zh": "Tra dieci minuti.",
+   "en": "In ten minutes."
+  }
+ },
+ {
+  "id": 1003,
+  "pack": "transport",
+  "situation": "Say you'd like {e} ticket.",
+  "patternZh": "Vorrei un biglietto {w}.",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 1016,
+    "text": "di prima classe",
+    "en": "a first-class"
+   },
+   {
+    "wordId": 1017,
+    "text": "di seconda classe",
+    "en": "a second-class"
+   },
+   {
+    "wordId": 1014,
+    "text": "di sola andata",
+    "en": "a one-way"
+   },
+   {
+    "wordId": 1015,
+    "text": "di andata e ritorno",
+    "en": "a return"
+   }
+  ],
+  "reply": {
+   "zh": "Per quale giorno?",
+   "en": "For which day?"
+  }
+ },
+ {
+  "id": 1004,
+  "pack": "transport",
+  "situation": "Say you've lost or missed {e}.",
+  "patternZh": "Ho perso {w}.",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 1018,
+    "text": "la coincidenza",
+    "en": "your connection"
+   },
+   {
+    "wordId": 1032,
+    "text": "il passaporto",
+    "en": "your passport"
+   },
+   {
+    "wordId": 1035,
+    "text": "lo zaino",
+    "en": "your backpack"
+   },
+   {
+    "wordId": 1001,
+    "text": "il treno",
+    "en": "the train"
+   }
+  ],
+  "reply": {
+   "zh": "Non si preoccupi, La aiuto io.",
+   "en": "Don't worry, I'll help you."
+  }
+ },
+ {
+  "id": 1005,
+  "pack": "transport",
+  "situation": "Ask how long it takes {e}.",
+  "patternZh": "Quanto ci vuole {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 1037,
+    "text": "in taxi",
+    "en": "by taxi"
+   },
+   {
+    "wordId": 1027,
+    "text": "per l'aeroporto",
+    "en": "to get to the airport"
+   },
+   {
+    "wordId": 1046,
+    "text": "in bicicletta",
+    "en": "by bicycle"
+   },
+   {
+    "wordId": 1005,
+    "text": "in autobus",
+    "en": "by bus"
+   }
+  ],
+  "reply": {
+   "zh": "Circa mezz'ora, se non c'è traffico.",
+   "en": "About half an hour, if there's no traffic."
+  }
+ },
+ {
+  "id": 1006,
+  "pack": "transport",
+  "situation": "Ask if this {e} goes to the centre.",
+  "patternZh": "Questo {w} va in centro?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 1005,
+    "text": "autobus",
+    "en": "bus"
+   },
+   {
+    "wordId": 1006,
+    "text": "tram",
+    "en": "tram"
+   },
+   {
+    "wordId": 1001,
+    "text": "treno",
+    "en": "train"
+   }
+  ],
+  "reply": {
+   "zh": "No, deve prendere il numero otto.",
+   "en": "No, you need to take the number eight."
+  }
+ },
+ {
+  "id": 1007,
+  "pack": "transport",
+  "situation": "Ask if the train is {e}.",
+  "patternZh": "Il treno è {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 1020,
+    "text": "in orario",
+    "en": "on time"
+   },
+   {
+    "wordId": 1021,
+    "text": "in ritardo",
+    "en": "late"
+   },
+   {
+    "wordId": 1023,
+    "text": "cancellato",
+    "en": "cancelled"
+   }
+  ],
+  "reply": {
+   "zh": "C'è un ritardo di venti minuti.",
+   "en": "There's a twenty-minute delay."
+  }
+ },
+ {
+  "id": 1008,
+  "pack": "transport",
+  "situation": "Say you'd like to {e} a car.",
+  "patternZh": "Vorrei {w} una macchina.",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 1044,
+    "text": "noleggiare",
+    "en": "hire"
+   }
+  ],
+  "reply": {
+   "zh": "Per quanti giorni?",
+   "en": "For how many days?"
+  }
+ },
+ {
+  "id": 1009,
+  "pack": "transport",
+  "situation": "Ask where you can {e}.",
+  "patternZh": "Dove posso {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 1025,
+    "text": "timbrare il biglietto",
+    "en": "validate your ticket"
+   },
+   {
+    "wordId": 1050,
+    "text": "cambiare treno",
+    "en": "change trains"
+   },
+   {
+    "wordId": 1042,
+    "text": "fare benzina",
+    "en": "get petrol"
+   }
+  ],
+  "reply": {
+   "zh": "Laggiù, vicino all'entrata.",
+   "en": "Over there, near the entrance."
+  }
+ },
+ {
+  "id": 1010,
+  "pack": "transport",
+  "situation": "Ask if there's a seat by {e}.",
+  "patternZh": "C'è un posto vicino {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 1012,
+    "text": "al finestrino",
+    "en": "the window"
+   },
+   {
+    "wordId": 1013,
+    "text": "al corridoio",
+    "en": "the aisle"
+   }
+  ],
+  "reply": {
+   "zh": "Mi dispiace, il treno è pieno.",
+   "en": "I'm sorry, the train is full."
+  }
+ },
+ {
+  "id": 2001,
+  "pack": "hotel",
+  "situation": "Say you'd like {e} for two nights.",
+  "patternZh": "Vorrei {w} per due notti.",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 2003,
+    "text": "una camera singola",
+    "en": "a single room"
+   },
+   {
+    "wordId": 2004,
+    "text": "una camera doppia",
+    "en": "a double room"
+   },
+   {
+    "wordId": 2035,
+    "text": "una camera con balcone",
+    "en": "a room with a balcony"
+   },
+   {
+    "wordId": 2036,
+    "text": "una camera con vista sul mare",
+    "en": "a room with a sea view"
+   }
+  ],
+  "reply": {
+   "zh": "Ha già una prenotazione?",
+   "en": "Do you already have a booking?"
+  }
+ },
+ {
+  "id": 2002,
+  "pack": "hotel",
+  "situation": "Ask what time {e}.",
+  "patternZh": "A che ora {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 2011,
+    "text": "è la colazione",
+    "en": "breakfast is"
+   },
+   {
+    "wordId": 2045,
+    "text": "posso fare il check-in",
+    "en": "you can check in"
+   },
+   {
+    "wordId": 2046,
+    "text": "devo lasciare la camera",
+    "en": "you have to check out"
+   }
+  ],
+  "reply": {
+   "zh": "Dalle sette alle dieci.",
+   "en": "From seven to ten."
+  }
+ },
+ {
+  "id": 2003,
+  "pack": "hotel",
+  "situation": "Ask if there's {e} in the room.",
+  "patternZh": "C'è {w} in camera?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 2033,
+    "text": "un frigorifero",
+    "en": "a fridge"
+   },
+   {
+    "wordId": 2034,
+    "text": "una cassaforte",
+    "en": "a safe"
+   },
+   {
+    "wordId": 2021,
+    "text": "un asciugacapelli",
+    "en": "a hairdryer"
+   },
+   {
+    "wordId": 2025,
+    "text": "l'aria condizionata",
+    "en": "air conditioning"
+   }
+  ],
+  "reply": {
+   "zh": "Sì, in tutte le camere.",
+   "en": "Yes, in all the rooms."
+  }
+ },
+ {
+  "id": 2004,
+  "pack": "hotel",
+  "situation": "Say that {e} isn't working.",
+  "patternZh": "{w} non funziona.",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 2014,
+    "text": "La doccia",
+    "en": "the shower"
+   },
+   {
+    "wordId": 2026,
+    "text": "Il riscaldamento",
+    "en": "the heating"
+   },
+   {
+    "wordId": 2009,
+    "text": "L'ascensore",
+    "en": "the lift"
+   },
+   {
+    "wordId": 2027,
+    "text": "Il wifi",
+    "en": "the wifi"
+   },
+   {
+    "wordId": 2032,
+    "text": "La televisione",
+    "en": "the television"
+   }
+  ],
+  "reply": {
+   "zh": "Mando subito qualcuno.",
+   "en": "I'll send someone right away."
+  }
+ },
+ {
+  "id": 2005,
+  "pack": "hotel",
+  "situation": "Ask if you can have {e}.",
+  "patternZh": "Posso avere {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 2016,
+    "text": "un altro asciugamano",
+    "en": "another towel"
+   },
+   {
+    "wordId": 2022,
+    "text": "un altro cuscino",
+    "en": "another pillow"
+   },
+   {
+    "wordId": 2023,
+    "text": "una coperta",
+    "en": "a blanket"
+   },
+   {
+    "wordId": 2007,
+    "text": "la chiave",
+    "en": "the key"
+   }
+  ],
+  "reply": {
+   "zh": "Certo, glielo porto subito.",
+   "en": "Of course, I'll bring it to you right away."
+  }
+ },
+ {
+  "id": 2006,
+  "pack": "hotel",
+  "situation": "Ask what {e} is.",
+  "patternZh": "Qual è {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 2028,
+    "text": "la password del wifi",
+    "en": "the wifi password"
+   },
+   {
+    "wordId": 2008,
+    "text": "il piano",
+    "en": "the floor"
+   }
+  ],
+  "reply": {
+   "zh": "È scritto sulla chiave.",
+   "en": "It's written on the key."
+  }
+ },
+ {
+  "id": 2007,
+  "pack": "hotel",
+  "situation": "Tell reception the room is {e}.",
+  "patternZh": "La camera è {w}.",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 2038,
+    "text": "rumorosa",
+    "en": "noisy"
+   },
+   {
+    "wordId": 2040,
+    "text": "sporca",
+    "en": "dirty"
+   }
+  ],
+  "reply": {
+   "zh": "Mi dispiace, gliene do un'altra.",
+   "en": "I'm sorry, I'll give you another one."
+  }
+ },
+ {
+  "id": 2008,
+  "pack": "hotel",
+  "situation": "Ask if {e} is included.",
+  "patternZh": "È {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 2011,
+    "text": "inclusa la colazione",
+    "en": "breakfast"
+   },
+   {
+    "wordId": 2048,
+    "text": "inclusa la tassa di soggiorno",
+    "en": "the tourist tax"
+   }
+  ],
+  "reply": {
+   "zh": "No, si paga a parte.",
+   "en": "No, you pay separately."
+  }
+ },
+ {
+  "id": 2009,
+  "pack": "hotel",
+  "situation": "Ask if they can {e}.",
+  "patternZh": "Potete {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 2042,
+    "text": "riparare la lampada",
+    "en": "repair the lamp"
+   },
+   {
+    "wordId": 2024,
+    "text": "cambiare le lenzuola",
+    "en": "change the sheets"
+   }
+  ],
+  "reply": {
+   "zh": "Sì, lo facciamo stamattina.",
+   "en": "Yes, we'll do it this morning."
+  }
+ },
+ {
+  "id": 2010,
+  "pack": "hotel",
+  "situation": "Say you don't have any {e} in the room.",
+  "patternZh": "Mi manca {w}.",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 2018,
+    "text": "la carta igienica",
+    "en": "toilet paper"
+   },
+   {
+    "wordId": 2017,
+    "text": "il sapone",
+    "en": "soap"
+   }
+  ],
+  "reply": {
+   "zh": "Arrivo subito.",
+   "en": "I'll be right there."
+  }
+ },
+ {
+  "id": 3001,
+  "pack": "food",
+  "situation": "Order {e}.",
+  "patternZh": "Vorrei {w}, per favore.",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 3015,
+    "text": "una pizza",
+    "en": "a pizza"
+   },
+   {
+    "wordId": 3021,
+    "text": "un'insalata",
+    "en": "a salad"
+   },
+   {
+    "wordId": 3033,
+    "text": "un gelato",
+    "en": "an ice cream"
+   },
+   {
+    "wordId": 3041,
+    "text": "una birra",
+    "en": "a beer"
+   },
+   {
+    "wordId": 3042,
+    "text": "un cappuccino",
+    "en": "a cappuccino"
+   }
+  ],
+  "reply": {
+   "zh": "Certo. Altro?",
+   "en": "Of course. Anything else?"
+  }
+ },
+ {
+  "id": 3002,
+  "pack": "food",
+  "situation": "Ask if you can have {e}.",
+  "patternZh": "Possiamo avere {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 3005,
+    "text": "il menù",
+    "en": "the menu"
+   },
+   {
+    "wordId": 3007,
+    "text": "il conto",
+    "en": "the bill"
+   },
+   {
+    "wordId": 3016,
+    "text": "del pane",
+    "en": "some bread"
+   },
+   {
+    "wordId": 3038,
+    "text": "un altro bicchiere",
+    "en": "another glass"
+   }
+  ],
+  "reply": {
+   "zh": "Arrivo subito.",
+   "en": "I'll be right with you."
+  }
+ },
+ {
+  "id": 3003,
+  "pack": "food",
+  "situation": "Ask the waiter to bring you {e}.",
+  "patternZh": "Mi porta {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 3043,
+    "text": "una forchetta",
+    "en": "a fork"
+   },
+   {
+    "wordId": 3044,
+    "text": "un coltello",
+    "en": "a knife"
+   },
+   {
+    "wordId": 3045,
+    "text": "un cucchiaio",
+    "en": "a spoon"
+   },
+   {
+    "wordId": 3036,
+    "text": "il sale",
+    "en": "the salt"
+   }
+  ],
+  "reply": {
+   "zh": "Ecco a Lei.",
+   "en": "Here you are."
+  }
+ },
+ {
+  "id": 3004,
+  "pack": "food",
+  "situation": "Say you don't eat {e}.",
+  "patternZh": "Non mangio {w}.",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 3026,
+    "text": "carne",
+    "en": "meat"
+   },
+   {
+    "wordId": 3024,
+    "text": "pesce",
+    "en": "fish"
+   },
+   {
+    "wordId": 3029,
+    "text": "maiale",
+    "en": "pork"
+   },
+   {
+    "wordId": 3025,
+    "text": "frutti di mare",
+    "en": "seafood"
+   },
+   {
+    "wordId": 3017,
+    "text": "formaggio",
+    "en": "cheese"
+   }
+  ],
+  "reply": {
+   "zh": "Allora Le consiglio la pasta al pomodoro.",
+   "en": "Then I recommend the pasta with tomato sauce."
+  }
+ },
+ {
+  "id": 3005,
+  "pack": "food",
+  "situation": "Ask if there is {e} in it.",
+  "patternZh": "C'è {w} dentro?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 3030,
+    "text": "uovo",
+    "en": "egg"
+   },
+   {
+    "wordId": 3028,
+    "text": "manzo",
+    "en": "beef"
+   },
+   {
+    "wordId": 3018,
+    "text": "prosciutto",
+    "en": "ham"
+   },
+   {
+    "wordId": 3035,
+    "text": "zucchero",
+    "en": "sugar"
+   }
+  ],
+  "reply": {
+   "zh": "Chiedo in cucina.",
+   "en": "I'll ask in the kitchen."
+  }
+ },
+ {
+  "id": 3006,
+  "pack": "food",
+  "situation": "Tell the waiter you're {e}.",
+  "patternZh": "Sono {w}.",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 3046,
+    "text": "vegetariano",
+    "en": "vegetarian"
+   },
+   {
+    "wordId": 3047,
+    "text": "allergico alle noci",
+    "en": "allergic to nuts"
+   }
+  ],
+  "reply": {
+   "zh": "Nessun problema, abbiamo molti piatti adatti.",
+   "en": "No problem, we have lots of suitable dishes."
+  }
+ },
+ {
+  "id": 3007,
+  "pack": "food",
+  "situation": "Ask if it's very {e}.",
+  "patternZh": "È molto {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 3048,
+    "text": "piccante",
+    "en": "spicy"
+   },
+   {
+    "wordId": 3013,
+    "text": "dolce",
+    "en": "sweet"
+   }
+  ],
+  "reply": {
+   "zh": "Solo un po'.",
+   "en": "Just a little."
+  }
+ },
+ {
+  "id": 3008,
+  "pack": "food",
+  "situation": "Ask what they recommend for {e}.",
+  "patternZh": "Cosa consiglia come {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 3010,
+    "text": "antipasto",
+    "en": "a starter"
+   },
+   {
+    "wordId": 3011,
+    "text": "primo",
+    "en": "a first course"
+   },
+   {
+    "wordId": 3012,
+    "text": "contorno",
+    "en": "a side dish"
+   },
+   {
+    "wordId": 3013,
+    "text": "dolce",
+    "en": "dessert"
+   }
+  ],
+  "reply": {
+   "zh": "Oggi abbiamo un piatto speciale.",
+   "en": "We have a special today."
+  }
+ },
+ {
+  "id": 3009,
+  "pack": "food",
+  "situation": "Order a {e} to take away.",
+  "patternZh": "Un {w} da portare via.",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 3019,
+    "text": "panino",
+    "en": "sandwich"
+   },
+   {
+    "wordId": 3033,
+    "text": "gelato",
+    "en": "ice cream"
+   },
+   {
+    "wordId": 3042,
+    "text": "cappuccino",
+    "en": "cappuccino"
+   }
+  ],
+  "reply": {
+   "zh": "Sono tre euro e cinquanta.",
+   "en": "That's three euros fifty."
+  }
+ },
+ {
+  "id": 3010,
+  "pack": "food",
+  "situation": "Ask someone to recommend {e}.",
+  "patternZh": "Può consigliarmi {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 3001,
+    "text": "un ristorante",
+    "en": "a restaurant"
+   },
+   {
+    "wordId": 3002,
+    "text": "una trattoria",
+    "en": "a small, simple restaurant"
+   },
+   {
+    "wordId": 3003,
+    "text": "un bar",
+    "en": "a café"
+   }
+  ],
+  "reply": {
+   "zh": "Ce n'è uno ottimo qui vicino.",
+   "en": "There's an excellent one near here."
+  }
+ },
+ {
+  "id": 4001,
+  "pack": "shopping",
+  "situation": "Ask how much {e} is.",
+  "patternZh": "Quanto costa {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 4025,
+    "text": "questa borsa",
+    "en": "this bag"
+   },
+   {
+    "wordId": 4033,
+    "text": "questa giacca",
+    "en": "this jacket"
+   },
+   {
+    "wordId": 4037,
+    "text": "questo ombrello",
+    "en": "this umbrella"
+   },
+   {
+    "wordId": 4036,
+    "text": "questo cappello",
+    "en": "this hat"
+   }
+  ],
+  "reply": {
+   "zh": "Costa trenta euro.",
+   "en": "It's thirty euros."
+  }
+ },
+ {
+  "id": 4002,
+  "pack": "shopping",
+  "situation": "Ask if you can pay {e}.",
+  "patternZh": "Posso pagare {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 4016,
+    "text": "con la carta di credito",
+    "en": "by credit card"
+   },
+   {
+    "wordId": 4015,
+    "text": "in contanti",
+    "en": "in cash"
+   },
+   {
+    "wordId": 4014,
+    "text": "alla cassa",
+    "en": "at the checkout"
+   }
+  ],
+  "reply": {
+   "zh": "Sì, nessun problema.",
+   "en": "Yes, no problem."
+  }
+ },
+ {
+  "id": 4003,
+  "pack": "shopping",
+  "situation": "Ask if you can try on {e}.",
+  "patternZh": "Posso provare {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 4029,
+    "text": "questa camicia",
+    "en": "this shirt"
+   },
+   {
+    "wordId": 4031,
+    "text": "questi pantaloni",
+    "en": "these trousers"
+   },
+   {
+    "wordId": 4032,
+    "text": "questa gonna",
+    "en": "this skirt"
+   },
+   {
+    "wordId": 4035,
+    "text": "queste scarpe",
+    "en": "these shoes"
+   },
+   {
+    "wordId": 4034,
+    "text": "questo cappotto",
+    "en": "this coat"
+   }
+  ],
+  "reply": {
+   "zh": "Certo, il camerino è lì.",
+   "en": "Of course, the fitting room is there."
+  }
+ },
+ {
+  "id": 4004,
+  "pack": "shopping",
+  "situation": "Ask where the nearest {e} is.",
+  "patternZh": "Dov'è {w} più vicino?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 4017,
+    "text": "il bancomat",
+    "en": "ATM"
+   },
+   {
+    "wordId": 4002,
+    "text": "il supermercato",
+    "en": "supermarket"
+   },
+   {
+    "wordId": 4004,
+    "text": "il tabaccaio",
+    "en": "tobacconist"
+   },
+   {
+    "wordId": 4045,
+    "text": "l'ufficio postale",
+    "en": "post office"
+   }
+  ],
+  "reply": {
+   "zh": "In fondo alla strada.",
+   "en": "At the end of the street."
+  }
+ },
+ {
+  "id": 4005,
+  "pack": "shopping",
+  "situation": "Ask if they can give you {e}.",
+  "patternZh": "Mi può fare {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 4012,
+    "text": "uno sconto",
+    "en": "a discount"
+   },
+   {
+    "wordId": 4024,
+    "text": "lo scontrino",
+    "en": "a receipt"
+   }
+  ],
+  "reply": {
+   "zh": "Vediamo che cosa posso fare.",
+   "en": "Let's see what I can do."
+  }
+ },
+ {
+  "id": 4006,
+  "pack": "shopping",
+  "situation": "Say you're looking for {e}.",
+  "patternZh": "Cerco {w}.",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 4042,
+    "text": "un regalo",
+    "en": "a present"
+   },
+   {
+    "wordId": 4030,
+    "text": "una maglietta",
+    "en": "a T-shirt"
+   },
+   {
+    "wordId": 4038,
+    "text": "gli occhiali da sole",
+    "en": "sunglasses"
+   },
+   {
+    "wordId": 4047,
+    "text": "un caricabatterie",
+    "en": "a charger"
+   }
+  ],
+  "reply": {
+   "zh": "Di che colore?",
+   "en": "What colour?"
+  }
+ },
+ {
+  "id": 4007,
+  "pack": "shopping",
+  "situation": "Ask if they have {e}.",
+  "patternZh": "Avete {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 4048,
+    "text": "schede SIM",
+    "en": "SIM cards"
+   },
+   {
+    "wordId": 4039,
+    "text": "una taglia più grande",
+    "en": "a bigger size"
+   },
+   {
+    "wordId": 4043,
+    "text": "cartoline",
+    "en": "postcards"
+   },
+   {
+    "wordId": 4044,
+    "text": "francobolli",
+    "en": "stamps"
+   }
+  ],
+  "reply": {
+   "zh": "No, li abbiamo finiti.",
+   "en": "No, we've run out."
+  }
+ },
+ {
+  "id": 4008,
+  "pack": "shopping",
+  "situation": "Say it's too {e}.",
+  "patternZh": "È troppo {w}.",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 4010,
+    "text": "costoso",
+    "en": "expensive"
+   }
+  ],
+  "reply": {
+   "zh": "C'è un modello più economico.",
+   "en": "There's a cheaper model."
+  }
+ },
+ {
+  "id": 4009,
+  "pack": "shopping",
+  "situation": "Ask if the shop is {e}.",
+  "patternZh": "Il negozio è {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 4049,
+    "text": "aperto",
+    "en": "open"
+   },
+   {
+    "wordId": 4050,
+    "text": "chiuso",
+    "en": "closed"
+   }
+  ],
+  "reply": {
+   "zh": "Apriamo alle quattro.",
+   "en": "We open at four."
+  }
+ },
+ {
+  "id": 4010,
+  "pack": "shopping",
+  "situation": "Say you don't have {e}.",
+  "patternZh": "Non ho {w}.",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 4022,
+    "text": "spiccioli",
+    "en": "any small change"
+   },
+   {
+    "wordId": 4015,
+    "text": "contanti",
+    "en": "any cash"
+   },
+   {
+    "wordId": 4026,
+    "text": "un sacchetto",
+    "en": "a bag"
+   },
+   {
+    "wordId": 4027,
+    "text": "il portafoglio",
+    "en": "your wallet"
+   }
+  ],
+  "reply": {
+   "zh": "Non fa niente.",
+   "en": "It doesn't matter."
+  }
+ },
+ {
+  "id": 5001,
+  "pack": "directions",
+  "situation": "Politely ask where {e} is.",
+  "patternZh": "Scusi, dov'è {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 5014,
+    "text": "il museo",
+    "en": "the museum"
+   },
+   {
+    "wordId": 5015,
+    "text": "il duomo",
+    "en": "the cathedral"
+   },
+   {
+    "wordId": 5026,
+    "text": "l'uscita",
+    "en": "the exit"
+   },
+   {
+    "wordId": 5049,
+    "text": "l'ufficio turistico",
+    "en": "the tourist office"
+   },
+   {
+    "wordId": 5020,
+    "text": "la spiaggia",
+    "en": "the beach"
+   }
+  ],
+  "reply": {
+   "zh": "Giri a sinistra al semaforo.",
+   "en": "Turn left at the traffic lights."
+  }
+ },
+ {
+  "id": 5002,
+  "pack": "directions",
+  "situation": "Ask how to get to {e}.",
+  "patternZh": "Come arrivo {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 5013,
+    "text": "al centro storico",
+    "en": "the old town"
+   },
+   {
+    "wordId": 5016,
+    "text": "al castello",
+    "en": "the castle"
+   },
+   {
+    "wordId": 5019,
+    "text": "al parco",
+    "en": "the park"
+   },
+   {
+    "wordId": 5046,
+    "text": "al fiume",
+    "en": "the river"
+   }
+  ],
+  "reply": {
+   "zh": "Può andare a piedi, è vicino.",
+   "en": "You can walk, it's close."
+  }
+ },
+ {
+  "id": 5003,
+  "pack": "directions",
+  "situation": "Ask if you should turn {e}.",
+  "patternZh": "Devo girare {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 5001,
+    "text": "a destra",
+    "en": "right"
+   },
+   {
+    "wordId": 5002,
+    "text": "a sinistra",
+    "en": "left"
+   }
+  ],
+  "reply": {
+   "zh": "No, vada sempre dritto.",
+   "en": "No, keep going straight on."
+  }
+ },
+ {
+  "id": 5004,
+  "pack": "directions",
+  "situation": "Ask if it's {e}.",
+  "patternZh": "È {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 5050,
+    "text": "lontano da qui",
+    "en": "far from here"
+   },
+   {
+    "wordId": 5033,
+    "text": "gratuito",
+    "en": "free"
+   },
+   {
+    "wordId": 5012,
+    "text": "di fronte al museo",
+    "en": "opposite the museum"
+   }
+  ],
+  "reply": {
+   "zh": "No, sono cinque minuti.",
+   "en": "No, it's five minutes."
+  }
+ },
+ {
+  "id": 5005,
+  "pack": "directions",
+  "situation": "Ask what time {e} opens.",
+  "patternZh": "A che ora apre {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 5014,
+    "text": "il museo",
+    "en": "the museum"
+   },
+   {
+    "wordId": 5023,
+    "text": "la mostra",
+    "en": "the exhibition"
+   },
+   {
+    "wordId": 5016,
+    "text": "il castello",
+    "en": "the castle"
+   },
+   {
+    "wordId": 5017,
+    "text": "la torre",
+    "en": "the tower"
+   }
+  ],
+  "reply": {
+   "zh": "Alle nove, ma il lunedì è chiuso.",
+   "en": "At nine, but it's closed on Mondays."
+  }
+ },
+ {
+  "id": 5006,
+  "pack": "directions",
+  "situation": "Say you'd like {e}.",
+  "patternZh": "Vorrei {w}.",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 5024,
+    "text": "un biglietto d'ingresso",
+    "en": "an entry ticket"
+   },
+   {
+    "wordId": 5048,
+    "text": "una cartina",
+    "en": "a map"
+   },
+   {
+    "wordId": 5029,
+    "text": "una visita guidata",
+    "en": "a guided tour"
+   }
+  ],
+  "reply": {
+   "zh": "La prossima comincia alle undici.",
+   "en": "The next one starts at eleven."
+  }
+ },
+ {
+  "id": 5007,
+  "pack": "directions",
+  "situation": "Ask someone to take {e} of you both.",
+  "patternZh": "Può farci {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 5031,
+    "text": "una foto",
+    "en": "a photo"
+   }
+  ],
+  "reply": {
+   "zh": "Certo! Sorridete!",
+   "en": "Of course! Smile!"
+  }
+ },
+ {
+  "id": 5008,
+  "pack": "directions",
+  "situation": "Say you're {e} and ask for help.",
+  "patternZh": "{w}. Mi può aiutare?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 5011,
+    "text": "Mi sono perso",
+    "en": "lost"
+   }
+  ],
+  "reply": {
+   "zh": "Dove deve andare?",
+   "en": "Where do you need to go?"
+  }
+ },
+ {
+  "id": 5009,
+  "pack": "directions",
+  "situation": "Ask someone to show you {e}.",
+  "patternZh": "Me lo può mostrare {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 5008,
+    "text": "sulla mappa",
+    "en": "on the map"
+   },
+   {
+    "wordId": 5048,
+    "text": "sulla cartina",
+    "en": "on the paper map"
+   }
+  ],
+  "reply": {
+   "zh": "Guardi, noi siamo qui.",
+   "en": "Look, we're here."
+  }
+ },
+ {
+  "id": 5010,
+  "pack": "directions",
+  "situation": "Ask if you can get there {e}.",
+  "patternZh": "Ci si può andare {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 5035,
+    "text": "a piedi",
+    "en": "on foot"
+   }
+  ],
+  "reply": {
+   "zh": "Sì, è una bella passeggiata.",
+   "en": "Yes, it's a nice walk."
+  }
+ },
+ {
+  "id": 6001,
+  "pack": "health",
+  "situation": "Tell the doctor you have {e}.",
+  "patternZh": "Ho {w}.",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 6011,
+    "text": "mal di testa",
+    "en": "a headache"
+   },
+   {
+    "wordId": 6012,
+    "text": "mal di pancia",
+    "en": "a stomach ache"
+   },
+   {
+    "wordId": 6013,
+    "text": "mal di gola",
+    "en": "a sore throat"
+   },
+   {
+    "wordId": 6015,
+    "text": "la febbre",
+    "en": "a fever"
+   },
+   {
+    "wordId": 6016,
+    "text": "il raffreddore",
+    "en": "a cold"
+   }
+  ],
+  "reply": {
+   "zh": "Da quanto tempo?",
+   "en": "For how long?"
+  }
+ },
+ {
+  "id": 6002,
+  "pack": "health",
+  "situation": "Say you need {e}.",
+  "patternZh": "Ho bisogno di {w}.",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 6003,
+    "text": "un medico",
+    "en": "a doctor"
+   },
+   {
+    "wordId": 6008,
+    "text": "un'ambulanza",
+    "en": "an ambulance"
+   },
+   {
+    "wordId": 6044,
+    "text": "un interprete",
+    "en": "an interpreter"
+   }
+  ],
+  "reply": {
+   "zh": "Chiamo subito.",
+   "en": "I'll call right away."
+  }
+ },
+ {
+  "id": 6003,
+  "pack": "health",
+  "situation": "Ask where the nearest {e} is.",
+  "patternZh": "Dov'è {w} più vicino?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 6002,
+    "text": "l'ospedale",
+    "en": "hospital"
+   },
+   {
+    "wordId": 6007,
+    "text": "il pronto soccorso",
+    "en": "emergency department"
+   }
+  ],
+  "reply": {
+   "zh": "È a due strade da qui.",
+   "en": "It's two streets from here."
+  }
+ },
+ {
+  "id": 6004,
+  "pack": "health",
+  "situation": "Ask a pharmacist for something for {e}.",
+  "patternZh": "Ha qualcosa per {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 6017,
+    "text": "la tosse",
+    "en": "a cough"
+   },
+   {
+    "wordId": 6014,
+    "text": "il mal di denti",
+    "en": "toothache"
+   },
+   {
+    "wordId": 6018,
+    "text": "la nausea",
+    "en": "nausea"
+   },
+   {
+    "wordId": 6029,
+    "text": "una scottatura",
+    "en": "sunburn"
+   },
+   {
+    "wordId": 6020,
+    "text": "la diarrea",
+    "en": "diarrhoea"
+   }
+  ],
+  "reply": {
+   "zh": "Prenda queste due volte al giorno.",
+   "en": "Take these twice a day."
+  }
+ },
+ {
+  "id": 6005,
+  "pack": "health",
+  "situation": "Say your {e} hurts.",
+  "patternZh": "Mi fa male {w}.",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 6024,
+    "text": "la schiena",
+    "en": "back"
+   },
+   {
+    "wordId": 6027,
+    "text": "il ginocchio",
+    "en": "knee"
+   },
+   {
+    "wordId": 6028,
+    "text": "la caviglia",
+    "en": "ankle"
+   },
+   {
+    "wordId": 6026,
+    "text": "la gola",
+    "en": "throat"
+   },
+   {
+    "wordId": 6025,
+    "text": "la pancia",
+    "en": "tummy"
+   }
+  ],
+  "reply": {
+   "zh": "Mi faccia vedere.",
+   "en": "Let me see."
+  }
+ },
+ {
+  "id": 6006,
+  "pack": "health",
+  "situation": "Ask if they have {e}.",
+  "patternZh": "Avete {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 6031,
+    "text": "dei cerotti",
+    "en": "plasters"
+   },
+   {
+    "wordId": 6030,
+    "text": "degli antidolorifici",
+    "en": "painkillers"
+   },
+   {
+    "wordId": 6032,
+    "text": "della crema solare",
+    "en": "sun cream"
+   }
+  ],
+  "reply": {
+   "zh": "Sì. È allergico a qualche medicina?",
+   "en": "Yes. Are you allergic to any medicine?"
+  }
+ },
+ {
+  "id": 6007,
+  "pack": "health",
+  "situation": "Say you'd like to file {e}.",
+  "patternZh": "Vorrei fare {w}.",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 6037,
+    "text": "una denuncia",
+    "en": "a police report"
+   }
+  ],
+  "reply": {
+   "zh": "Mi racconti che cosa è successo.",
+   "en": "Tell me what happened."
+  }
+ },
+ {
+  "id": 6008,
+  "pack": "health",
+  "situation": "Shout \"{e}\" and tell people to call someone.",
+  "patternZh": "{w}. Chiamate qualcuno!",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 6001,
+    "text": "Aiuto",
+    "en": "Help"
+   },
+   {
+    "wordId": 6042,
+    "text": "È un'emergenza",
+    "en": "It's an emergency"
+   }
+  ],
+  "reply": {
+   "zh": "Sto chiamando adesso!",
+   "en": "I'm calling now!"
+  }
+ },
+ {
+  "id": 6009,
+  "pack": "health",
+  "situation": "Say sorry, {e}.",
+  "patternZh": "Scusi, {w}.",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 6045,
+    "text": "non capisco",
+    "en": "you don't understand"
+   }
+  ],
+  "reply": {
+   "zh": "Non si preoccupi, parlo piano.",
+   "en": "Don't worry, I'll speak slowly."
+  }
+ },
+ {
+  "id": 6010,
+  "pack": "health",
+  "situation": "Ask someone to speak {e}.",
+  "patternZh": "Può parlare {w}?",
+  "patternPinyin": "",
+  "fills": [
+   {
+    "wordId": 6046,
+    "text": "più lentamente",
+    "en": "more slowly"
+   }
+  ],
+  "reply": {
+   "zh": "Certo, mi scusi.",
+   "en": "Of course, sorry."
+  }
+ }
+]

@@ -1,0 +1,1008 @@
+# word, with its article if it is a noun | meaning | sentence using that exact form | sentence meaning
+@transport
+il treno|train|A che ora parte il treno?|What time does the train leave?
+la stazione|train station|Dov'è la stazione?|Where is the train station?
+la metropolitana|underground, metro|Prendiamo la metropolitana.|Let's take the metro.
+la fermata|bus stop, stop|Scendo alla prossima fermata.|I'm getting off at the next stop.
+l'autobus (m)|bus|Questo autobus va in centro?|Does this bus go to the centre?
+il tram|tram|Il tram passa ogni dieci minuti.|The tram comes every ten minutes.
+il biglietto|ticket|Vorrei un biglietto per Roma.|I'd like a ticket to Rome.
+la biglietteria|ticket office|La biglietteria è chiusa.|The ticket office is closed.
+il binario|platform, track|Da quale binario parte?|Which platform does it leave from?
+la carrozza|train carriage|La mia carrozza è la numero cinque.|My carriage is number five.
+il posto a sedere|seat|C'è ancora un posto a sedere?|Is there still a seat left?
+il finestrino|window (train, car, plane)|Vorrei un posto vicino al finestrino.|I'd like a window seat.
+il corridoio|aisle, corridor|Preferisco il corridoio.|I prefer the aisle.
+l'andata (f)|one-way, outward trip|Solo andata, per favore.|One-way only, please.
+andata e ritorno|return, round trip|Un biglietto andata e ritorno per Milano.|A return ticket to Milan.
+la prima classe|first class|Quanto costa la prima classe?|How much is first class?
+la seconda classe|second class|Due biglietti di seconda classe.|Two second-class tickets.
+la coincidenza|connection (transport)|Ho perso la coincidenza.|I missed my connection.
+il ritardo|delay|Il treno ha un ritardo di venti minuti.|The train is twenty minutes late.
+in orario|on time|Il volo è in orario?|Is the flight on time?
+in ritardo|late, delayed|Scusi, sono in ritardo.|Sorry, I'm late.
+lo sciopero|strike|Oggi c'è uno sciopero dei treni.|There's a train strike today.
+cancellato|cancelled|Il mio volo è cancellato.|My flight is cancelled.
+l'orario (m)|timetable|Dove trovo l'orario dei treni?|Where can I find the train timetable?
+timbrare|to stamp, to validate a ticket|Bisogna timbrare il biglietto.|You have to validate your ticket.
+la macchinetta|ticket machine|La macchinetta non funziona.|The machine isn't working.
+l'aeroporto (m)|airport|Quanto ci vuole per l'aeroporto?|How long does it take to get to the airport?
+l'aereo (m)|plane|L'aereo parte alle tre.|The plane leaves at three.
+il volo|flight|Il volo dura due ore.|The flight takes two hours.
+il gate|boarding gate|Il gate è cambiato.|The gate has changed.
+la carta d'imbarco|boarding pass|Ecco la mia carta d'imbarco.|Here is my boarding pass.
+il passaporto|passport|Dove ho messo il passaporto?|Where did I put my passport?
+il bagaglio|luggage|Il mio bagaglio non è arrivato.|My luggage hasn't arrived.
+la valigia|suitcase|Questa valigia è molto pesante.|This suitcase is very heavy.
+lo zaino|backpack|Ho lasciato lo zaino sul treno.|I left my backpack on the train.
+il deposito bagagli|left luggage office|C'è un deposito bagagli qui?|Is there a left luggage office here?
+il taxi|taxi|Può chiamare un taxi?|Can you call a taxi?
+l'autista (m)|driver|L'autista è molto gentile.|The driver is very kind.
+la tariffa|fare, rate|Qual è la tariffa per il centro?|What's the fare to the centre?
+l'autostrada (f)|motorway|C'è traffico in autostrada.|There's traffic on the motorway.
+il traffico|traffic|Oggi il traffico è terribile.|The traffic is terrible today.
+la benzina|petrol|Dobbiamo fare benzina.|We need to get petrol.
+il parcheggio|car park|Dov'è il parcheggio più vicino?|Where is the nearest car park?
+noleggiare|to hire, to rent|Vorrei noleggiare una macchina.|I'd like to hire a car.
+la patente|driving licence|Ha la patente?|Do you have a driving licence?
+la bicicletta|bicycle|Giriamo la città in bicicletta.|Let's go round the city by bicycle.
+il traghetto|ferry|Il traghetto per l'isola parte alle nove.|The ferry to the island leaves at nine.
+la partenza|departure|La partenza è alle otto.|Departure is at eight.
+l'arrivo (m)|arrival|L'arrivo è previsto per mezzogiorno.|Arrival is expected at noon.
+cambiare treno|to change trains|Devo cambiare treno a Bologna?|Do I have to change trains in Bologna?
+@hotel
+la prenotazione|booking|Ho una prenotazione a nome Rossi.|I have a booking under the name Rossi.
+prenotare|to book|Vorrei prenotare una camera.|I'd like to book a room.
+la camera singola|single room|Avete una camera singola?|Do you have a single room?
+la camera doppia|twin or double room|Una camera doppia per due notti.|A double room for two nights.
+il letto matrimoniale|double bed|C'è un letto matrimoniale?|Is there a double bed?
+la reception|reception|La reception è aperta tutta la notte.|Reception is open all night.
+la chiave|key|Ecco la chiave della camera.|Here is the room key.
+il piano|floor, storey|La camera è al terzo piano.|The room is on the third floor.
+l'ascensore (m)|lift, elevator|L'ascensore è rotto.|The lift is broken.
+le scale|stairs|Prendiamo le scale.|Let's take the stairs.
+la colazione|breakfast|A che ora è la colazione?|What time is breakfast?
+incluso|included|Il pranzo è incluso?|Is lunch included?
+il bagno|bathroom, toilet|Scusi, dov'è il bagno?|Excuse me, where is the toilet?
+la doccia|shower|La doccia non funziona.|The shower doesn't work.
+l'acqua calda (f)|hot water|Non c'è acqua calda.|There's no hot water.
+l'asciugamano (m)|towel|Mi serve un altro asciugamano.|I need another towel.
+il sapone|soap|Non c'è più sapone.|There's no soap left.
+la carta igienica|toilet paper|Manca la carta igienica.|There's no toilet paper.
+lo spazzolino|toothbrush|Ho dimenticato lo spazzolino.|I forgot my toothbrush.
+il dentifricio|toothpaste|Dove posso comprare il dentifricio?|Where can I buy toothpaste?
+l'asciugacapelli (m)|hairdryer|C'è un asciugacapelli in camera?|Is there a hairdryer in the room?
+il cuscino|pillow|Posso avere un altro cuscino?|Can I have another pillow?
+la coperta|blanket|Ho freddo, mi serve una coperta.|I'm cold, I need a blanket.
+le lenzuola|sheets|Può cambiare le lenzuola?|Can you change the sheets?
+l'aria condizionata (f)|air conditioning|Come si accende l'aria condizionata?|How do you turn on the air conditioning?
+il riscaldamento|heating|Il riscaldamento è spento.|The heating is off.
+il wifi|wifi|Il wifi è gratuito?|Is the wifi free?
+la password|password|Qual è la password del wifi?|What's the wifi password?
+la presa|power socket|La presa è dietro il letto.|The socket is behind the bed.
+l'adattatore (m)|travel adapter|Avete un adattatore?|Do you have a travel adapter?
+la lampada|lamp|La lampada non si accende.|The lamp won't turn on.
+la televisione|television|La televisione è troppo alta.|The television is too loud.
+il frigorifero|fridge|L'acqua è nel frigorifero.|The water is in the fridge.
+la cassaforte|safe (for valuables)|C'è una cassaforte in camera?|Is there a safe in the room?
+il balcone|balcony|Vorrei una camera con balcone.|I'd like a room with a balcony.
+la vista sul mare|sea view|La camera ha la vista sul mare.|The room has a sea view.
+il rumore|noise|C'è troppo rumore.|There's too much noise.
+rumoroso|noisy|Il bar sotto è rumoroso.|The bar below is noisy.
+pulito|clean|Il bagno non è pulito.|The bathroom isn't clean.
+sporco|dirty|Il pavimento è sporco.|The floor is dirty.
+rotto|broken|Il condizionatore è rotto.|The air conditioner is broken.
+riparare|to repair|Potete riparare la doccia?|Can you repair the shower?
+la lavanderia|laundry|C'è una lavanderia qui vicino?|Is there a laundry near here?
+la sveglia|alarm, wake-up call|Metto la sveglia alle sette.|I'm setting the alarm for seven.
+fare il check-in|to check in|A che ora posso fare il check-in?|What time can I check in?
+lasciare la camera|to check out|A che ora devo lasciare la camera?|What time do I have to check out?
+il soggiorno|stay|Buon soggiorno!|Enjoy your stay!
+la tassa di soggiorno|tourist tax|La tassa di soggiorno si paga qui.|The tourist tax is paid here.
+l'ospite (m)|guest|Lei è nostro ospite.|You are our guest.
+al completo|fully booked|Mi dispiace, siamo al completo.|I'm sorry, we're fully booked.
+@food
+il ristorante|restaurant|Conosce un buon ristorante?|Do you know a good restaurant?
+la trattoria|small, simple restaurant|Mangiamo in quella trattoria.|Let's eat in that little restaurant.
+il bar|café, bar|Ci vediamo al bar.|See you at the café.
+il cameriere|waiter|Il cameriere arriva subito.|The waiter is coming right away.
+il menù|menu|Possiamo vedere il menù?|Can we see the menu?
+ordinare|to order|Siamo pronti per ordinare.|We're ready to order.
+il conto|bill|Il conto, per favore.|The bill, please.
+il coperto|cover charge|Il coperto costa due euro.|The cover charge is two euros.
+la mancia|tip (money)|La mancia non è obbligatoria.|A tip isn't compulsory.
+l'antipasto (m)|starter|Prendiamo un antipasto?|Shall we get a starter?
+il primo|first course|Come primo prendo la pasta.|I'll have pasta for my first course.
+il contorno|side dish|Vorrei un contorno di verdure.|I'd like a side of vegetables.
+il dolce|dessert|Che cosa c'è come dolce?|What is there for dessert?
+la pasta|pasta|La pasta è buonissima.|The pasta is delicious.
+la pizza|pizza|Una pizza margherita, grazie.|A margherita pizza, thanks.
+il pane|bread|Può portare ancora del pane?|Can you bring some more bread?
+il formaggio|cheese|Che formaggio è questo?|What cheese is this?
+il prosciutto|cured ham|Un panino con il prosciutto.|A sandwich with ham.
+il panino|sandwich, bread roll|Prendo un panino da portare via.|I'll have a sandwich to take away.
+il pomodoro|tomato|Pasta al pomodoro, per favore.|Pasta with tomato sauce, please.
+l'insalata (f)|salad|Un'insalata mista, grazie.|A mixed salad, thanks.
+la verdura|vegetables|Mangio molta verdura.|I eat a lot of vegetables.
+la frutta|fruit|La frutta è fresca.|The fruit is fresh.
+il pesce|fish|Il pesce è di oggi?|Is the fish from today?
+i frutti di mare|seafood|Non mangio frutti di mare.|I don't eat seafood.
+la carne|meat|Non mangio carne.|I don't eat meat.
+il pollo|chicken|Vorrei il pollo arrosto.|I'd like the roast chicken.
+il manzo|beef|È manzo o maiale?|Is it beef or pork?
+il maiale|pork|Non posso mangiare maiale.|I can't eat pork.
+l'uovo (m)|egg|C'è un uovo nella pasta?|Is there an egg in the pasta?
+il riso|rice|Il riso è senza glutine.|Rice is gluten free.
+la zuppa|soup|Oggi c'è zuppa di verdure.|There's vegetable soup today.
+il gelato|ice cream|Vorrei un gelato al cioccolato.|I'd like a chocolate ice cream.
+il cioccolato|chocolate|Mi piace il cioccolato amaro.|I like dark chocolate.
+lo zucchero|sugar|Senza zucchero, grazie.|No sugar, thanks.
+il sale|salt|Mi passi il sale?|Can you pass me the salt?
+l'olio (m)|oil|Questo olio è fatto in casa.|This oil is home made.
+il bicchiere|glass|Un bicchiere d'acqua, per favore.|A glass of water, please.
+la bottiglia|bottle|Una bottiglia di vino rosso.|A bottle of red wine.
+l'acqua frizzante (f)|sparkling water|Preferisco l'acqua frizzante.|I prefer sparkling water.
+la birra|beer|Una birra piccola, per favore.|A small beer, please.
+il cappuccino|cappuccino|Un cappuccino e un cornetto.|A cappuccino and a croissant.
+la forchetta|fork|Mi è caduta la forchetta.|I dropped my fork.
+il coltello|knife|Mi serve un coltello.|I need a knife.
+il cucchiaio|spoon|Posso avere un cucchiaio?|Can I have a spoon?
+vegetariano|vegetarian|Sono vegetariano.|I'm vegetarian.
+allergico|allergic|Sono allergico alle noci.|I'm allergic to nuts.
+piccante|spicy|È molto piccante?|Is it very spicy?
+la cena|dinner|A che ora è la cena?|What time is dinner?
+da portare via|to take away|Due caffè da portare via.|Two coffees to take away.
+@shopping
+il negozio|shop|Il negozio apre alle dieci.|The shop opens at ten.
+il supermercato|supermarket|C'è un supermercato qui vicino?|Is there a supermarket near here?
+il centro commerciale|shopping centre|Il centro commerciale è fuori città.|The shopping centre is outside the city.
+il tabaccaio|tobacconist (sells tickets, stamps)|I biglietti si comprano dal tabaccaio.|You buy tickets at the tobacconist.
+la libreria|bookshop|In questa libreria ci sono libri inglesi.|This bookshop has English books.
+la panetteria|bakery|La panetteria apre molto presto.|The bakery opens very early.
+comprare|to buy|Vorrei comprare un regalo.|I'd like to buy a present.
+costare|to cost|Quanto può costare?|How much can it cost?
+quanto costa|how much is it|Quanto costa questa borsa?|How much is this bag?
+costoso|expensive|È troppo costoso per me.|It's too expensive for me.
+economico|cheap|C'è qualcosa di più economico?|Is there anything cheaper?
+lo sconto|discount|Mi può fare uno sconto?|Can you give me a discount?
+i saldi|sales|I saldi iniziano a gennaio.|The sales start in January.
+la cassa|checkout, till|Si paga alla cassa.|You pay at the checkout.
+i contanti|cash|Accettate contanti?|Do you take cash?
+la carta di credito|credit card|Posso pagare con la carta di credito?|Can I pay by credit card?
+il bancomat|cash machine, ATM|Dov'è il bancomat più vicino?|Where is the nearest ATM?
+la banca|bank|La banca chiude alle quattro.|The bank closes at four.
+i soldi|money|Non ho abbastanza soldi.|I don't have enough money.
+l'euro (m)|euro|Costa solo un euro.|It costs just one euro.
+la moneta|coin|Mi serve una moneta da un euro.|I need a one-euro coin.
+gli spiccioli|small change|Non ho spiccioli.|I don't have any small change.
+il resto|change (money back)|Tenga il resto.|Keep the change.
+lo scontrino|receipt|Mi serve lo scontrino.|I need the receipt.
+la borsa|bag, handbag|La mia borsa è di pelle.|My bag is leather.
+il sacchetto|carrier bag|Vuole un sacchetto?|Would you like a bag?
+il portafoglio|wallet|Ho lasciato il portafoglio a casa.|I left my wallet at home.
+i vestiti|clothes|Mi piacciono i vestiti italiani.|I like Italian clothes.
+la camicia|shirt|Questa camicia è troppo stretta.|This shirt is too tight.
+la maglietta|T-shirt|Cerco una maglietta bianca.|I'm looking for a white T-shirt.
+i pantaloni|trousers|I pantaloni sono lunghi.|The trousers are long.
+la gonna|skirt|Quella gonna è molto bella.|That skirt is very beautiful.
+la giacca|jacket|Prendi una giacca, fa freddo.|Take a jacket, it's cold.
+il cappotto|coat|Il cappotto è in saldo.|The coat is on sale.
+le scarpe|shoes|Queste scarpe sono comode.|These shoes are comfortable.
+il cappello|hat|Metti il cappello, c'è il sole.|Put on your hat, it's sunny.
+l'ombrello (m)|umbrella|Hai un ombrello?|Do you have an umbrella?
+gli occhiali da sole|sunglasses|Ho perso gli occhiali da sole.|I've lost my sunglasses.
+la taglia|clothes size|Che taglia porta?|What size do you wear?
+provare|to try, to try on|Posso provare questa giacca?|Can I try on this jacket?
+il camerino|fitting room|Il camerino è in fondo.|The fitting room is at the back.
+il regalo|present, gift|È un regalo per mia madre.|It's a present for my mother.
+la cartolina|postcard|Mando una cartolina agli amici.|I'm sending my friends a postcard.
+il francobollo|stamp|Un francobollo per l'Australia.|A stamp for Australia.
+l'ufficio postale (m)|post office|L'ufficio postale è in piazza.|The post office is in the square.
+il telefono|phone|Il mio telefono è scarico.|My phone is flat.
+il caricabatterie|charger|Ho bisogno di un caricabatterie.|I need a charger.
+la scheda SIM|SIM card|Vorrei una scheda SIM italiana.|I'd like an Italian SIM card.
+aperto|open|Il bar è aperto?|Is the café open?
+chiuso|closed|Il lunedì il museo è chiuso.|The museum is closed on Mondays.
+@directions
+a destra|on the right, to the right|Giri a destra.|Turn right.
+a sinistra|on the left, to the left|Il museo è a sinistra.|The museum is on the left.
+dritto|straight on|Vada sempre dritto.|Go straight on.
+girare|to turn|Deve girare al semaforo.|You need to turn at the traffic lights.
+il semaforo|traffic lights|Al semaforo vada a destra.|At the traffic lights, go right.
+l'incrocio (m)|crossroads|Si fermi all'incrocio.|Stop at the crossroads.
+l'angolo (m)|corner|Il bar è dietro l'angolo.|The café is round the corner.
+la mappa|map|Me lo può mostrare sulla mappa?|Can you show me on the map?
+l'indirizzo (m)|address|Questo è l'indirizzo dell'albergo.|This is the hotel's address.
+perdersi|to get lost|È facile perdersi a Venezia.|It's easy to get lost in Venice.
+mi sono perso|I'm lost|Scusi, mi sono perso.|Excuse me, I'm lost.
+di fronte|opposite|La banca è di fronte alla chiesa.|The bank is opposite the church.
+il centro storico|old town|Il centro storico è bellissimo.|The old town is beautiful.
+il museo|museum|Il museo apre alle nove.|The museum opens at nine.
+il duomo|cathedral|Il duomo di Firenze è famoso.|Florence cathedral is famous.
+il castello|castle|Dal castello si vede tutta la città.|You can see the whole city from the castle.
+la torre|tower|Saliamo sulla torre?|Shall we go up the tower?
+la fontana|fountain|Ci vediamo davanti alla fontana.|Let's meet in front of the fountain.
+il parco|park|Facciamo una passeggiata nel parco.|Let's take a walk in the park.
+la spiaggia|beach|La spiaggia è a cinque minuti.|The beach is five minutes away.
+le rovine|ruins|Voglio visitare le rovine.|I want to visit the ruins.
+il monumento|monument|Che monumento è quello?|What monument is that?
+la mostra|exhibition|C'è una mostra interessante.|There's an interesting exhibition.
+il biglietto d'ingresso|entry ticket|Quanto costa il biglietto d'ingresso?|How much is the entry ticket?
+l'ingresso (m)|entrance|L'ingresso è dall'altra parte.|The entrance is on the other side.
+l'uscita (f)|exit|Dov'è l'uscita?|Where is the exit?
+la fila|queue|C'è una fila lunghissima.|There's a very long queue.
+la guida|guide|La guida parla inglese.|The guide speaks English.
+la visita guidata|guided tour|A che ora comincia la visita guidata?|What time does the guided tour start?
+il turista|tourist|Sono un turista.|I'm a tourist.
+la foto|photo|Può farci una foto?|Can you take a photo of us?
+vietato|forbidden|È vietato entrare.|Entry is forbidden.
+gratuito|free of charge|La domenica l'ingresso è gratuito.|Entry is free on Sundays.
+lo studente|student|C'è uno sconto per chi è studente?|Is there a discount if you're a student?
+a piedi|on foot|Ci andiamo a piedi.|We're going there on foot.
+la passeggiata|walk, stroll|Dopo cena facciamo una passeggiata.|We take a stroll after dinner.
+il quartiere|neighbourhood|È un quartiere tranquillo.|It's a quiet neighbourhood.
+il vicolo|alley|Il vicolo è molto stretto.|The alley is very narrow.
+il marciapiede|pavement, footpath|Cammina sul marciapiede.|Walk on the footpath.
+le strisce pedonali|pedestrian crossing|Attraversa sulle strisce pedonali.|Cross at the pedestrian crossing.
+il panorama|view, panorama|Che panorama stupendo!|What a wonderful view!
+il tramonto|sunset|Guardiamo il tramonto dal ponte.|Let's watch the sunset from the bridge.
+la montagna|mountain|D'inverno andiamo in montagna.|We go to the mountains in winter.
+la collina|hill|La casa è sulla collina.|The house is on the hill.
+il lago|lake|Il lago di Como è vicino a Milano.|Lake Como is near Milan.
+il fiume|river|Il fiume passa in centro.|The river runs through the centre.
+la via più breve|shortest way|Qual è la via più breve?|What's the shortest way?
+la cartina|paper map|Avete una cartina gratuita?|Do you have a free map?
+l'ufficio turistico (m)|tourist office|L'ufficio turistico è in stazione.|The tourist office is in the station.
+lontano da qui|far from here|È lontano da qui?|Is it far from here?
+@health
+aiuto|help!|Aiuto! Chiamate qualcuno!|Help! Call someone!
+l'ospedale (m)|hospital|Dov'è l'ospedale più vicino?|Where is the nearest hospital?
+il medico|doctor|Ho bisogno di un medico.|I need a doctor.
+la farmacia|pharmacy|La farmacia è aperta?|Is the pharmacy open?
+la medicina|medicine|Prendo questa medicina due volte al giorno.|I take this medicine twice a day.
+la ricetta|prescription, recipe|Serve la ricetta?|Do I need a prescription?
+il pronto soccorso|emergency department|Portatelo al pronto soccorso.|Take him to the emergency department.
+l'ambulanza (f)|ambulance|Chiamate un'ambulanza!|Call an ambulance!
+malato|ill, sick|Mio figlio è malato.|My son is ill.
+stare male|to feel ill|Mi sembra di stare male.|I think I'm feeling ill.
+il mal di testa|headache|Ho mal di testa.|I have a headache.
+il mal di pancia|stomach ache|La bambina ha mal di pancia.|The little girl has a stomach ache.
+il mal di gola|sore throat|Ho mal di gola da ieri.|I've had a sore throat since yesterday.
+il mal di denti|toothache|Il mal di denti è insopportabile.|The toothache is unbearable.
+la febbre|fever|Ho la febbre alta.|I have a high fever.
+il raffreddore|cold (illness)|Ho preso il raffreddore.|I've caught a cold.
+la tosse|cough|Ha qualcosa per la tosse?|Do you have anything for a cough?
+la nausea|nausea|In barca mi viene la nausea.|I get nauseous on boats.
+vomitare|to vomit|Mi viene da vomitare.|I feel like I'm going to vomit.
+la diarrea|diarrhoea|Da ieri ho la diarrea.|I've had diarrhoea since yesterday.
+l'allergia (f)|allergy|Ho un'allergia alla penicillina.|I have an allergy to penicillin.
+la ferita|wound, cut|La ferita è profonda?|Is the wound deep?
+fare male|to hurt|Mi comincia a fare male la schiena.|My back is starting to hurt.
+la schiena|back (body)|Ho la schiena bloccata.|My back has seized up.
+la pancia|tummy|Ho la pancia piena.|My tummy is full.
+la gola|throat|La gola è rossa.|Your throat is red.
+il ginocchio|knee|Sono caduto sul ginocchio.|I fell on my knee.
+la caviglia|ankle|La caviglia è gonfia.|The ankle is swollen.
+la scottatura|sunburn|Ho una scottatura sulle spalle.|I have sunburn on my shoulders.
+l'antidolorifico (m)|painkiller|Vorrei un antidolorifico.|I'd like a painkiller.
+il cerotto|plaster, band-aid|Avete un cerotto?|Do you have a plaster?
+la crema solare|sun cream|Metti la crema solare!|Put on sun cream!
+l'assicurazione (f)|insurance|Ho un'assicurazione di viaggio.|I have travel insurance.
+la carta d'identità|identity card|Mi mostri la carta d'identità.|Show me your identity card.
+i carabinieri|military police|Ho chiamato i carabinieri.|I've called the carabinieri.
+la questura|police headquarters|Devo andare in questura.|I have to go to the police headquarters.
+la denuncia|police report|Vorrei fare una denuncia.|I'd like to file a police report.
+rubare|to steal|Attento, provano a rubare i telefoni.|Careful, they try to steal phones.
+il ladro|thief|Fermate quel ladro!|Stop that thief!
+il borseggiatore|pickpocket|C'è un borseggiatore sulla metro.|There's a pickpocket on the metro.
+l'incidente (m)|accident|C'è stato un incidente.|There's been an accident.
+l'emergenza (f)|emergency|È un'emergenza!|It's an emergency!
+l'ambasciata (f)|embassy|Devo chiamare l'ambasciata australiana.|I have to call the Australian embassy.
+l'interprete (m)|interpreter|C'è un interprete?|Is there an interpreter?
+non capisco|I don't understand|Mi dispiace, non capisco.|I'm sorry, I don't understand.
+più lentamente|more slowly|Può parlare più lentamente?|Can you speak more slowly?
+può ripetere|can you repeat|Scusi, può ripetere?|Sorry, can you repeat that?
+urgente|urgent|È molto urgente.|It's very urgent.
+la gravidanza|pregnancy|È sicuro in gravidanza?|Is it safe during pregnancy?
+riposarsi|to rest|Lei deve riposarsi.|You need to rest.
+@core
+la cosa|thing|Che cosa vuoi fare?|What do you want to do?
+la strada|street, road|La strada è bagnata.|The road is wet.
+l'anno (m)|year|Quest'anno vado in Italia.|This year I'm going to Italy.
+il figlio|son, child|Mio figlio ha cinque anni.|My son is five.
+l'uomo (m)|man|Quell'uomo è mio zio.|That man is my uncle.
+la notte|night|Buona notte!|Good night!
+il giorno|day|Che giorno è oggi?|What day is it today?
+la voce|voice|Ha una bella voce.|She has a beautiful voice.
+la volta|time (occasion)|È la prima volta che vengo qui.|It's the first time I've come here.
+il nome|name|Qual è il tuo nome?|What is your name?
+la casa|house, home|Vado a casa.|I'm going home.
+la sera|evening|La sera guardo un film.|In the evening I watch a film.
+la parte|part|Questa è la parte più bella.|This is the best part.
+l'acqua (f)|water|Vorrei dell'acqua.|I'd like some water.
+la vita|life|La vita è bella.|Life is beautiful.
+l'amico (m)|friend|Marco è un mio amico.|Marco is a friend of mine.
+il tempo|time, weather|Oggi il tempo è bello.|The weather is nice today.
+il fatto|fact|Il fatto è che non ho tempo.|The fact is that I don't have time.
+la donna|woman|Chi è quella donna?|Who is that woman?
+la gente|people|C'è molta gente in piazza.|There are a lot of people in the square.
+la mano|hand|Dammi la mano.|Give me your hand.
+l'amore (m)|love|L'amore è cieco.|Love is blind.
+l'occhio (m)|eye|Mi fa male un occhio.|One of my eyes hurts.
+la storia|story, history|È una lunga storia.|It's a long story.
+ora|now, hour|Che ora è?|What time is it?
+l'aria (f)|air|L'aria è fresca stasera.|The air is cool tonight.
+il signore|gentleman, Mr|Il signore al tavolo due ha ordinato.|The gentleman at table two has ordered.
+la forza|strength|Non ho la forza di alzarmi.|I don't have the strength to get up.
+il paese|country, small town|Il mio paese è lontano.|My country is far away.
+la testa|head|Attento alla testa!|Watch your head!
+il momento|moment|Un momento, per favore.|One moment, please.
+la ragione|reason, being right|Hai ragione tu.|You're right.
+il modo|way, manner|C'è un altro modo?|Is there another way?
+il mare|sea|Andiamo al mare!|Let's go to the seaside!
+il mondo|world|Vorrei girare il mondo.|I'd like to travel the world.
+il mese|month|Resto qui un mese.|I'm staying here for a month.
+la parola|word|Non conosco questa parola.|I don't know this word.
+il capo|boss, chief|Il mio capo è simpatico.|My boss is nice.
+il padre|father|Mio padre lavora in banca.|My father works in a bank.
+la luce|light|Puoi accendere la luce?|Can you turn on the light?
+il punto|point, full stop|A che punto siamo?|Where are we up to?
+il sole|sun|Oggi c'è il sole.|It's sunny today.
+il lavoro|work, job|Che lavoro fai?|What job do you do?
+la famiglia|family|La mia famiglia è grande.|My family is big.
+lo stato|state, government|Lo stato ha cambiato la legge.|The state has changed the law.
+il piede|foot|Mi fa male il piede.|My foot hurts.
+il caso|case, chance|In ogni caso, ti chiamo.|In any case, I'll call you.
+la persona|person|È una persona gentile.|She's a kind person.
+la città|city|Roma è una città antica.|Rome is an ancient city.
+la via|street (in names), way|Abito in via Garibaldi.|I live in Via Garibaldi.
+la signora|lady, Mrs|Buongiorno, signora.|Good morning, madam.
+la figura|figure, shape|Che bella figura!|What a good impression!
+il governo|government (cabinet)|Il governo ha deciso ieri.|The government decided yesterday.
+la piazza|square (in a town)|Ci vediamo in piazza.|See you in the square.
+il senso|sense, meaning|Non ha senso.|It makes no sense.
+la questione|issue, matter|È una questione di tempo.|It's a matter of time.
+l'opera (f)|opera, work of art|Stasera andiamo all'opera.|Tonight we're going to the opera.
+il nemico|enemy|Il tempo è il mio nemico.|Time is my enemy.
+il prodotto|product|È un prodotto locale.|It's a local product.
+la pena|sorrow, being worth it|Vale la pena visitarla.|It's worth visiting.
+la festa|party, celebration|Sabato c'è una festa.|There's a party on Saturday.
+il motivo|motive, reason why|Per quale motivo sei qui?|For what reason are you here?
+il gioco|game|È solo un gioco.|It's only a game.
+l'esperienza (f)|experience|È stata una bella esperienza.|It was a lovely experience.
+la prova|test, proof|Facciamo una prova.|Let's do a test.
+il ricordo|memory, souvenir|È un bel ricordo.|It's a nice memory.
+la campagna|countryside, campaign|I miei nonni vivono in campagna.|My grandparents live in the countryside.
+l'albero (m)|tree|Il gatto è sull'albero.|The cat is up the tree.
+il fiore|flower|Che bel fiore!|What a beautiful flower!
+la politica|politics|Non parliamo di politica.|Let's not talk about politics.
+la sala|hall, large room|La sala è piena.|The hall is full.
+la posizione|position|La posizione dell'hotel è ottima.|The hotel's position is excellent.
+il vino|wine|Questo vino è ottimo.|This wine is excellent.
+la natura|nature|Amo la natura.|I love nature.
+la porta|door|Chiudi la porta, per favore.|Close the door, please.
+l'ufficio (m)|office|Sono ancora in ufficio.|I'm still at the office.
+il sud|south|Mia madre viene dal sud.|My mother comes from the south.
+il sogno|dream|Ho fatto uno strano sogno.|I had a strange dream.
+il successo|success|Il concerto è stato un successo.|The concert was a success.
+il cane|dog|Il cane dorme.|The dog is sleeping.
+la zona|area|È una zona sicura?|Is it a safe area?
+l'isola (f)|island|La Sicilia è un'isola.|Sicily is an island.
+il fuoco|fire|Il fuoco è acceso.|The fire is lit.
+la mente|mind|Mi è venuta in mente un'idea.|An idea came to mind.
+la vista|sight, eyesight|Che bella vista!|What a beautiful sight!
+l'occasione (f)|occasion, bargain|È un'occasione da non perdere.|It's an opportunity not to be missed.
+la libertà|freedom|La libertà è importante.|Freedom is important.
+il prezzo|price|Il prezzo è giusto.|The price is right.
+il risultato|result|Qual è il risultato della partita?|What's the result of the match?
+la causa|cause|Non conosciamo la causa.|We don't know the cause.
+il periodo|period (time)|È un periodo difficile.|It's a difficult period.
+il dubbio|doubt|Ho un dubbio.|I have a doubt.
+la ricerca|research, search|Faccio una ricerca su Dante.|I'm doing some research on Dante.
+la sorella|sister|Mia sorella vive a Torino.|My sister lives in Turin.
+l'effetto (m)|effect|La medicina fa effetto.|The medicine is taking effect.
+il giardino|garden|Mangiamo in giardino.|Let's eat in the garden.
+la passione|passion|La cucina è la mia passione.|Cooking is my passion.
+l'attività (f)|activity|Qual è la tua attività preferita?|What's your favourite activity?
+il dito|finger|Mi sono tagliato un dito.|I've cut my finger.
+l'inizio (m)|start, beginning|L'inizio è alle nove.|The start is at nine.
+il programma|programme, plan|Qual è il programma di oggi?|What's the plan for today?
+il carattere|character, temperament|Ha un carattere forte.|She has a strong character.
+lo spettacolo|show|Lo spettacolo comincia alle otto.|The show starts at eight.
+il titolo|title|Qual è il titolo del libro?|What's the title of the book?
+la memoria|memory (ability)|Ho una buona memoria.|I have a good memory.
+maggio|May|Maggio è un bel mese.|May is a lovely month.
+l'animale (m)|animal|Qual è il tuo animale preferito?|What's your favourite animal?
+la direzione|direction|È la direzione sbagliata.|It's the wrong direction.
+il destino|destiny|Forse è destino.|Maybe it's destiny.
+la malattia|illness, disease|È una malattia rara.|It's a rare illness.
+la scienza|science|Mi piace la scienza.|I like science.
+il dente|tooth|Mi fa male un dente.|One of my teeth hurts.
+la luna|moon|Stasera la luna è piena.|The moon is full tonight.
+la distanza|distance|Qual è la distanza da qui?|What's the distance from here?
+il gusto|taste, flavour|Che gusto vuoi?|Which flavour do you want?
+la voglia|desire, feeling like|Non ho voglia di uscire.|I don't feel like going out.
+la differenza|difference|Qual è la differenza?|What's the difference?
+il controllo|check, control|Il controllo dei biglietti è veloce.|The ticket check is quick.
+il quadro|painting|Questo quadro è del Seicento.|This painting is from the 1600s.
+l'attenzione (f)|attention|Attenzione al gradino!|Watch the step!
+il passato|past|È tutto nel passato.|It's all in the past.
+l'autore (m)|author|Chi è l'autore?|Who is the author?
+lo spazio|space|Non c'è spazio in macchina.|There's no space in the car.
+la difficoltà|difficulty|Hai qualche difficoltà?|Are you having any difficulty?
+la stella|star|È un hotel a una stella.|It's a one-star hotel.
+la corsa|race, run|Faccio una corsa ogni mattina.|I go for a run every morning.
+l'erba (f)|grass, herb|I bambini giocano sull'erba.|The children are playing on the grass.
+il problema|problem|Non c'è problema!|No problem!
+la chiesa|church|La chiesa è del Medioevo.|The church is from the Middle Ages.
+il braccio|arm|Mi sono rotto un braccio.|I've broken my arm.
+la polizia|police|Chiami la polizia!|Call the police!
+il bambino|child, baby boy|Il bambino piange.|The baby is crying.
+la soluzione|solution|Abbiamo trovato una soluzione.|We've found a solution.
+il pensiero|thought|È stato un bel pensiero.|It was a nice thought.
+il chilometro|kilometre|Manca un chilometro.|There's one kilometre to go.
+la pace|peace|Lasciami in pace!|Leave me in peace!
+la morte|death|Ha paura della morte.|He's afraid of death.
+la madre|mother|Mia madre cucina benissimo.|My mother cooks really well.
+la fine|end|Alla fine siamo restati a casa.|In the end we stayed at home.
+la paura|fear|Ho paura dei ragni.|I'm afraid of spiders.
+la forma|form, shape|Che forma ha?|What shape is it?
+il cuore|heart|Grazie di cuore!|Thank you from the heart!
+l'idea (f)|idea|Che buona idea!|What a good idea!
+il fondo|bottom, far end|È in fondo a destra.|It's at the end on the right.
+la società|society, company|La società cambia.|Society is changing.
+l'esempio (m)|example|Mi fai un esempio?|Can you give me an example?
+lo studio|study|Lo studio è importante.|Study is important.
+l'ordine (m)|order|Mettiamo tutto in ordine.|Let's put everything in order.
+la legge|law|È contro la legge.|It's against the law.
+il posto|place, spot|Conosco un bel posto.|I know a nice place.
+il libro|book|Leggo un libro italiano.|I'm reading an Italian book.
+il campo|field, pitch|Il campo è pieno di fiori.|The field is full of flowers.
+la figlia|daughter|Mia figlia studia a Roma.|My daughter is studying in Rome.
+la faccia|face|Lavati la faccia.|Wash your face.
+la moglie|wife|Le presento mia moglie.|This is my wife.
+il luogo|place, location|È un luogo tranquillo.|It's a peaceful place.
+il ragazzo|boy, boyfriend|Quel ragazzo è inglese.|That boy is English.
+la condizione|condition|A una condizione.|On one condition.
+il bisogno|need|Ho bisogno di dormire.|I need to sleep.
+il professore|teacher, professor|Il professore spiega bene.|The teacher explains things well.
+il cielo|sky|Il cielo è blu.|The sky is blue.
+il marito|husband|Mio marito arriva domani.|My husband arrives tomorrow.
+il letto|bed|Vado a letto.|I'm going to bed.
+la verità|truth|Dimmi la verità.|Tell me the truth.
+il segno|sign, mark|È un buon segno.|It's a good sign.
+il diritto|right (legal), law|È un tuo diritto.|It's your right.
+il corpo|body|Il corpo ha bisogno di riposo.|The body needs rest.
+la lettera|letter|Ho ricevuto una lettera.|I've received a letter.
+il numero|number|Mi dai il tuo numero?|Can you give me your number?
+la ragazza|girl, girlfriend|La ragazza legge un libro.|The girl is reading a book.
+la scuola|school|La scuola inizia a settembre.|School starts in September.
+la camera|bedroom, hotel room|La camera è piccola ma bella.|The room is small but nice.
+la pagina|page|Aprite il libro a pagina dieci.|Open the book at page ten.
+il gruppo|group|Siamo un gruppo di otto persone.|We're a group of eight people.
+il compagno|companion, partner, classmate|È un mio compagno di scuola.|He's a school friend of mine.
+il centro|centre|Abitiamo in centro.|We live in the centre.
+il secolo|century|È una chiesa di un altro secolo.|It's a church from another century.
+mezzo|half, middle|Vorrei mezzo litro di vino.|I'd like half a litre of wine.
+la musica|music|Che musica ascolti?|What music do you listen to?
+il tipo|type, guy|Che tipo di pasta è?|What type of pasta is it?
+il dottore|doctor (title)|Il dottore arriva subito.|The doctor is coming right away.
+la colpa|fault, blame|Non è colpa mia.|It's not my fault.
+il sentimento|feeling, emotion|È un sentimento strano.|It's a strange feeling.
+il rispetto|respect|Ci vuole rispetto.|Respect is needed.
+la nave|ship|La nave parte dal porto.|The ship leaves from the port.
+la scena|scene|È la mia scena preferita.|It's my favourite scene.
+l'oggetto (m)|object|Che cos'è quell'oggetto?|What is that object?
+la possibilità|possibility|C'è la possibilità di cambiare?|Is there a possibility of changing?
+la speranza|hope|C'è ancora speranza.|There's still hope.
+la mamma|mum|La mamma è al telefono.|Mum is on the phone.
+il dolore|pain|Il dolore è passato.|The pain has gone.
+il teatro|theatre|Andiamo a teatro domani.|We're going to the theatre tomorrow.
+il caffè|coffee|Prendo un caffè.|I'll have a coffee.
+la lingua|language, tongue|Che lingua parli?|What language do you speak?
+il pezzo|piece|Vorrei un pezzo di torta.|I'd like a piece of cake.
+il capello|hair (single)|C'è un capello nella zuppa.|There's a hair in the soup.
+la regione|region|La Toscana è una regione bellissima.|Tuscany is a beautiful region.
+l'università (f)|university|Frequento l'università di Bologna.|I attend the University of Bologna.
+la gamba|leg|Si è rotto una gamba.|He's broken his leg.
+l'inverno (m)|winter|L'inverno qui è freddo.|Winter here is cold.
+l'albergo (m)|hotel|Il nostro albergo è in centro.|Our hotel is in the centre.
+l'odore (m)|smell|Che buon odore!|What a lovely smell!
+la gioia|joy|Che gioia vederti!|What a joy to see you!
+l'articolo (m)|article|Ho letto un articolo interessante.|I read an interesting article.
+l'argomento (m)|topic|Cambiamo argomento.|Let's change the topic.
+la zia|aunt|Mia zia abita in campagna.|My aunt lives in the countryside.
+la classe|class|Siamo in classe insieme.|We're in the same class.
+lo sforzo|effort|Fai uno sforzo!|Make an effort!
+la sicurezza|safety, security|La sicurezza prima di tutto.|Safety first.
+il mattino|morning (time of day)|Il mattino ha l'oro in bocca.|The early bird catches the worm.
+l'opinione (f)|opinion|Qual è la tua opinione?|What's your opinion?
+la crisi|crisis|Il paese è in crisi.|The country is in crisis.
+il ponte|bridge|Il ponte è chiuso.|The bridge is closed.
+la cucina|kitchen, cooking|La cucina italiana è famosa.|Italian cooking is famous.
+il sorriso|smile|Hai un bel sorriso.|You have a lovely smile.
+il gatto|cat|Il gatto è sul divano.|The cat is on the sofa.
+la frase|sentence, phrase|Non capisco questa frase.|I don't understand this sentence.
+il ritorno|return, way back|Al ritorno prendiamo il treno.|On the way back we'll take the train.
+il bosco|wood, forest|Camminiamo nel bosco.|Let's walk in the woods.
+l'esame (m)|exam|Domani ho un esame.|I have an exam tomorrow.
+il contatto|contact|Restiamo in contatto.|Let's keep in contact.
+il lato|side|Dall'altro lato della strada.|On the other side of the road.
+l'errore (m)|mistake|È stato un errore.|It was a mistake.
+la fretta|hurry|Ho fretta, scusami.|I'm in a hurry, sorry.
+il pranzo|lunch|Il pranzo è pronto.|Lunch is ready.
+l'intenzione (f)|intention|Non era mia intenzione.|It wasn't my intention.
+la costa|coast|La costa è meravigliosa.|The coast is marvellous.
+la cultura|culture|Mi interessa la cultura italiana.|I'm interested in Italian culture.
+la spesa|shopping for food, expense|Faccio la spesa il sabato.|I do the shopping on Saturdays.
+la valle|valley|Il paese è nella valle.|The town is in the valley.
+il nord|north|Milano è nel nord.|Milan is in the north.
+l'ambiente (m)|environment, atmosphere|Dobbiamo proteggere l'ambiente.|We must protect the environment.
+la fatica|effort, tiredness|Che fatica salire le scale!|What an effort, climbing the stairs!
+l'interesse (m)|interest|È nel tuo interesse.|It's in your interest.
+la spalla|shoulder|Mi fa male una spalla.|One of my shoulders hurts.
+la pelle|skin, leather|Ho la pelle secca.|I have dry skin.
+il silenzio|silence|Silenzio, per favore!|Silence, please!
+la proposta|proposal, suggestion|Accetto la tua proposta.|I accept your proposal.
+l'ombra (f)|shade, shadow|Sediamoci all'ombra.|Let's sit in the shade.
+l'abito (m)|suit, formal dress|Indossa un abito nero.|He's wearing a black suit.
+l'azione (f)|action|Mi piacciono i film d'azione.|I like action films.
+il vento|wind|C'è molto vento.|It's very windy.
+la corrente|current, electricity|È andata via la corrente.|The power has gone out.
+la mattina|morning|La mattina bevo il tè.|I drink tea in the morning.
+il colore|colour|Che colore preferisci?|Which colour do you prefer?
+il corso|course|Seguo un corso di italiano.|I'm taking an Italian course.
+il presidente|president|Il presidente è arrivato.|The president has arrived.
+la finestra|window|Apri la finestra, fa caldo.|Open the window, it's hot.
+il consiglio|piece of advice|Mi dai un consiglio?|Can you give me some advice?
+l'arte (f)|art|Studio storia dell'arte.|I'm studying history of art.
+il sistema|system|Il sistema non funziona.|The system isn't working.
+il viaggio|trip, journey|Buon viaggio!|Have a good trip!
+la bocca|mouth|Apra la bocca.|Open your mouth.
+il giornale|newspaper|Leggo il giornale al bar.|I read the newspaper at the café.
+il palazzo|building, palace|Abito in quel palazzo.|I live in that building.
+il cavallo|horse|Sai andare a cavallo?|Can you ride a horse?
+il passo|step|Andiamo avanti passo dopo passo.|Let's keep going step by step.
+il muro|wall (outside)|Il muro è molto alto.|The wall is very high.
+la giornata|day (its whole length)|Buona giornata!|Have a good day!
+la situazione|situation|La situazione è complicata.|The situation is complicated.
+il servizio|service|Il servizio è ottimo.|The service is excellent.
+la linea|line|La linea è occupata.|The line is busy.
+il giro|tour, ride, turn|Facciamo un giro in centro.|Let's go for a wander in the centre.
+il milione|million|Costa un milione di euro.|It costs a million euros.
+la stanza|room|La stanza è molto grande.|The room is very big.
+l'aspetto (m)|appearance, aspect|Ha un bell'aspetto.|It looks good.
+il colpo|blow, hit|È stato un colpo di fortuna.|It was a stroke of luck.
+l'età (f)|age|Abbiamo la stessa età.|We're the same age.
+la fortuna|luck|Buona fortuna!|Good luck!
+l'oro (m)|gold|L'anello è d'oro.|The ring is gold.
+il mercato|market|Il mercato è il giovedì.|The market is on Thursdays.
+la macchina|car, machine|La macchina è nel parcheggio.|The car is in the car park.
+la carta|paper, card|Hai un foglio di carta?|Do you have a sheet of paper?
+la compagnia|company, companionship|Mi fai compagnia?|Will you keep me company?
+il minuto|minute|Aspetta un minuto!|Wait a minute!
+la settimana|week|Resto una settimana.|I'm staying for a week.
+la notizia|piece of news|Ho una buona notizia.|I have some good news.
+il fratello|brother|Mio fratello è più grande di me.|My brother is older than me.
+la realtà|reality|In realtà non lo so.|Actually, I don't know.
+la visita|visit|La visita dura un'ora.|The visit lasts an hour.
+il coraggio|courage|Coraggio, ci siamo quasi!|Chin up, we're nearly there!
+la risposta|answer, reply|Aspetto una risposta.|I'm waiting for an answer.
+la domanda|question|Posso fare una domanda?|Can I ask a question?
+la tavola|dining table, board|A tavola!|Dinner's ready!
+il tavolo|table|Un tavolo per due, per favore.|A table for two, please.
+l'immagine (f)|image, picture|È un'immagine famosa.|It's a famous image.
+la pianta|plant, map|Questa pianta ha bisogno di sole.|This plant needs sun.
+l'energia (f)|energy|Oggi non ho energia.|I have no energy today.
+la metà|half (portion)|Facciamo a metà.|Let's go halves.
+l'estate (f)|summer|D'estate fa molto caldo.|It's very hot in summer.
+il papà|dad|Il papà cucina stasera.|Dad is cooking tonight.
+il film|film|Il film è in italiano.|The film is in Italian.
+il pericolo|danger|Siamo fuori pericolo.|We're out of danger.
+lo zio|uncle|Lo zio vive in America.|My uncle lives in America.
+il metro|metre|È lungo un metro.|It's one metre long.
+il collo|neck|Ho il collo rigido.|I have a stiff neck.
+l'avvocato (m)|lawyer|Mia cugina fa l'avvocato.|My cousin is a lawyer.
+la cura|care, treatment|Prenditi cura di te.|Take care of yourself.
+l'orecchio (m)|ear|Mi fa male un orecchio.|One of my ears hurts.
+la domenica|Sunday|La domenica dormo fino a tardi.|I sleep in on Sundays.
+il sonno|sleep, sleepiness|Ho sonno.|I'm sleepy.
+la stagione|season|È la mia stagione preferita.|It's my favourite season.
+il porto|port, harbour|Il porto è pieno di barche.|The harbour is full of boats.
+il peso|weight|Quanto è il peso massimo?|What's the maximum weight?
+il calcio|football, kick|Giochiamo a calcio?|Shall we play football?
+il matrimonio|wedding, marriage|Siamo qui per un matrimonio.|We're here for a wedding.
+la decisione|decision|È una decisione difficile.|It's a difficult decision.
+la fiducia|trust|Ho fiducia in te.|I trust you.
+la fame|hunger|Ho fame, mangiamo?|I'm hungry, shall we eat?
+la qualità|quality|La qualità è molto alta.|The quality is very high.
+il latte|milk|Un caffè con latte, grazie.|A coffee with milk, thanks.
+la roba|stuff|Di chi è questa roba?|Whose stuff is this?
+l'attore (m)|actor|È il mio attore preferito.|He's my favourite actor.
+il favore|favour|Mi fai un favore?|Will you do me a favour?
+la foglia|leaf|È caduta una foglia.|A leaf has fallen.
+giugno|June|Vado in Italia a giugno.|I'm going to Italy in June.
+buono|good|Questo vino è buono.|This wine is good.
+questo|this|Che cos'è questo?|What is this?
+quello|that|Quanto costa quello?|How much is that one?
+mio|my|Questo è il mio posto.|This is my seat.
+tuo|your (informal)|Dov'è il tuo telefono?|Where is your phone?
+suo|his, her, your (formal)|È il suo cane?|Is it his dog?
+nostro|our|Il nostro treno è in ritardo.|Our train is late.
+vostro|your (plural)|Qual è il vostro tavolo?|Which is your table?
+loro|they, their|Loro sono già partiti.|They have already left.
+nessuno|nobody|Non c'è nessuno.|There's nobody here.
+più|more, most|Vorrei più pane.|I'd like more bread.
+meno|less, fewer|Costa meno di dieci euro.|It costs less than ten euros.
+tutto|all, everything|È tutto?|Is that everything?
+italiano|Italian|Parlo un po' di italiano.|I speak a little Italian.
+ultimo|last|È l'ultimo treno?|Is it the last train?
+altro|other, else|Vuole altro?|Would you like anything else?
+vecchio|old|È un film molto vecchio.|It's a very old film.
+piccolo|small|L'appartamento è piccolo.|The flat is small.
+grande|big, great|Roma è molto grande.|Rome is very big.
+quale|which|Quale preferisci?|Which do you prefer?
+troppo|too, too much|È troppo caro.|It's too dear.
+tanto|so much, a lot|Ti ringrazio tanto.|Thank you so much.
+molto|very, much|Sono molto stanco.|I'm very tired.
+poco|not much, little|Parlo poco inglese.|I don't speak much English.
+giovane|young|Sembri molto giovane.|You look very young.
+alto|tall, high|Mio fratello è alto.|My brother is tall.
+basso|short (height), low|Il muro è basso.|The wall is low.
+diverso|different|Oggi è diverso.|Today is different.
+stesso|same|Prendo lo stesso piatto.|I'll have the same dish.
+meglio|better (adverb)|Oggi sto meglio.|I'm feeling better today.
+migliore|better, best|È il migliore ristorante della città.|It's the best restaurant in the city.
+secondo|second, according to|Il secondo giorno siamo andati al mare.|On the second day we went to the seaside.
+terzo|third|È il terzo caffè di oggi.|It's my third coffee today.
+lungo|long, along|Il viaggio è lungo.|The journey is long.
+corto|short (length)|Il film è corto.|The film is short.
+povero|poor|Povero gatto, è tutto bagnato!|Poor cat, he's all wet!
+ricco|rich|Suo zio è ricco.|His uncle is rich.
+ogni|every, each|Ogni giorno bevo tre caffè.|I drink three coffees every day.
+proprio|really, one's own|È proprio bello!|It's really beautiful!
+solo|only, alone|Viaggio da solo.|I'm travelling alone.
+quanto|how much|Quanto tempo resti?|How long are you staying?
+lontano|far|Non è lontano.|It isn't far.
+vicino|near, close|L'albergo è vicino.|The hotel is near.
+bello|beautiful, nice|Che bello!|How lovely!
+brutto|ugly, bad|Il tempo è brutto.|The weather is bad.
+qualche|a few, some|Ho qualche domanda.|I have a few questions.
+possibile|possible|È possibile pagare domani?|Is it possible to pay tomorrow?
+impossibile|impossible|È impossibile dormire qui.|It's impossible to sleep here.
+nuovo|new|Ho un telefono nuovo.|I have a new phone.
+caro|dear, expensive|Questo ristorante è caro.|This restaurant is expensive.
+certo|certain, of course|Certo, nessun problema.|Of course, no problem.
+pieno|full (up)|Il bar è pieno.|The café is full.
+vuoto|empty|Il bicchiere è vuoto.|The glass is empty.
+vero|true, real|Non è vero!|That's not true!
+nero|black|Il gatto nero è mio.|The black cat is mine.
+bianco|white|Preferisco il vino bianco.|I prefer white wine.
+rosso|red|Il semaforo è rosso.|The traffic light is red.
+verde|green|Mi piace il verde.|I like green.
+giallo|yellow|Il taxi giallo è libero.|The yellow taxi is free.
+azzurro|light blue|Il mare è azzurro.|The sea is blue.
+grigio|grey|Il cielo è grigio.|The sky is grey.
+attento|careful|Stai attento!|Be careful!
+enorme|huge|Questa pizza è enorme!|This pizza is huge!
+sottile|thin (object)|La pizza romana è sottile.|Roman pizza is thin.
+forte|strong, loud|Questo caffè è forte.|This coffee is strong.
+debole|weak|Il segnale è debole.|The signal is weak.
+triste|sad|Perché sei triste?|Why are you sad?
+felice|happy|Sono felice di vederti.|I'm happy to see you.
+contento|pleased, glad|Sono contento del viaggio.|I'm pleased with the trip.
+stanco|tired|Oggi sono stanco.|I'm tired today.
+privato|private|È un parcheggio privato.|It's a private car park.
+pubblico|public|È un giardino pubblico.|It's a public garden.
+rapido|quick|Facciamo un pranzo rapido.|Let's have a quick lunch.
+lento|slow|Il servizio è lento.|The service is slow.
+diretto|direct|C'è un treno diretto?|Is there a direct train?
+normale|normal|È normale?|Is that normal?
+pericoloso|dangerous|È pericoloso nuotare qui?|Is it dangerous to swim here?
+perfetto|perfect|Perfetto, grazie!|Perfect, thank you!
+pazzo|crazy|Sei pazzo?|Are you crazy?
+comodo|comfortable, handy|Il letto è comodo.|The bed is comfortable.
+elettrico|electric|È un treno elettrico.|It's an electric train.
+stupido|stupid|Che errore stupido!|What a stupid mistake!
+antico|ancient|È un teatro antico.|It's an ancient theatre.
+moderno|modern|Preferisco un hotel moderno.|I prefer a modern hotel.
+interessante|interesting|Il museo è interessante.|The museum is interesting.
+noioso|boring|Il film era noioso.|The film was boring.
+chiaro|clear, light-coloured|È tutto chiaro?|Is everything clear?
+scuro|dark (colour)|Porta un vestito scuro.|She's wearing a dark dress.
+unico|unique, only|È un posto unico.|It's a unique place.
+sicuro|sure, safe|Sei sicuro?|Are you sure?
+importante|important|È una cosa importante.|It's an important thing.
+giusto|right, fair|È il treno giusto?|Is this the right train?
+sbagliato|wrong|Questo numero è sbagliato.|This number is wrong.
+francese|French|Parla francese?|Do you speak French?
+inglese|English|Qualcuno parla inglese?|Does anyone speak English?
+tedesco|German|Il turista è tedesco.|The tourist is German.
+americano|American|Un caffè americano, per favore.|An American coffee, please.
+caldo|hot, heat|Oggi fa caldo.|It's hot today.
+freddo|cold|Il caffè è freddo.|The coffee is cold.
+fresco|fresh, cool|Il pesce è fresco.|The fish is fresh.
+vivo|alive|Mio nonno è ancora vivo.|My grandfather is still alive.
+largo|wide|Il fiume è largo.|The river is wide.
+stretto|narrow, tight|Il corridoio è stretto.|The corridor is narrow.
+grosso|big, thick|C'è un grosso problema.|There's a big problem.
+necessario|necessary|Non è necessario.|It isn't necessary.
+libero|free, available|È libero questo posto?|Is this seat free?
+occupato|taken, busy|Mi dispiace, è occupato.|Sorry, it's taken.
+inutile|useless|È inutile aspettare.|It's useless to wait.
+utile|useful|È un consiglio utile.|It's useful advice.
+semplice|simple|La ricetta è semplice.|The recipe is simple.
+simile|similar|Il mio è simile.|Mine is similar.
+grave|serious (grave)|Non è grave.|It isn't serious.
+serio|serious (earnest)|Sembri molto serio.|You look very serious.
+comune|common, town council|È un errore comune.|It's a common mistake.
+tranquillo|quiet, calm|È un posto tranquillo.|It's a quiet place.
+difficile|difficult|L'italiano è difficile?|Is Italian difficult?
+facile|easy|È facile da trovare.|It's easy to find.
+breve|brief|Facciamo una breve pausa.|Let's take a brief break.
+pronto|ready, hello (on the phone)|Sei pronto?|Are you ready?
+fermo|still, stationary|Il treno è fermo.|The train is stationary.
+solito|usual|Prendo il solito.|I'll have the usual.
+strano|strange|Che strano!|How strange!
+prossimo|next|Il prossimo treno è alle sei.|The next train is at six.
+recente|recent|È una foto recente.|It's a recent photo.
+profondo|deep|Il lago è profondo.|The lake is deep.
+sociale|social|Il lavoro sociale è importante.|Social work is important.
+cattivo|bad, nasty|C'è un cattivo odore.|There's a bad smell.
+intero|whole, entire|Ho letto il libro intero.|I read the whole book.
+bravo|good (at something), well done|Sei molto bravo!|You're very good!
+buio|dark, darkness|È già buio.|It's already dark.
+capace|capable|Non sono capace.|I'm not able to.
+famoso|famous|È un quadro famoso.|It's a famous painting.
+straniero|foreign, foreigner|Sono straniero.|I'm a foreigner.
+personale|personal, staff|È un oggetto personale.|It's a personal item.
+centrale|central|L'hotel è molto centrale.|The hotel is very central.
+internazionale|international|È un volo internazionale.|It's an international flight.
+leggero|light (weight)|Lo zaino è leggero.|The backpack is light.
+pesante|heavy|Il tavolo è pesante.|The table is heavy.
+segreto|secret|È un segreto.|It's a secret.
+naturale|natural, still (water)|Un'acqua naturale, per favore.|A still water, please.
+speciale|special|Oggi è un giorno speciale.|Today is a special day.
+duro|hard|Il pane è duro.|The bread is hard.
+morbido|soft|Il cuscino è morbido.|The pillow is soft.
+peggio|worse|Poteva andare peggio.|It could have been worse.
+gentile|kind|Lei è molto gentile.|You are very kind.
+tornare|to return, to come back|Vorrei tornare l'anno prossimo.|I'd like to come back next year.
+essere|to be|Vorrei essere al mare.|I'd like to be at the seaside.
+avere|to have|Posso avere il sale?|Can I have the salt?
+fare|to do, to make|Che cosa possiamo fare?|What can we do?
+sembrare|to seem|Può sembrare strano.|It may seem strange.
+tenere|to keep, to hold|Puoi tenere la porta?|Can you hold the door?
+dire|to say|Come si può dire in italiano?|How can you say it in Italian?
+capire|to understand|Non riesco a capire.|I can't understand.
+potere|can, to be able to|Vorrei potere restare.|I wish I could stay.
+morire|to die|Non voglio morire di fame!|I don't want to starve!
+volere|to want|È facile volere tutto.|It's easy to want everything.
+chiamare|to call|Può chiamare la polizia?|Can you call the police?
+sapere|to know (a fact)|Vorrei sapere il prezzo.|I'd like to know the price.
+conoscere|to know (a person, place)|Vorrei conoscere la città.|I'd like to get to know the city.
+stare|to stay, to be (feeling)|Voglio stare qui.|I want to stay here.
+rimanere|to remain|Possiamo rimanere ancora un giorno?|Can we stay one more day?
+dovere|must, to have to|Mi dispiace dovere andare via.|I'm sorry to have to leave.
+chiedere|to ask|Posso chiedere una cosa?|Can I ask something?
+vedere|to see|Voglio vedere il Colosseo.|I want to see the Colosseum.
+cercare|to look for|Dobbiamo cercare un albergo.|We need to look for a hotel.
+andare|to go|Dove vuoi andare?|Where do you want to go?
+entrare|to enter|Si può entrare?|Can we go in?
+venire|to come|Vuoi venire con noi?|Do you want to come with us?
+vivere|to live|Mi piacerebbe vivere qui.|I'd like to live here.
+dare|to give|Mi può dare una mano?|Can you give me a hand?
+aprire|to open|Posso aprire la finestra?|Can I open the window?
+parlare|to speak|Vorrei parlare con il direttore.|I'd like to speak to the manager.
+uscire|to go out|Stasera voglio uscire.|I want to go out tonight.
+trovare|to find|Non riesco a trovare le chiavi.|I can't find the keys.
+ricordare|to remember|Non riesco a ricordare il nome.|I can't remember the name.
+sentire|to hear, to feel|Mi può sentire?|Can you hear me?
+lasciare|to leave (something behind)|Posso lasciare qui la valigia?|Can I leave my suitcase here?
+cominciare|to begin|Possiamo cominciare?|Can we begin?
+iniziare|to start|Lo spettacolo deve iniziare.|The show has to start.
+prendere|to take, to have (food)|Che cosa vuole prendere?|What would you like to have?
+rispondere|to answer|Devo rispondere al telefono.|I have to answer the phone.
+guardare|to look at, to watch|Voglio solo guardare.|I'm just looking.
+aspettare|to wait|Può aspettare qui?|Can you wait here?
+mettere|to put|Dove posso mettere la borsa?|Where can I put my bag?
+riuscire|to manage to|Spero di riuscire a venire.|I hope I manage to come.
+pensare|to think|Fammi pensare.|Let me think.
+chiudere|to close|Può chiudere la porta?|Can you close the door?
+passare|to pass, to spend (time)|Mi fa passare, per favore?|Could you let me past, please?
+finire|to finish|Devo finire il lavoro.|I have to finish my work.
+credere|to believe|Non ci posso credere!|I can't believe it!
+arrivare|to arrive|A che ora possiamo arrivare?|What time can we arrive?
+portare|to bring, to carry, to wear|Può portare il menù?|Can you bring the menu?
+scrivere|to write|Può scrivere l'indirizzo?|Can you write the address?
+diventare|to become|Vuole diventare cuoco.|He wants to become a chef.
+seguire|to follow|Mi può seguire?|Can you follow me?
+perdere|to lose, to miss|Non voglio perdere il treno.|I don't want to miss the train.
+salutare|to greet, to say goodbye|Andiamo a salutare la nonna.|Let's go and say hello to grandma.
+correre|to run|Mi piace correre al mattino.|I like running in the morning.
+salvare|to save, to rescue|Hai provato a salvare il file?|Have you tried to save the file?
+cantare|to sing|Mi piace cantare.|I like singing.
+costruire|to build|Vogliono costruire una casa.|They want to build a house.
+camminare|to walk|Possiamo camminare.|We can walk.
+accendere|to turn on, to light|Come faccio ad accendere la luce?|How do I turn on the light?
+spegnere|to turn off|Puoi spegnere la musica?|Can you turn off the music?
+dividere|to divide, to share|Vogliamo dividere il conto.|We want to split the bill.
+evitare|to avoid|È meglio evitare il centro.|It's better to avoid the centre.
+immaginare|to imagine|Prova a immaginare!|Try to imagine!
+saltare|to jump, to skip|Non voglio saltare la cena.|I don't want to skip dinner.
+preferire|to prefer|È normale preferire il mare.|It's normal to prefer the sea.
+scegliere|to choose|Non so quale scegliere.|I don't know which to choose.
+suonare|to play (an instrument), to ring|Sai suonare la chitarra?|Can you play the guitar?
+giocare|to play (a game)|I bambini vogliono giocare.|The children want to play.
+insegnare|to teach|Mi puoi insegnare?|Can you teach me?
+imparare|to learn|Voglio imparare l'italiano.|I want to learn Italian.
+studiare|to study|Devo studiare per l'esame.|I have to study for the exam.
+lavorare|to work|Domani devo lavorare.|I have to work tomorrow.
+leggere|to read|Mi piace leggere in spiaggia.|I like reading on the beach.
+abitare|to live (reside)|Vorrei abitare in centro.|I'd like to live in the centre.
+cadere|to fall|Attento a non cadere!|Careful not to fall!
+mangiare|to eat|Che cosa vuoi mangiare?|What do you want to eat?
+bere|to drink|Vuole qualcosa da bere?|Would you like something to drink?
+dormire|to sleep|Non riesco a dormire.|I can't sleep.
+svegliare|to wake up|Mi può svegliare alle sette?|Can you wake me at seven?
+raggiungere|to reach|Vi possiamo raggiungere più tardi.|We can join you later.
+nascere|to be born|Il bambino deve nascere a maggio.|The baby is due in May.
+scendere|to go down, to get off|Devo scendere qui.|I have to get off here.
+salire|to go up, to get on|Possiamo salire?|Can we get on?
+toccare|to touch|Non toccare!|Don't touch!
+piacere|to like, pleasure|Piacere di conoscerti!|Pleased to meet you!
+continuare|to continue|Vuoi continuare?|Do you want to continue?
+partire|to depart, to leave|A che ora dobbiamo partire?|What time do we have to leave?
+muovere|to move|Non riesco a muovere il braccio.|I can't move my arm.
+servire|to serve, to be needed|Può servire un ombrello.|You might need an umbrella.
+mandare|to send|Vorrei mandare un pacco.|I'd like to send a parcel.
+fermare|to stop (something)|Può fermare la macchina?|Can you stop the car?
+smettere|to quit, to stop doing|Voglio smettere di fumare.|I want to quit smoking.
+ascoltare|to listen|Mi piace ascoltare la radio.|I like listening to the radio.
+amare|to love|Amare è semplice.|To love is simple.
+decidere|to decide|Non so decidere.|I can't decide.
+ricevere|to receive|Vorrei ricevere una risposta.|I'd like to receive an answer.
+permettere|to allow|Non lo posso permettere.|I can't allow it.
+mancare|to be missing, to miss|Comincia a mancare il tempo.|We're starting to run out of time.
+ridere|to laugh|Mi fai ridere.|You make me laugh.
+sorridere|to smile|Prova a sorridere!|Try to smile!
+piangere|to cry|Non piangere.|Don't cry.
+spiegare|to explain|Mi può spiegare la strada?|Can you explain the way to me?
+rompere|to break|Attento a non rompere il vaso.|Careful not to break the vase.
+offrire|to offer, to treat|Ti posso offrire un caffè?|Can I buy you a coffee?
+mostrare|to show|Mi può mostrare la camera?|Can you show me the room?
+accompagnare|to accompany|Ti posso accompagnare a casa?|Can I walk you home?
+dimenticare|to forget|Non dimenticare il passaporto!|Don't forget your passport!
+raccontare|to tell (a story)|Mi vuoi raccontare tutto?|Do you want to tell me everything?
+cambiare|to change|Vorrei cambiare camera.|I'd like to change rooms.
+sperare|to hope|Possiamo solo sperare.|We can only hope.
+sposare|to marry|Mi vuoi sposare?|Will you marry me?
+invitare|to invite|Ti voglio invitare a cena.|I want to invite you to dinner.
+sbagliare|to make a mistake|Non aver paura di sbagliare.|Don't be afraid to make mistakes.
+tagliare|to cut|Vorrei tagliare i capelli.|I'd like to get my hair cut.
+vendere|to sell|Vogliono vendere la casa.|They want to sell the house.
+vincere|to win|Chi può vincere?|Who can win?
+incontrare|to meet|Dove ci possiamo incontrare?|Where can we meet?
+attraversare|to cross|Attento ad attraversare la strada.|Be careful crossing the street.
+tirare|to pull, to throw|Per aprire bisogna tirare.|You have to pull to open it.
+spingere|to push|Non spingere!|Don't push!
+togliere|to take off, to remove|Devo togliere le scarpe?|Do I have to take off my shoes?
+aggiungere|to add|Può aggiungere un posto a tavola?|Can you add a place at the table?
+preoccupare|to worry (someone)|Non ti voglio preoccupare.|I don't want to worry you.
+succedere|to happen|Può succedere a tutti.|It can happen to anyone.
+pagare|to pay|Posso pagare adesso?|Can I pay now?
+usare|to use|Posso usare il telefono?|Can I use the phone?
+nascondere|to hide|Non hai niente da nascondere.|You have nothing to hide.
+accettare|to accept|Non posso accettare.|I can't accept.
+ripetere|to repeat|Mi dispiace, devi ripetere.|I'm sorry, you'll have to repeat it.
+preparare|to prepare|Devo preparare la valigia.|I have to pack my suitcase.
+aiutare|to help|Mi può aiutare?|Can you help me?
+ringraziare|to thank|Vi voglio ringraziare.|I want to thank you.
+guidare|to drive|Non so guidare.|I can't drive.
+fumare|to smoke|È vietato fumare.|No smoking.
+nuotare|to swim|So nuotare bene.|I can swim well.
+viaggiare|to travel|Mi piace viaggiare in treno.|I like travelling by train.
+visitare|to visit|Vorremmo visitare il castello.|We'd like to visit the castle.
+crescere|to grow|Le piante devono crescere.|Plants need to grow.
+volare|to fly|Ho paura di volare.|I'm afraid of flying.
+scherzare|to joke|Mi piace scherzare con gli amici.|I like joking with friends.
+e|and|Pane e acqua, per favore.|Bread and water, please.
+o|or|Bianco o rosso?|White or red?
+ma|but|È bello ma caro.|It's nice but expensive.
+se|if|Se vuoi, andiamo insieme.|If you want, we'll go together.
+che|that, what|Penso che sia chiuso.|I think that it's closed.
+chi|who|Chi è?|Who is it?
+come|how, like|Come stai?|How are you?
+dove|where|Dove sei?|Where are you?
+quando|when|Quando parti?|When are you leaving?
+perché|why, because|Perché ridi?|Why are you laughing?
+io|I|Io sono australiano.|I'm Australian.
+tu|you (informal)|E tu, come ti chiami?|And you, what's your name?
+lui|he, him|Lui è mio fratello.|He is my brother.
+lei|she, you (formal)|Lei parla molto bene.|She speaks very well.
+noi|we, us|Noi andiamo al cinema.|We're going to the cinema.
+voi|you (plural)|Voi di dove siete?|Where are you all from?
+di|of, from|Sono di Adelaide.|I'm from Adelaide.
+a|to, at|Vado a Napoli.|I'm going to Naples.
+da|from, at someone's place|Vengo da lontano.|I come from far away.
+in|in, to (countries)|Abito in Australia.|I live in Australia.
+con|with|Vieni con me?|Are you coming with me?
+su|on, up|Il libro è su quella sedia.|The book is on that chair.
+per|for, in order to|È per te.|It's for you.
+tra|between, in (time)|Torno tra un'ora.|I'll be back in an hour.
+senza|without|Un caffè senza zucchero.|A coffee without sugar.
+sotto|under|Il cane è sotto il tavolo.|The dog is under the table.
+sopra|above, on top of|Metti la giacca sopra il letto.|Put the jacket on the bed.
+dentro|inside|Aspettiamo dentro.|Let's wait inside.
+fuori|outside|Mangiamo fuori?|Shall we eat outside?
+davanti|in front|Ci vediamo davanti al cinema.|See you in front of the cinema.
+dietro|behind|È dietro di te.|It's behind you.
+accanto|next to|Mi siedo accanto a te.|I'll sit next to you.
+durante|during|Non parlate durante il film.|Don't talk during the film.
+contro|against|Giochiamo contro la Francia.|We're playing against France.
+verso|towards, around (time)|Arrivo verso le otto.|I'll arrive around eight.
+non|not|Non lo so.|I don't know.
+sì|yes|Sì, certo.|Yes, of course.
+no|no|No, grazie.|No, thank you.
+grazie|thank you|Grazie mille!|Thanks a million!
+prego|you're welcome, go ahead|Prego, si accomodi.|Please, have a seat.
+per favore|please|Un tè, per favore.|A tea, please.
+scusi|excuse me (formal)|Scusi, che ore sono?|Excuse me, what time is it?
+mi dispiace|I'm sorry|Mi dispiace per il ritardo.|I'm sorry for the delay.
+ciao|hi, bye (informal)|Ciao, come va?|Hi, how's it going?
+buongiorno|good morning, hello|Buongiorno, un cornetto, grazie.|Good morning, a croissant, please.
+buonasera|good evening|Buonasera, avete prenotato?|Good evening, have you booked?
+arrivederci|goodbye|Arrivederci e grazie.|Goodbye and thank you.
+già|already|Hai già mangiato?|Have you already eaten?
+ancora|still, again|Sei ancora qui?|Are you still here?
+mai|never, ever|Non sono mai stato a Venezia.|I've never been to Venice.
+sempre|always|Sei sempre gentile.|You're always kind.
+spesso|often|Vengo spesso qui.|I often come here.
+adesso|right now|Adesso devo andare.|I have to go now.
+subito|straight away|Torno subito.|I'll be right back.
+dopo|after, later|Ci vediamo dopo.|See you later.
+prima|before, first|Prima mangiamo, poi andiamo.|First we'll eat, then we'll go.
+poi|then, next|E poi?|And then?
+allora|so, in that case|Allora, andiamo?|So, shall we go?
+quindi|therefore|Piove, quindi restiamo a casa.|It's raining, therefore we're staying home.
+oggi|today|Oggi è lunedì.|Today is Monday.
+domani|tomorrow|A domani!|See you tomorrow!
+ieri|yesterday|Ieri ho visto un film.|I saw a film yesterday.
+stasera|tonight|Che cosa fai stasera?|What are you doing tonight?
+stamattina|this morning|Stamattina ho corso.|I went running this morning.
+presto|soon, early|A presto!|See you soon!
+tardi|late (at a late hour)|È tardi, andiamo.|It's late, let's go.
+qui|here|Abito qui vicino.|I live near here.
+lì|there|Il bagno è lì.|The toilet is there.
+anche|also, too|Vieni anche tu?|Are you coming too?
+neanche|not even, neither|Non ho neanche un euro.|I don't even have a euro.
+forse|maybe|Forse piove domani.|Maybe it'll rain tomorrow.
+quasi|almost|Siamo quasi arrivati.|We're almost there.
+abbastanza|enough, quite|Hai mangiato abbastanza?|Have you eaten enough?
+insieme|together|Andiamo insieme!|Let's go together!
+però|however|È piccolo, però è comodo.|It's small, however it's comfortable.
+invece|instead|Io invece prendo il pesce.|I'll have the fish instead.
+infatti|in fact|Infatti hai ragione.|In fact, you're right.
+davvero|really|Davvero? Non lo sapevo.|Really? I didn't know.
+almeno|at least|Aspetta almeno cinque minuti.|Wait at least five minutes.
+circa|about, roughly|Ci vuole circa un'ora.|It takes about an hour.
+finalmente|finally|Finalmente siamo arrivati!|We're finally here!
+qualcosa|something|Vuoi qualcosa da mangiare?|Do you want something to eat?
+qualcuno|someone|C'è qualcuno alla porta.|There's someone at the door.
+niente|nothing|Non fa niente.|It's nothing.
+bene|well, fine|Sto bene, grazie.|I'm fine, thanks.
+male|badly|Ho dormito male.|I slept badly.
+mentre|while|Leggo mentre aspetto.|I read while I wait.
+uno|one, a|Ne prendo solo uno.|I'll take just one.
+due|two|Siamo in due.|There are two of us.
+tre|three|Ci vediamo alle tre.|See you at three.
+quattro|four|Un tavolo per quattro.|A table for four.
+cinque|five|Costa cinque euro.|It costs five euros.
+sei|six|La cena è alle sei.|Dinner is at six.
+sette|seven|Una settimana ha sette giorni.|A week has seven days.
+otto|eight|Prendo il numero otto.|I'll take number eight.
+nove|nine|Il museo apre alle nove di mattina.|The museum opens at nine in the morning.
+dieci|ten|Tra dieci minuti sono lì.|I'll be there in ten minutes.
+cento|hundred|Costa cento euro.|It costs a hundred euros.
+mille|thousand|Ci sono mille scalini.|There are a thousand steps.
+la relazione|relationship, report|Hanno una bella relazione.|They have a good relationship.

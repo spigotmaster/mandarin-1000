@@ -1,7 +1,7 @@
 """Turns words.txt and questions.txt into the JSON the app uses, and stops if anything is wrong.
 
 pip install pycccedict pypinyin
-python3 content-tools/build.py
+python3 content-tools/zh/build.py
 """
 import json, re, sys, unicodedata
 from pathlib import Path
@@ -9,7 +9,7 @@ from pycccedict.cccedict import CcCedict
 from pypinyin import lazy_pinyin, Style
 
 HERE = Path(__file__).parent
-OUT = HERE.parent / 'src' / 'content'
+OUT = HERE.parent.parent / 'src' / 'content' / 'zh'
 # Permanent ids. Never renumber: saved progress points at them. Add new words at the end of a pack.
 BASE = {'transport': 1000, 'food': 2000, 'directions': 3000, 'health': 4000, 'shopping': 5000, 'hotel': 6000, 'core': 10000}
 PACK_SIZE = {'core': 700}  # every other pack has 50

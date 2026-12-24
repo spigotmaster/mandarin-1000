@@ -1,9 +1,10 @@
 import { useEffect, useRef, type ReactNode } from 'react';
+import { course } from '../course';
 import { toneParts, type Word } from '../content';
 import { say } from './sound';
 
 export const Zh = ({ children, className = '' }: { children: ReactNode; className?: string }) => (
-  <span lang="zh-Hans" className={`zh ${className}`}>{children}</span>
+  <span lang={course.id === 'zh' ? 'zh-Hans' : course.lang} className={`zh ${className}`}>{children}</span>
 );
 
 export function Pinyin({ word }: { word: Word }) {

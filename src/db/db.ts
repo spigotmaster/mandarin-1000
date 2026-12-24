@@ -2,6 +2,7 @@ import { Dexie, type Table } from 'dexie';
 import { Rating, type Grade } from 'ts-fsrs';
 import { answer, newCard, parseCard } from '../schedule/schedule';
 import { isTravel, wordById, words } from '../content';
+import { course } from '../course';
 import { dayKey } from '../progress/days';
 
 export type Skill = 'listen' | 'read' | 'recall';
@@ -41,7 +42,7 @@ class AppDb extends Dexie {
   days!: Table<{ day: string; sessions: number }, string>;
   settings!: Table<{ key: string; value: unknown }, string>;
   constructor() {
-    super('mandarin-1000'); // unique: every app on the same github.io address shares storage
+    super(course.database); // one per language, and unique: every app on the same github.io address shares storage
     this.version(1).stores({ cards: '[wordId+skill], due', reviews: 'id, reviewedAt', days: 'day', settings: 'key' });
   }
 }
@@ -135,7 +136,7 @@ export async function exportBackup() {
   const [cards, reviews, days, settings] = await Promise.all([
     db.cards.toArray(), db.reviews.toArray(), db.days.toArray(), db.settings.toArray(),
   ]);
-  return JSON.stringify({ app: 'mandarin-1000', version: 1, savedAt: new Date().toISOString(), cards, reviews, days, settings });
+  return JSON.stringify({ app: 'mandarin-1000', course: course.id, version: 1, savedAt: new Date().toISOString(), cards, reviews, days, settings });
 }
 
 /** Checks the whole file before touching anything, then replaces all progress in one step. */
@@ -144,6 +145,8 @@ export async function importBackup(text: string) {
   try { b = JSON.parse(text); } catch { throw new Error('That file is not a Mandarin 1000 backup.'); }
   if (b?.app !== 'mandarin-1000' || b.version !== 1 || ![b.cards, b.reviews, b.days, b.settings].every(Array.isArray))
     throw new Error('That file is not a Mandarin 1000 backup.');
+  const from = b.course === 'it' ? 'it' : 'zh'; // backups made before Italian was added have no language
+  if (from !== course.id) throw new Error(`That's ${from === 'it' ? 'an Italian' : 'a Mandarin'} backup. Switch to ${from === 'it' ? 'Italian' : 'Mandarin'} first, then restore it.`);
   try {
     for (const c of b.cards) {
       if (typeof c.wordId !== 'number' || typeof c.due !== 'number' || !['listen', 'read', 'recall'].includes(c.skill)) throw 0;

@@ -6,7 +6,8 @@ export type Item =
   | { kind: 'card'; word: Word; skill: Skill; form: Form; tries: number }
   | { kind: 'ask'; question: Question; fill: number };
 /** The same skill is asked in different ways as a word becomes familiar. */
-export type Form = 'meaning' | 'tone' | 'gap' | 'type';
+export type Form = 'meaning' | 'tone' | 'article' | 'gap' | 'type';
+const SINGULAR = ["il", "lo", "la", "l'"];
 
 export const MAX_REVIEWS = 25;
 const NEW_PER_SESSION = 5;
@@ -26,6 +27,7 @@ export function pickForm(skill: Skill, settled: boolean, word: Word, canHear: bo
   if (skill === 'recall') return { skill, form: 'type' };
   const variant = settled && rand() < 0.4;
   if (skill === 'listen') return { skill, form: variant && canHear && toneParts(word)?.some((t) => t.tone !== 5) ? 'tone' : 'meaning' };
+  if (variant && word.article && SINGULAR.includes(word.article) && rand() < 0.5) return { skill, form: 'article' };
   return { skill, form: variant ? 'gap' : 'meaning' };
 }
 
@@ -120,3 +122,5 @@ export function gapChoices(word: Word, rand: Rand = Math.random): Word[] {
   const pool = words.filter((w) => isTravel(w) && w.pack !== word.pack && !word.sentence.zh.includes(w.simplified) && !similar(w, word) && w.simplified.length > 1);
   return shuffle([word, ...shuffle(pool, rand).slice(0, 3)], rand);
 }
+
+export const articleChoices = (rand: Rand = Math.random) => shuffle(SINGULAR, rand);
